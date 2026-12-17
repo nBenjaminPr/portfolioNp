@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Vista previa placeholder: Proyecto Business Analytics">
+  <rect width="800" height="450" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="402" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="48" y="48" width="210" height="16" rx="4" fill="#2563EB" opacity="0.85"/>
+  <rect x="48" y="74" width="240" height="10" rx="3" fill="#CBD5E1"/>
+  <!-- Bar chart -->
+  <rect x="48" y="108" width="340" height="270" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="84" y="248" width="38" height="104" rx="4" fill="#93C5FD"/>
+  <rect x="142" y="204" width="38" height="148" rx="4" fill="#60A5FA"/>
+  <rect x="200" y="156" width="38" height="196" rx="4" fill="#2563EB"/>
+  <rect x="258" y="220" width="38" height="132" rx="4" fill="#3B82F6"/>
+  <rect x="316" y="286" width="38" height="66" rx="4" fill="#CBD5E1"/>
+  <!-- Donut & summary -->
+  <rect x="408" y="108" width="344" height="128" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <rect x="432" y="132" width="120" height="12" rx="4" fill="#1E40AF" opacity="0.7"/>
+  <rect x="432" y="158" width="180" height="24" rx="5" fill="#1E3A8A"/>
+  <rect x="432" y="196" width="140" height="10" rx="3" fill="#60A5FA"/>
+  <rect x="408" y="250" width="344" height="128" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="486" cy="314" r="38" fill="none" stroke="#2563EB" stroke-width="14" stroke-dasharray="160 80"/>
+  <rect x="556" y="286" width="150" height="12" rx="4" fill="#334155"/>
+  <rect x="556" y="310" width="120" height="10" rx="3" fill="#94A3B8"/>
+  <rect x="556" y="332" width="136" height="10" rx="3" fill="#94A3B8"/>
+  <text x="400" y="414" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="13" font-weight="500">Screenshot placeholder · Business Analytics (Power BI &amp; Excel)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Vista previa placeholder: Análisis de Canales de Reclutamiento">
+  <rect width="800" height="450" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="402" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="48" y="48" width="240" height="16" rx="4" fill="#2563EB" opacity="0.85"/>
+  <rect x="48" y="74" width="220" height="10" rx="3" fill="#CBD5E1"/>
+  <!-- Left column: Channels -->
+  <rect x="48" y="108" width="220" height="270" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="68" y="136" width="180" height="18" rx="4" fill="#2563EB"/>
+  <rect x="68" y="172" width="144" height="18" rx="4" fill="#3B82F6"/>
+  <rect x="68" y="208" width="118" height="18" rx="4" fill="#60A5FA"/>
+  <rect x="68" y="244" width="92" height="18" rx="4" fill="#93C5FD"/>
+  <rect x="68" y="280" width="68" height="18" rx="4" fill="#BFDBFE"/>
+  <!-- Right top: Satisfaction & Salary -->
+  <rect x="288" y="108" width="464" height="128" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <circle cx="356" cy="172" r="24" fill="#2563EB" opacity="0.2"/>
+  <circle cx="430" cy="156" r="18" fill="#2563EB" opacity="0.45"/>
+  <circle cx="512" cy="184" r="28" fill="#2563EB" opacity="0.7"/>
+  <circle cx="602" cy="148" r="20" fill="#2563EB" opacity="0.85"/>
+  <circle cx="688" cy="166" r="14" fill="#1D4ED8"/>
+  <!-- Right bottom: Pipeline steps -->
+  <rect x="288" y="252" width="104" height="126" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="408" y="252" width="104" height="126" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="528" y="252" width="104" height="126" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="648" y="252" width="104" height="126" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="340" y="320" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Python</text>
+  <text x="460" y="320" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">R</text>
+  <text x="580" y="320" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">SQL</text>
+  <text x="700" y="320" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Power BI</text>
+  <text x="400" y="414" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="13" font-weight="500">Screenshot placeholder · Canales de Reclutamiento</text>
+</svg>

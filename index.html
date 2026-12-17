@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nicolás Benjamín Pereira | People Analytics &amp; HR Tech Specialist</title>
+  <meta name="description" content="Portfolio de Nicolás Benjamín Pereira, Licenciado en RR. HH. con formación Full Stack especializado en People Analytics, análisis de datos y HR Tech para trabajo remoto.">
+  <meta name="author" content="Nicolás Benjamín Pereira">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nicolás Benjamín Pereira | People Analytics &amp; HR Tech Specialist">
+  <meta property="og:description" content="Licenciado en RR. HH. y programador Full Stack. Proyectos de People Analytics, modelado predictivo, BI y análisis de talento para equipos remotos.">
+  <!-- TODO: Reemplazar con la URL definitiva de tu portfolio (ej. https://nbenjaminpr.github.io/portfolio/) -->
+  <meta property="og:url" content="https://nbenjaminpr.github.io/">
+  <!-- TODO: Reemplazar con la URL absoluta de una imagen de vista previa (1200x630 px) al publicar en GitHub Pages -->
+  <meta property="og:image" content="assets/img/proyecto-people-analytics.svg">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nicolás Benjamín Pereira | People Analytics &amp; HR Tech Specialist">
+  <meta name="twitter:description" content="Proyectos de People Analytics, Business Intelligence y HR Tech.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Tipografía limpia (Inter) con fallback instantáneo a system-ui -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Evita parpadeo de tema antes de cargar el CSS/JS completo -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio_theme');
+        if (savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Saltar al contenido principal</a>
+
+  <!-- ==================== 1. NAVBAR ==================== -->
+  <header class="site-header" id="top">
+    <div class="container navbar">
+      <a class="brand" href="#inicio" aria-label="Nicolás Benjamín Pereira">
+        <span class="brand-mark" aria-hidden="true">NP</span>
+        <span class="brand-name">Nicolás Pereira</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Navegación principal" data-i18n-aria-label="nav.ariaLabel">
+        <a href="#inicio" data-i18n="nav.home">Inicio</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma" data-i18n-aria-label="nav.langAria">
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Cambiar modo claro u oscuro"
+          aria-pressed="false"
+          data-i18n-aria-label="nav.themeAria"
+          title="Tema claro / oscuro"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+          data-i18n-aria-label="nav.menuAria"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== 2. INICIO (HERO) ==================== -->
+    <section class="section hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="availability-badge" data-i18n="hero.badge">Disponible para trabajo remoto · People Analytics &amp; HR Tech</span>
+          <h1 class="hero-title">Nicolás Benjamín Pereira</h1>
+          <p class="hero-subtitle" data-i18n="hero.role">People Analytics &amp; HR Tech Specialist</p>
+          <p class="hero-value" data-i18n="hero.value">
+            Licenciado en RR. HH. con formación en programación Full Stack. Transformo datos de talento en decisiones claras para equipos remotos.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#proyectos" data-i18n="hero.ctaProjects">Ver proyectos</a>
+            <!-- TODO: Colocar tu CV real en assets/cv/CV-Nicolas-Pereira.pdf -->
+            <a class="btn btn-secondary" href="assets/cv/CV-Nicolas-Pereira.pdf" download="CV-Nicolas-Pereira.pdf" data-i18n="hero.ctaCv">
+              Descargar CV
+            </a>
+            <a class="btn btn-ghost" href="#contacto" data-i18n="hero.ctaContact">Contacto</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="avatar-frame">
+            <!-- TODO: Colocar tu foto profesional en assets/img/foto.jpg y cambiar src="assets/img/foto-placeholder.svg" por src="assets/img/foto.jpg" -->
+            <img
+              src="assets/img/foto-placeholder.svg"
+              alt="Foto de perfil de Nicolás Benjamín Pereira"
+              width="280"
+              height="280"
+              class="avatar-img"
+              data-i18n-alt="hero.photoAlt"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PROYECTOS ==================== -->
+    <section class="section section-alt" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="projects.title">Proyectos</h2>
+          <p class="section-lead" data-i18n="projects.lead">
+            Soluciones aplicadas de People Analytics, Business Intelligence y análisis de datos de principio a fin.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyecto 1: people-analytics-portfolio -->
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <!-- TODO: Agregar captura real del dashboard de Streamlit en assets/img/proyecto-people-analytics.png y actualizar el atributo src -->
+              <img
+                src="assets/img/proyecto-people-analytics.svg"
+                alt="Captura de pantalla del proyecto People Analytics &amp; HR Tech"
+                width="800"
+                height="450"
+                loading="lazy"
+                data-i18n-alt="projects.p1.imgAlt"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title" data-i18n="projects.p1.title">
+                People Analytics &amp; HR Tech — Retención de Talento IT Remoto
+              </h3>
+              <p class="project-desc" data-i18n="projects.p1.desc">
+                Proyecto end-to-end para analizar la rotación voluntaria en equipos IT remotos: evalúa equidad salarial, modela curvas de supervivencia y genera scoring predictivo de riesgo de fuga explicable en Streamlit.
+              </p>
+
+              <p class="project-impact">
+                <strong data-i18n="projects.impactLabel">Resultado observado:</strong>
+                <span data-i18n="projects.p1.impact">
+                  Sobre nómina sintética (850 registros, 15.41% rotación): retención Kaplan-Meier a 12 meses de 93.75%, Cox PH C-index 0.7276, modelo RF + SHAP con ROC-AUC 0.8212 y 27 tests en pytest.
+                </span>
+              </p>
+
+              <ul class="tag-list" aria-label="Tecnologías">
+                <li class="tag">Python</li>
+                <li class="tag">SQLAlchemy / SQLite</li>
+                <li class="tag">lifelines</li>
+                <li class="tag">scikit-learn</li>
+                <li class="tag">SHAP</li>
+                <li class="tag">Streamlit</li>
+                <li class="tag">Plotly</li>
+                <li class="tag">pytest</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/nBenjaminPr/people-analytics-portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="projects.viewRepo"
+                >
+                  Ver repositorio
+                </a>
+                <!-- TODO: Reemplazar href="#proyectos" por el enlace real de la demo desplegada (ej. Streamlit Community Cloud) y quitar aria-disabled / clase is-disabled / data-demo-pending -->
+                <a
+                  class="btn btn-primary btn-sm is-disabled"
+                  href="#proyectos"
+                  aria-disabled="true"
+                  data-demo-pending="true"
+                  data-i18n="projects.viewDemo"
+                >
+                  Ver demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: Proyecto-Business-Analytics -->
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <!-- TODO: Agregar captura real del dashboard de Power BI en assets/img/proyecto-business-analytics.png y actualizar el atributo src -->
+              <img
+                src="assets/img/proyecto-business-analytics.svg"
+                alt="Captura de pantalla del proyecto Análisis de Ventas y Rentabilidad"
+                width="800"
+                height="450"
+                loading="lazy"
+                data-i18n-alt="projects.p2.imgAlt"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title" data-i18n="projects.p2.title">
+                Análisis de Ventas y Rentabilidad — Superstore
+              </h3>
+              <p class="project-desc" data-i18n="projects.p2.desc">
+                Análisis comercial sobre el Superstore Dataset para medir ventas, ganancias y rentabilidad por categoría y región, combinando KPIs y tablas dinámicas en Excel con un dashboard interactivo en Power BI.
+              </p>
+
+              <p class="project-impact">
+                <strong data-i18n="projects.impactLabel">Resultado observado:</strong>
+                <span data-i18n="projects.p2.impact">
+                  Identificó a Copiers como la subcategoría más rentable, pérdidas en Tables y potencial en Central América. KPIs del reporte: Ventas 1,13 mil M, Ganancia 1,80 mil M, Ticket promedio 225,68 mil y Rentabilidad 158,99 %.
+                </span>
+              </p>
+
+              <ul class="tag-list" aria-label="Tecnologías">
+                <li class="tag">Power BI</li>
+                <li class="tag">Excel</li>
+                <li class="tag" data-i18n="projects.p2.tagPivots">Tablas dinámicas</li>
+                <li class="tag">KPIs</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/nBenjaminPr/Proyecto-Business-Analytics"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="projects.viewRepo"
+                >
+                  Ver repositorio
+                </a>
+                <!-- TODO: Reemplazar href="#proyectos" por el enlace real de la demo pública de Power BI y quitar aria-disabled / clase is-disabled / data-demo-pending -->
+                <a
+                  class="btn btn-primary btn-sm is-disabled"
+                  href="#proyectos"
+                  aria-disabled="true"
+                  data-demo-pending="true"
+                  data-i18n="projects.viewDemo"
+                >
+                  Ver demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Canal_reclutamiento -->
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <!-- TODO: Agregar captura real del dashboard de Power BI / análisis en assets/img/proyecto-canal-reclutamiento.png y actualizar el atributo src -->
+              <img
+                src="assets/img/proyecto-canal-reclutamiento.svg"
+                alt="Captura de pantalla del proyecto Análisis de Canales de Reclutamiento"
+                width="800"
+                height="450"
+                loading="lazy"
+                data-i18n-alt="projects.p3.imgAlt"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title" data-i18n="projects.p3.title">
+                Análisis de Canales de Reclutamiento
+              </h3>
+              <p class="project-desc" data-i18n="projects.p3.desc">
+                Proyecto de People Analytics que analiza fuentes de contratación en RR. HH. mediante Python, R, SQL y Power BI para detectar patrones y correlaciones entre cada canal y el salario, la satisfacción y el sentimiento.
+              </p>
+
+              <p class="project-impact">
+                <strong data-i18n="projects.impactLabel">Resultado observado:</strong>
+                <span data-i18n="projects.p3.impact">
+                  Identificó los canales más efectivos en salario y satisfacción, correlaciones significativas con el sentimiento del empleado y visualizaciones de métricas clave en Power BI para la toma de decisiones en RR. HH.
+                </span>
+              </p>
+
+              <ul class="tag-list" aria-label="Tecnologías">
+                <li class="tag">Python</li>
+                <li class="tag">R (tidyverse / ggplot2)</li>
+                <li class="tag">SQL</li>
+                <li class="tag">Power BI</li>
+                <li class="tag">Excel</li>
+              </ul>
+
+              <div class="project-links">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/nBenjaminPr/Canal_reclutamiento"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="projects.viewRepo"
+                >
+                  Ver repositorio
+                </a>
+                <!-- TODO: Reemplazar href="#proyectos" por el enlace real de la demo desplegada y quitar aria-disabled / clase is-disabled / data-demo-pending -->
+                <a
+                  class="btn btn-primary btn-sm is-disabled"
+                  href="#proyectos"
+                  aria-disabled="true"
+                  data-demo-pending="true"
+                  data-i18n="projects.viewDemo"
+                >
+                  Ver demo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SOBRE MÍ ==================== -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="about.title">Sobre mí</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- TODO: Editar este resumen con tu historia profesional, experiencia concreta y objetivos desde tu CV real (y actualizar también su traducción en js/main.js) -->
+          <div class="about-bio card reveal">
+            <h3 class="subsection-title" data-i18n="about.bioHeading">Perfil profesional</h3>
+            <p data-i18n="about.bioP1">
+              Soy Licenciado en Recursos Humanos con formación en programación Full Stack, enfocado en unir la gestión del talento con el análisis de datos y la tecnología aplicada a RR. HH. (HR Tech).
+            </p>
+            <p data-i18n="about.bioP2">
+              Trabajo en la construcción de indicadores de dotación, análisis de reclutamiento, modelos estadísticos y tableros ejecutivos para respaldar decisiones basadas en evidencia. Actualmente busco oportunidades remotas en People Analytics, análisis de datos o HR Tech.
+            </p>
+            <!-- TODO: Podés sumar aquí un tercer párrafo breve con logros reales de tu CV cuando los cargues -->
+          </div>
+
+          <!-- TODO: Completar esta línea de tiempo con tus fechas, instituciones, empresas y roles reales de tu CV (y actualizar js/main.js) -->
+          <div class="about-timeline card reveal">
+            <h3 class="subsection-title" data-i18n="about.timelineHeading">Experiencia y formación</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta" data-i18n="about.t1.meta">[TODO: Año – Actualidad] · [TODO: Empresa / Rol]</div>
+                <h4 class="timeline-title" data-i18n="about.t1.title">Experiencia en RR. HH. / Análisis de Datos</h4>
+                <p class="timeline-desc" data-i18n="about.t1.desc">
+                  [TODO: Describir brevemente responsabilidades y resultados reales de tu experiencia laboral según tu CV.]
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta" data-i18n="about.t2.meta">[TODO: Año] · [TODO: Institución educativa]</div>
+                <h4 class="timeline-title" data-i18n="about.t2.title">Formación en Programación Full Stack</h4>
+                <p class="timeline-desc" data-i18n="about.t2.desc">
+                  Capacitación orientada al desarrollo web y manejo de bases de datos, complementada con proyectos de análisis de datos en Python, R y SQL.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta" data-i18n="about.t3.meta">[TODO: Año] · [TODO: Universidad]</div>
+                <h4 class="timeline-title" data-i18n="about.t3.title">Licenciatura en Recursos Humanos</h4>
+                <p class="timeline-desc" data-i18n="about.t3.desc">
+                  Formación universitaria en gestión de personas, reclutamiento, compensaciones y desarrollo organizacional.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. HABILIDADES Y CERTIFICACIONES ==================== -->
+    <section class="section section-alt" id="habilidades">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="skills.title">Habilidades</h2>
+          <p class="section-lead" data-i18n="skills.lead">
+            Herramientas técnicas, conocimientos de gestión del talento y certificaciones.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3 class="skill-card-title" data-i18n="skills.data.title">Análisis de datos y BI</h3>
+            <ul class="tag-list">
+              <li class="tag">Python (pandas, numpy)</li>
+              <li class="tag">scikit-learn &amp; SHAP</li>
+              <li class="tag">lifelines</li>
+              <li class="tag">R (tidyverse, ggplot2)</li>
+              <li class="tag">SQL / SQLite</li>
+              <li class="tag">Power BI</li>
+              <li class="tag">Excel (Tablas dinámicas, KPIs)</li>
+              <li class="tag">Plotly &amp; Streamlit</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 class="skill-card-title" data-i18n="skills.dev.title">Programación</h3>
+            <ul class="tag-list">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Python</li>
+              <li class="tag">SQL / SQLAlchemy</li>
+              <li class="tag">pytest</li>
+              <li class="tag">Git &amp; GitHub</li>
+              <!-- TODO: Agregar tecnologías Full Stack de tu formación (ej. React, Node.js, PostgreSQL, etc.) -->
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 class="skill-card-title" data-i18n="skills.hr.title">RR. HH.</h3>
+            <ul class="tag-list">
+              <li class="tag">People Analytics</li>
+              <li class="tag">HR Tech</li>
+              <li class="tag" data-i18n="skills.hr.retention">Retención y rotación de talento</li>
+              <li class="tag" data-i18n="skills.hr.recruiting">Canales de reclutamiento</li>
+              <li class="tag" data-i18n="skills.hr.comp">Equidad salarial y compa-ratio</li>
+              <!-- TODO: Sumar competencias específicas de RR. HH. según tu experiencia en el CV -->
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 class="skill-card-title" data-i18n="skills.lang.title">Idiomas</h3>
+            <ul class="lang-list">
+              <li>
+                <span class="lang-name" data-i18n="skills.lang.esName">Español</span>
+                <span class="lang-level" data-i18n="skills.lang.esLevel">Nativo</span>
+              </li>
+              <li>
+                <span class="lang-name" data-i18n="skills.lang.enName">Inglés</span>
+                <!-- TODO: Indicar tu nivel real de inglés (ej. B2 Intermedio alto / C1 Avanzado) y actualizar js/main.js -->
+                <span class="lang-level" data-i18n="skills.lang.enLevel">[TODO: Indicar nivel, ej. B2 / C1]</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Certificaciones -->
+        <div class="certifications-box card reveal">
+          <h3 class="subsection-title" data-i18n="skills.certs.title">Certificaciones</h3>
+          <!-- TODO: Reemplazar los elementos de ejemplo con tus certificaciones reales (nombre, entidad emisora, año y enlace de credencial si tenés) -->
+          <ul class="cert-list">
+            <li class="cert-item">
+              <span class="cert-name" data-i18n="skills.certs.c1Name">[TODO: Nombre de certificación 1]</span>
+              <span class="cert-meta" data-i18n="skills.certs.c1Meta">[TODO: Entidad emisora · Año]</span>
+            </li>
+            <li class="cert-item">
+              <span class="cert-name" data-i18n="skills.certs.c2Name">[TODO: Nombre de certificación 2]</span>
+              <span class="cert-meta" data-i18n="skills.certs.c2Meta">[TODO: Entidad emisora · Año]</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACTO ==================== -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-card card reveal">
+          <div class="contact-info">
+            <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+            <p class="section-lead" data-i18n="contact.lead">
+              ¿Buscás un perfil que combine RR. HH., datos y tecnología para trabajo remoto? Conversemos.
+            </p>
+            <div class="contact-cv">
+              <!-- TODO: Verificar que el archivo assets/cv/CV-Nicolas-Pereira.pdf exista antes de publicar -->
+              <a class="btn btn-primary" href="assets/cv/CV-Nicolas-Pereira.pdf" download="CV-Nicolas-Pereira.pdf" data-i18n="contact.downloadCv">
+                Descargar CV (PDF)
+              </a>
+            </div>
+          </div>
+
+          <ul class="contact-links">
+            <li>
+              <!-- TODO: Reemplazar con tu dirección de email real en href y en el texto visible -->
+              <a class="contact-link" href="mailto:tu-email@ejemplo.com">
+                <svg class="contact-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>
+                  <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+                  <span class="contact-value">tu-email@ejemplo.com</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <!-- TODO: Reemplazar con la URL real de tu perfil de LinkedIn -->
+              <a class="contact-link" href="https://www.linkedin.com/in/tu-perfil-linkedin/" target="_blank" rel="noopener noreferrer">
+                <svg class="contact-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">/in/tu-perfil-linkedin</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <!-- TODO: Confirmar que esta URL corresponde a tu perfil principal de GitHub -->
+              <a class="contact-link" href="https://github.com/nBenjaminPr" target="_blank" rel="noopener noreferrer">
+                <svg class="contact-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+                <span>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">@nBenjaminPr</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 7. FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Nicolás Benjamín Pereira · <span data-i18n="footer.note">Portfolio profesional</span>
+      </p>
+      <a class="footer-top" href="#inicio" data-i18n="footer.backToTop">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- Aviso accesible para botones de demo pendientes -->
+  <div class="toast" id="demo-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

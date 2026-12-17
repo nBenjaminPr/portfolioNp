@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Placeholder de foto de perfil">
+  <rect width="400" height="400" fill="#EFF6FF"/>
+  <circle cx="200" cy="154" r="64" fill="#BFDBFE"/>
+  <path d="M92 346c0-59.647 48.353-108 108-108s108 48.353 108 108" fill="#BFDBFE"/>
+  <text x="200" y="376" text-anchor="middle" fill="#1E40AF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">assets/img/foto.jpg</text>
+</svg>
