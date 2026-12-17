@@ -1,63 +1,74 @@
 # Portfolio Personal — Nicolás Benjamín Pereira
 
-Portfolio web estático (HTML, CSS y JavaScript puros) listo para publicar en GitHub Pages con rutas relativas, selector de idioma ES/EN y modo claro/oscuro.
+Portfolio web estático en HTML, CSS y JavaScript puros, dividido en dos páginas (`index.html` y `proyectos.html`), con estilo oscuro por defecto, acento azul, selector bilingüe ES/EN y soporte para GitHub Pages mediante rutas relativas.
 
-## Estructura de archivos
+## Estructura del proyecto
 
 ```text
 ├── index.html
+├── proyectos.html
 ├── css/
 │   └── styles.css
 ├── js/
-│   └── main.js
+│   ├── experience.js   # Puestos de experiencia laboral (ES / EN)
+│   ├── education.js    # Estudios, cursos, certificaciones e idiomas (ES / EN)
+│   ├── projects.js     # Catálogo completo de proyectos y capturas (ES / EN)
+│   └── main.js         # Traducciones generales, tema, filtros, modal e interacciones
 ├── assets/
-│   ├── img/       # Foto de perfil, favicon y capturas de proyectos
-│   └── cv/        # Colocar aquí CV-Nicolas-Pereira.pdf
+│   ├── img/            # Foto de perfil, favicon y capturas de proyectos
+│   └── cv/             # Colocar aquí CV-Nicolas-Pereira.pdf
 └── README.md
 ```
 
-## Cómo editar los textos y archivos personales
+## Cómo agregar experiencia, formación y proyectos
 
-1. **Textos e información personal (`index.html` y `js/main.js`):**
-   - Buscá todos los comentarios `<!-- TODO: ... -->` en `index.html` y `// TODO: ...` en `js/main.js`.
-   - Como el sitio es bilingüe (ES/EN) mediante atributos `data-i18n`, cada vez que modifiques un texto traducible en `index.html`, actualizá también su clave correspondiente dentro del objeto `TRANSLATIONS` en `js/main.js` (para `es` y `en`).
-2. **Foto de perfil y capturas de proyectos (`assets/img/`):**
-   - Guardá tu foto como `assets/img/foto.jpg` y actualizá el `src` en `index.html`.
-   - Guardá las capturas de tus repositorios en `assets/img/` y actualizá el `src` en cada tarjeta de proyecto.
-3. **CV descargable (`assets/cv/`):**
-   - Guardá tu currículum en PDF como `assets/cv/CV-Nicolas-Pereira.pdf`.
+### 1. Experiencia (`js/experience.js`)
+- Abrí `js/experience.js` y editá el array `window.PORTFOLIO_EXPERIENCE`.
+- Cada objeto representa un puesto con bloques `es` y `en` (`role`, `company`, `period`, `summary`, `achievements`).
+- Para sumar un puesto nuevo, copiá uno de los objetos al inicio o al final del array; las tarjetas expandibles en `index.html` se generan automáticamente.
+
+### 2. Formación, certificaciones e idiomas (`js/education.js`)
+- Abrí `js/education.js` y completá las listas dentro de `window.PORTFOLIO_EDUCATION`:
+  - `studies`: estudios formales.
+  - `complementary`: cursos y formación complementaria.
+  - `certifications`: certificaciones.
+  - `languages`: idiomas y porcentaje visual (`levelPercent` de `0` a `100`).
+
+### 3. Proyectos (`js/projects.js`)
+- Abrí `js/projects.js` y editá `window.PORTFOLIO_PROJECTS`.
+- Cada objeto incluye:
+  - `featured`: `true` si querés mostrarlo en los 3 destacados de `index.html`.
+  - `categories`: etiquetas para los filtros de `proyectos.html` (`"Power BI"`, `"SQL"`, `"Python"`, `"Excel"`, `"RR. HH."`).
+  - `tags`: tecnologías mostradas en la tarjeta y el modal.
+  - `images`: capturas para el carrusel del modal (guardalas en `assets/img/`).
+  - `repoUrl` y `demoUrl` (si todavía no hay demo, dejá `""`).
+  - `es` y `en`: `title`, `shortDesc`, `problem`, `whatIDid` y `result`.
+
+## Cómo editar otros textos, foto y CV
+
+- **Textos generales y traducciones:** editá `index.html`, `proyectos.html` y el objeto `TRANSLATIONS` en `js/main.js`.
+- **Foto de perfil:** guardala en `assets/img/foto.jpg` y actualizá el `src` en `index.html`.
+- **CV descargable:** guardalo en `assets/cv/CV-Nicolas-Pereira.pdf`.
+- **Contacto y Open Graph:** buscá los comentarios `<!-- TODO: ... -->` en `index.html` y `proyectos.html`.
 
 ## Cómo cambiar el color de acento
 
 1. Abrí `css/styles.css`.
-2. Al inicio del archivo, dentro de `:root`, editá las variables del color azul:
-
-```css
-:root {
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --accent-soft: #eff6ff;
-  --accent-border: #bfdbfe;
-}
-```
-
-3. Si usás modo oscuro, ajustá también el bloque `[data-theme="dark"]` justo debajo.
+2. Modificá `--accent`, `--accent-hover`, `--accent-soft` y `--accent-border` tanto en `:root` (modo claro) como en `[data-theme="dark"]` (modo oscuro por defecto).
 
 ## Cómo publicarlo en GitHub Pages paso a paso
 
-1. Creá un repositorio nuevo en GitHub (por ejemplo, `portfolio` o `nBenjaminPr.github.io` si querés que quede en la raíz de tu usuario).
-2. Subí todos los archivos del proyecto a la rama `main`:
+1. Creá un repositorio en GitHub (por ejemplo `portfolio` o `nBenjaminPr.github.io`).
+2. Subí todos los archivos a la rama `main`:
    ```bash
-   git init
    git add .
-   git commit -m "Initial portfolio release"
+   git commit -m "Update portfolio structure and projects page"
    git branch -M main
-   git remote add origin https://github.com/TU-USUARIO/TU-REPOSITORIO.git
    git push -u origin main
    ```
-3. En GitHub, entrá a **Settings → Pages**.
-4. En **Build and deployment**, elegí:
+3. Entrá a **Settings → Pages** en tu repositorio.
+4. En **Build and deployment**, seleccioná:
    - **Source:** `Deploy from a branch`
    - **Branch:** `main` y carpeta `/ (root)`
-5. Hacé clic en **Save**. En 1–2 minutos GitHub te mostrará la URL pública del sitio.
-6. Copiá esa URL final y actualizá las etiquetas `og:url` y `og:image` en `index.html`.
+5. Guardá los cambios y esperá 1–2 minutos a que aparezca la URL pública.
+6. Actualizá las etiquetas `og:url` y `og:image` en `index.html` y `proyectos.html` con esa URL final.

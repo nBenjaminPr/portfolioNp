@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Segunda vista placeholder: Canales de Reclutamiento">
+  <rect width="800" height="450" fill="#0F172A"/>
+  <rect x="24" y="24" width="752" height="402" rx="12" fill="#162032" stroke="#1E293B" stroke-width="2"/>
+  <rect x="48" y="48" width="250" height="16" rx="4" fill="#3B82F6"/>
+  <rect x="48" y="76" width="210" height="10" rx="3" fill="#334155"/>
+  <rect x="48" y="114" width="704" height="250" rx="8" fill="#111827" stroke="#1E293B"/>
+  <rect x="80" y="150" width="220" height="16" rx="4" fill="#3B82F6"/>
+  <rect x="80" y="182" width="380" height="12" rx="3" fill="#475569"/>
+  <rect x="80" y="210" width="310" height="12" rx="3" fill="#475569"/>
+  <rect x="80" y="250" width="440" height="12" rx="3" fill="#334155"/>
+  <rect x="80" y="278" width="340" height="12" rx="3" fill="#334155"/>
+  <text x="400" y="408" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13" font-weight="500">Slide 2 placeholder · Reemplazar por captura real (ej. análisis SQL / Python)</text>
+</svg>
