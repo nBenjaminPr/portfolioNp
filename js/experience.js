@@ -10,9 +10,9 @@ window.PORTFOLIO_EXPERIENCE = [
     id: 'exp-1',
     // TODO: completar con mi CV (puesto 1 - más reciente)
     es: {
-      role: '[TODO: Cargo / Puesto 1]',
-      company: '[TODO: Empresa u organización]',
-      period: '[TODO: Mes Año – Mes Año / Actualidad]',
+      role: 'Encargo de Recursos Humanos',
+      company: 'Daz Importadora',
+      period: '[Abril 2026 – Actualidad]',
       summary: '[TODO: Breve resumen de una línea sobre tu rol y el equipo.]',
       achievements: [
         '[TODO: Tarea o logro concreto 1 extraído de tu CV]',

@@ -31,17 +31,16 @@
         menuAria: 'Abrir menú de navegación'
       },
       hero: {
-        badge: 'Busco trabajo remoto · People Analytics & HR Tech',
+        badge: 'People Analytics & HR Tech',
         role: 'Licenciado en RR. HH. · Datos & Programación',
         value:
-          'Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a un equipo, de forma remota, donde pueda aportar las dos miradas.',
+          'Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a unequipo donde pueda aportar mis conocimientos',
         ctaProjects: 'Ver proyectos',
         ctaCv: 'Descargar CV',
         ctaContact: 'Hablemos',
         photoAlt: 'Foto de perfil de Nicolás Benjamín Pereira',
         factsAria: 'Resumen rápido',
-        factMode: 'Modalidad: 100% Remoto',
-        factFocus: 'Foco: People Analytics & HR Tech',
+        factFocus: 'People Analytics & HR Tech',
         factStack: 'Stack: SQL · Python · Power BI · Excel'
       },
       about: {
@@ -52,11 +51,11 @@
           'Me manejo con autonomía y disfruto resolver problemas concretos trabajando en equipo y comunicando hallazgos en lenguaje claro, sin vueltas. Busco sumarme de forma remota a un proyecto o equipo de People Analytics, análisis de datos o HR Tech donde pueda seguir aprendiendo y aportar criterio de RR. HH. junto con SQL, Python, Power BI y Excel.',
         approachHeading: 'Cómo trabajo',
         a1Title: 'Primero la pregunta de RR. HH.',
-        a1Desc: 'Antes de abrir Python o Power BI, me aseguro de entender qué necesita resolver el equipo.',
+        a1Desc: 'Me aseguro de entender qué necesita resolver el equipo.',
         a2Title: 'Criterio y confidencialidad',
         a2Desc: 'Vengo de RR. HH. y payroll: cuido los datos sensibles y cuento los resultados en lenguaje claro.',
         a3Title: 'De principio a fin',
-        a3Desc: 'Desde limpiar una planilla o consultar en SQL hasta armar un tablero o aplicación usable.'
+        a3Desc: 'Desde limpiar una planilla o consultar en tablas dinamicas hasta armar un tablero o aplicación usable.'
       },
       experience: {
         title: 'Experiencia',
@@ -80,23 +79,6 @@
           recruiting: 'Análisis de canales de reclutamiento',
           comp: 'Equidad salarial y compa-ratio'
         },
-        softHeading: 'Habilidades personales',
-        soft: {
-          s1Title: 'Comunicación clara',
-          s1Desc: 'Explico lo que muestran los datos sin tecnicismos innecesarios para que cualquiera en el equipo pueda usarlos.',
-          s2Title: 'Trato con las personas',
-          s2Desc: 'Vengo de RR. HH. y escucho antes de sacar conclusiones; detrás de cada registro hay una persona real.',
-          s3Title: 'Confidencialidad',
-          s3Desc: 'Trabajar con nóminas y datos sensibles me formó en el cuidado estricto de la privacidad de la información.',
-          s4Title: 'Autonomía',
-          s4Desc: 'Organizo mis tiempos, documento mi código y avanzo por mi cuenta, algo clave para trabajar en remoto.',
-          s5Title: 'Aprendizaje continuo',
-          s5Desc: 'Pasé de planillas manuales a programar en Python y SQL porque siempre busco aprender lo que me falta.',
-          s6Title: 'Resolución de problemas',
-          s6Desc: 'Antes de escribir una línea de código o armar un tablero, me aseguro de entender cuál es la pregunta real.',
-          s7Title: 'Trabajo en equipo',
-          s7Desc: 'Me siento cómodo colaborando entre áreas de negocio, RR. HH. y perfiles técnicos.'
-        }
       },
       projects: {
         featuredTitle: 'Proyectos destacados',
@@ -294,7 +276,7 @@
       if (saved === 'es' || saved === 'en') {
         return saved;
       }
-    } catch (e) {}
+    } catch (e) { }
 
     var browserLang = (navigator.languages && navigator.languages[0]) || navigator.language || 'es';
     return browserLang.toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
@@ -368,7 +350,7 @@
 
     try {
       localStorage.setItem(STORAGE_LANG_KEY, lang);
-    } catch (e) {}
+    } catch (e) { }
 
     renderExperience(skipRevealAnimation);
     renderEducation(skipRevealAnimation);
@@ -416,7 +398,7 @@
 
       try {
         localStorage.setItem(STORAGE_THEME_KEY, nextTheme);
-      } catch (e) {}
+      } catch (e) { }
     });
   }
 
@@ -1019,18 +1001,18 @@
       dotsEl.innerHTML =
         images.length > 1
           ? images
-              .map(function (_, idx) {
-                return (
-                  '<button type="button" class="carousel-dot' +
-                  (idx === modalSlideIndex ? ' is-active' : '') +
-                  '" data-slide-idx="' +
-                  idx +
-                  '" aria-label="Slide ' +
-                  (idx + 1) +
-                  '"></button>'
-                );
-              })
-              .join('')
+            .map(function (_, idx) {
+              return (
+                '<button type="button" class="carousel-dot' +
+                (idx === modalSlideIndex ? ' is-active' : '') +
+                '" data-slide-idx="' +
+                idx +
+                '" aria-label="Slide ' +
+                (idx + 1) +
+                '"></button>'
+              );
+            })
+            .join('')
           : '';
 
       dotsEl.querySelectorAll('.carousel-dot').forEach(function (dot) {

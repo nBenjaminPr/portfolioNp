@@ -8,12 +8,12 @@ window.PORTFOLIO_EDUCATION = {
       // TODO: Completar institución y año según tu CV
       es: {
         title: 'Licenciatura en Recursos Humanos',
-        place: '[TODO: Universidad · Año]',
+        place: '[Universidad Santo Tomas de Aquino · 2016 - 2021]',
         tag: 'Grado'
       },
       en: {
         title: "Bachelor's Degree in Human Resources",
-        place: '[TODO: University · Year]',
+        place: '[Universidad Santo Tomas de Aquino · 2016 - 2021]',
         tag: 'Degree'
       }
     },
@@ -21,25 +21,25 @@ window.PORTFOLIO_EDUCATION = {
       // TODO: Completar institución y año según tu CV
       es: {
         title: 'Formación en Programación Full Stack',
-        place: '[TODO: Institución / Programa · Año]',
+        place: '[Rolling Code School / Full stack · 2023]',
         tag: 'Tech'
       },
       en: {
         title: 'Full Stack Programming Training',
-        place: '[TODO: Institution / Program · Year]',
+        place: '[Rolling Code School / Full stack · 2023]',
         tag: 'Tech'
       }
     },
     {
       // TODO: Dejar solo 1 o 2 cursos/certificaciones clave (el detalle completo queda en tu CV)
       es: {
-        title: '[TODO: Certificación o curso clave en Datos / BI]',
-        place: '[TODO: Entidad · Año]',
+        title: 'Business Intellingence Consulting',
+        place: '[Talento Tech · 2025]',
         tag: 'Certificación'
       },
       en: {
-        title: '[TODO: Key Data / BI Certification]',
-        place: '[TODO: Organization · Year]',
+        title: 'Business Intellingence Consulting',
+        place: '[Talento Tech · 2025]',
         tag: 'Certification'
       }
     }
@@ -53,9 +53,16 @@ window.PORTFOLIO_EDUCATION = {
     },
     {
       // TODO: Ajustar tu nivel real de inglés y el porcentaje visual (0-100)
-      levelPercent: 70,
-      es: { name: 'Inglés', level: '[TODO: Indicar nivel, ej. B2]' },
-      en: { name: 'English', level: '[TODO: Add level, e.g. B2]' }
-    }
+      levelPercent: 50,
+      es: { name: 'Inglés', level: 'B1' },
+      en: { name: 'English', level: 'B1' }
+    },
+    {
+      // TODO: Ajustar tu nivel real de inglés y el porcentaje visual (0-100)
+      levelPercent: 30,
+      es: { name: 'Italiano', level: 'A2' },
+      en: { name: 'Italian', level: 'A2' }
+    },
+
   ]
 };
