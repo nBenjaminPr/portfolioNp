@@ -23,15 +23,13 @@ Portfolio web estático en HTML, CSS y JavaScript puros, dividido en dos página
 ## Cómo agregar experiencia, formación y proyectos
 
 ### 1. Experiencia (`js/experience.js`)
-- Abrí `js/experience.js` y editá el array `window.PORTFOLIO_EXPERIENCE`.
+- Abrí `js/experience.js` y editá el array `window.PORTFOLIO_EXPERIENCE` (tenés 5 puestos plantilla listos).
 - Cada objeto representa un puesto con bloques `es` y `en` (`role`, `company`, `period`, `summary`, `achievements`).
-- Para sumar un puesto nuevo, copiá uno de los objetos al inicio o al final del array; las tarjetas expandibles en `index.html` se generan automáticamente.
+- Si necesitás menos o más puestos, borrá o copiá bloques dentro del array; las tarjetas expandibles en `index.html` se generan automáticamente.
 
-### 2. Formación, certificaciones e idiomas (`js/education.js`)
-- Abrí `js/education.js` y completá las listas dentro de `window.PORTFOLIO_EDUCATION`:
-  - `studies`: estudios formales.
-  - `complementary`: cursos y formación complementaria.
-  - `certifications`: certificaciones.
+### 2. Formación e idiomas (`js/education.js`)
+- Abrí `js/education.js` y completá las dos listas dentro de `window.PORTFOLIO_EDUCATION`:
+  - `relevant`: formación académica, técnica o certificación clave (solo lo más relevante para mostrar en el portfolio).
   - `languages`: idiomas y porcentaje visual (`levelPercent` de `0` a `100`).
 
 ### 3. Proyectos (`js/projects.js`)

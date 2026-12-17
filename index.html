@@ -54,11 +54,11 @@
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Saltar al contenido principal</a>
 
   <!-- ==================== NAVBAR COMPARTIDA ==================== -->
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="container navbar">
       <a class="brand" href="index.html" aria-label="Nicolás Benjamín Pereira">
         <span class="brand-mark" aria-hidden="true">NP</span>
-        <span class="brand-name">Nicolás Pereira</span>
+        <span>Nicolás Pereira</span>
       </a>
 
       <nav class="nav-links" id="primary-nav" aria-label="Navegación principal" data-i18n-aria-label="nav.ariaLabel">
@@ -116,7 +116,7 @@
     <!-- ==================== 1. HERO ==================== -->
     <section class="section hero" id="inicio">
       <div class="container hero-grid">
-        <div class="hero-content">
+        <div>
           <span class="availability-badge" data-i18n="hero.badge">Busco trabajo remoto · People Analytics &amp; HR Tech</span>
           <h1 class="hero-title">Nicolás Benjamín Pereira</h1>
           <p class="hero-subtitle" data-i18n="hero.role">Licenciado en RR. HH. · Datos &amp; Programación</p>
@@ -132,6 +132,12 @@
             </a>
             <a class="btn btn-ghost" href="#contacto" data-i18n="hero.ctaContact">Hablemos</a>
           </div>
+
+          <ul class="hero-facts" aria-label="Resumen rápido" data-i18n-aria-label="hero.factsAria">
+            <li data-i18n="hero.factMode">Modalidad: 100% Remoto</li>
+            <li data-i18n="hero.factFocus">Foco: People Analytics &amp; HR Tech</li>
+            <li data-i18n="hero.factStack">Stack: SQL · Python · Power BI · Excel</li>
+          </ul>
         </div>
 
         <div class="hero-media">
@@ -167,20 +173,22 @@
             </p>
           </div>
 
-          <!-- Contadores animados únicamente con datos reales verificados en el portfolio y READMEs -->
-          <div class="counters-grid reveal" aria-label="Resumen numérico de proyectos" data-i18n-aria-label="about.countersAria">
-            <div class="card counter-card">
-              <span class="counter-value" data-counter="3">3</span>
-              <span class="counter-label" data-i18n="about.c1Label">Proyectos públicos en GitHub</span>
-            </div>
-            <div class="card counter-card">
-              <span class="counter-value" data-counter="850">850</span>
-              <span class="counter-label" data-i18n="about.c2Label">Registros en el proyecto de retención</span>
-            </div>
-            <div class="card counter-card">
-              <span class="counter-value" data-counter="27">27</span>
-              <span class="counter-label" data-i18n="about.c3Label">Tests automatizados con pytest</span>
-            </div>
+          <div class="card approach-card reveal">
+            <h3 class="subsection-title" data-i18n="about.approachHeading">Cómo trabajo</h3>
+            <ul class="approach-list">
+              <li>
+                <strong data-i18n="about.a1Title">Primero la pregunta de RR. HH.</strong>
+                <span data-i18n="about.a1Desc">Antes de abrir Python o Power BI, me aseguro de entender qué necesita resolver el equipo.</span>
+              </li>
+              <li>
+                <strong data-i18n="about.a2Title">Criterio y confidencialidad</strong>
+                <span data-i18n="about.a2Desc">Vengo de RR. HH. y payroll: cuido los datos sensibles y cuento los resultados en lenguaje claro.</span>
+              </li>
+              <li>
+                <strong data-i18n="about.a3Title">De principio a fin</strong>
+                <span data-i18n="about.a3Desc">Desde limpiar una planilla o consultar en SQL hasta armar un tablero o aplicación usable.</span>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
@@ -207,7 +215,7 @@
         <div class="section-header reveal">
           <h2 class="section-title" data-i18n="education.title">Formación</h2>
           <p class="section-lead" data-i18n="education.lead">
-            Estudios formales, cursos, certificaciones e idiomas.
+            Lo más relevante de mi base en RR. HH., programación e idiomas (el detalle completo está en mi CV).
           </p>
         </div>
 
@@ -244,8 +252,8 @@
               </div>
             </div>
 
-            <div class="tab-panels">
-              <div class="tab-panel is-active" role="tabpanel" data-skill-panel="data">
+            <div>
+              <div role="tabpanel" data-skill-panel="data">
                 <ul class="chip-list">
                   <li class="chip">SQL / SQLite</li>
                   <li class="chip">Python (pandas, numpy)</li>
@@ -257,7 +265,7 @@
                 </ul>
               </div>
 
-              <div class="tab-panel" role="tabpanel" data-skill-panel="dev" hidden>
+              <div role="tabpanel" data-skill-panel="dev" hidden>
                 <ul class="chip-list">
                   <li class="chip">HTML5 &amp; CSS3</li>
                   <li class="chip">JavaScript</li>
@@ -268,7 +276,7 @@
                 </ul>
               </div>
 
-              <div class="tab-panel" role="tabpanel" data-skill-panel="hr" hidden>
+              <div role="tabpanel" data-skill-panel="hr" hidden>
                 <ul class="chip-list">
                   <li class="chip">People Analytics</li>
                   <li class="chip">HR Tech</li>
@@ -341,7 +349,7 @@
         </div>
 
         <!-- Las 3 tarjetas destacadas se generan desde js/projects.js -->
-        <div class="projects-grid featured-grid" id="featured-projects-grid"></div>
+        <div class="projects-grid" id="featured-projects-grid"></div>
       </div>
     </section>
 
@@ -349,7 +357,7 @@
     <section class="section" id="contacto">
       <div class="container">
         <div class="contact-card card reveal">
-          <div class="contact-info">
+          <div>
             <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
             <p class="section-lead" data-i18n="contact.lead">
               ¿Te interesa mi perfil o querés charlar sobre una búsqueda remota? Escribime por el canal que te quede más cómodo.
@@ -438,7 +446,7 @@
       </button>
 
       <div class="modal-carousel">
-        <img id="modal-img" src="assets/img/proyecto-people-analytics.svg" alt="">
+        <img id="modal-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
         <button type="button" class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Captura anterior" data-i18n-aria-label="modal.prevAria">‹</button>
         <button type="button" class="carousel-btn carousel-next" id="carousel-next" aria-label="Captura siguiente" data-i18n-aria-label="modal.nextAria">›</button>
         <div class="carousel-dots" id="carousel-dots"></div>

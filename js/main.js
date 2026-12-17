@@ -38,7 +38,11 @@
         ctaProjects: 'Ver proyectos',
         ctaCv: 'Descargar CV',
         ctaContact: 'Hablemos',
-        photoAlt: 'Foto de perfil de Nicolás Benjamín Pereira'
+        photoAlt: 'Foto de perfil de Nicolás Benjamín Pereira',
+        factsAria: 'Resumen rápido',
+        factMode: 'Modalidad: 100% Remoto',
+        factFocus: 'Foco: People Analytics & HR Tech',
+        factStack: 'Stack: SQL · Python · Power BI · Excel'
       },
       about: {
         title: 'Sobre mí',
@@ -46,10 +50,13 @@
           'Vengo del mundo de Recursos Humanos y payroll, donde aprendí de cerca la importancia de la confidencialidad, la escucha activa y el trato cotidiano con las personas. Con el tiempo, la curiosidad por entender mejor lo que pasaba en los equipos me llevó a aprender programación Full Stack y análisis de datos, sumando herramientas técnicas sin perder el foco humano.',
         bioP2:
           'Me manejo con autonomía y disfruto resolver problemas concretos trabajando en equipo y comunicando hallazgos en lenguaje claro, sin vueltas. Busco sumarme de forma remota a un proyecto o equipo de People Analytics, análisis de datos o HR Tech donde pueda seguir aprendiendo y aportar criterio de RR. HH. junto con SQL, Python, Power BI y Excel.',
-        countersAria: 'Resumen numérico de proyectos',
-        c1Label: 'Proyectos públicos en GitHub',
-        c2Label: 'Registros en el proyecto de retención',
-        c3Label: 'Tests automatizados con pytest'
+        approachHeading: 'Cómo trabajo',
+        a1Title: 'Primero la pregunta de RR. HH.',
+        a1Desc: 'Antes de abrir Python o Power BI, me aseguro de entender qué necesita resolver el equipo.',
+        a2Title: 'Criterio y confidencialidad',
+        a2Desc: 'Vengo de RR. HH. y payroll: cuido los datos sensibles y cuento los resultados en lenguaje claro.',
+        a3Title: 'De principio a fin',
+        a3Desc: 'Desde limpiar una planilla o consultar en SQL hasta armar un tablero o aplicación usable.'
       },
       experience: {
         title: 'Experiencia',
@@ -57,10 +64,8 @@
       },
       education: {
         title: 'Formación',
-        lead: 'Estudios formales, cursos, certificaciones e idiomas.',
-        studiesHeading: 'Estudios',
-        complementaryHeading: 'Formación complementaria',
-        certsHeading: 'Certificaciones',
+        lead: 'Lo más relevante de mi base en RR. HH., programación e idiomas (el detalle completo está en mi CV).',
+        relevantHeading: 'Base académica y técnica',
         langsHeading: 'Idiomas'
       },
       skills: {
@@ -170,7 +175,11 @@
         ctaProjects: 'View projects',
         ctaCv: 'Download CV',
         ctaContact: "Let's talk",
-        photoAlt: 'Profile photo of Nicolás Benjamín Pereira'
+        photoAlt: 'Profile photo of Nicolás Benjamín Pereira',
+        factsAria: 'Quick summary',
+        factMode: 'Availability: 100% Remote',
+        factFocus: 'Focus: People Analytics & HR Tech',
+        factStack: 'Stack: SQL · Python · Power BI · Excel'
       },
       about: {
         title: 'About me',
@@ -178,10 +187,13 @@
           'My background is in Human Resources and payroll, where working closely with people taught me how much confidentiality, active listening, and everyday empathy matter. Over time, wanting to understand team dynamics more clearly pushed me to learn Full Stack programming and data analysis—adding technical depth without losing the human side.',
         bioP2:
           "I work well independently, enjoy solving practical problems alongside a team, and like explaining findings in plain language. I'm looking for a remote role in People Analytics, data analysis, or HR Tech where I can keep learning and bring both HR judgment and hands-on skills in SQL, Python, Power BI, and Excel.",
-        countersAria: 'Project numbers summary',
-        c1Label: 'Public projects on GitHub',
-        c2Label: 'Records analyzed in my retention project',
-        c3Label: 'Automated tests with pytest'
+        approachHeading: 'How I work',
+        a1Title: 'Start with the HR question',
+        a1Desc: 'Before opening Python or Power BI, I make sure I understand what the team actually needs to solve.',
+        a2Title: 'Confidentiality & clarity',
+        a2Desc: 'Coming from HR and payroll, I handle sensitive data carefully and share findings in plain language.',
+        a3Title: 'End-to-end delivery',
+        a3Desc: 'From cleaning a spreadsheet or querying SQL to building a dashboard or usable web tool.'
       },
       experience: {
         title: 'Experience',
@@ -189,10 +201,8 @@
       },
       education: {
         title: 'Education',
-        lead: 'Formal degrees, courses, certifications, and languages.',
-        studiesHeading: 'Studies',
-        complementaryHeading: 'Additional training',
-        certsHeading: 'Certifications',
+        lead: 'The core academic, tech, and language highlights behind my work (full list in my CV).',
+        relevantHeading: 'Academic & tech background',
         langsHeading: 'Languages'
       },
       skills: {
@@ -319,7 +329,7 @@
 
   /* ==================== Idioma ==================== */
 
-  function applyLanguage(lang) {
+  function applyLanguage(lang, skipRevealAnimation) {
     var dict = TRANSLATIONS[lang] || TRANSLATIONS.es;
     currentLang = lang;
     document.documentElement.setAttribute('lang', lang);
@@ -360,20 +370,20 @@
       localStorage.setItem(STORAGE_LANG_KEY, lang);
     } catch (e) {}
 
-    renderExperience();
-    renderEducation();
-    renderFeaturedProjects();
-    renderAllProjects();
+    renderExperience(skipRevealAnimation);
+    renderEducation(skipRevealAnimation);
+    renderFeaturedProjects(skipRevealAnimation);
+    renderAllProjects(skipRevealAnimation);
   }
 
   function initLanguageSwitcher() {
-    applyLanguage(currentLang);
+    applyLanguage(currentLang, false);
 
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var selected = btn.getAttribute('data-lang');
         if (selected && selected !== currentLang) {
-          applyLanguage(selected);
+          applyLanguage(selected, true);
         }
       });
     });
@@ -511,16 +521,17 @@
     }
   }
 
-  function observeReveals(root) {
+  function observeReveals(root, forceVisible) {
     var revealEls = (root || document).querySelectorAll('.reveal');
 
-    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+    if (forceVisible || prefersReducedMotion || !('IntersectionObserver' in window)) {
       revealEls.forEach(function (el) {
         el.classList.add('is-visible');
       });
       return;
     }
 
+    var viewportHeight = window.innerHeight || document.documentElement.clientHeight;
     var observer = new IntersectionObserver(
       function (entries, obs) {
         entries.forEach(function (entry) {
@@ -530,63 +541,17 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -24px 0px' }
+      { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
     );
 
     revealEls.forEach(function (el) {
-      if (!el.classList.contains('is-visible')) {
+      if (el.classList.contains('is-visible')) return;
+      var rect = el.getBoundingClientRect();
+      if (rect.top <= viewportHeight) {
+        el.classList.add('is-visible');
+      } else {
         observer.observe(el);
       }
-    });
-  }
-
-  function initAnimatedCounters() {
-    var counters = document.querySelectorAll('[data-counter]');
-    if (!counters.length) return;
-
-    function animateCounter(el) {
-      var target = parseInt(el.getAttribute('data-counter'), 10);
-      if (isNaN(target)) return;
-
-      if (prefersReducedMotion) {
-        el.textContent = String(target);
-        return;
-      }
-
-      var duration = 700;
-      var start = performance.now();
-
-      function tick(now) {
-        var progress = Math.min(1, (now - start) / duration);
-        var eased = 1 - Math.pow(1 - progress, 3);
-        el.textContent = String(Math.round(target * eased));
-        if (progress < 1) {
-          requestAnimationFrame(tick);
-        }
-      }
-
-      requestAnimationFrame(tick);
-    }
-
-    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-      counters.forEach(animateCounter);
-      return;
-    }
-
-    var observer = new IntersectionObserver(
-      function (entries, obs) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            animateCounter(entry.target);
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.4 }
-    );
-
-    counters.forEach(function (counter) {
-      observer.observe(counter);
     });
   }
 
@@ -617,7 +582,7 @@
 
   /* ==================== Experiencia (js/experience.js) ==================== */
 
-  function renderExperience() {
+  function renderExperience(skipRevealAnimation) {
     var list = document.getElementById('experience-list');
     var items = window.PORTFOLIO_EXPERIENCE;
     if (!list || !Array.isArray(items)) return;
@@ -683,71 +648,36 @@
       });
     });
 
-    observeReveals(list);
+    observeReveals(list, skipRevealAnimation);
   }
 
-  /* ==================== Formación (js/education.js) ==================== */
+  /* ==================== Formación compacta (js/education.js) ==================== */
 
-  function renderEducation() {
+  function renderEducation(skipRevealAnimation) {
     var container = document.getElementById('education-container');
     var edu = window.PORTFOLIO_EDUCATION;
     if (!container || !edu) return;
 
     var labels = (TRANSLATIONS[currentLang] || TRANSLATIONS.es).education;
 
-    var studiesHtml = (edu.studies || [])
-      .map(function (s) {
-        var d = s[currentLang] || s.es;
+    var relevantHtml = (edu.relevant || [])
+      .map(function (item) {
+        var d = item[currentLang] || item.es;
         return (
           '<li class="edu-item">' +
-          '  <span class="edu-period">' +
-          escapeHtml(d.period) +
-          '</span>' +
-          '  <h4 class="edu-title">' +
+          '  <div class="edu-row">' +
+          '    <div>' +
+          '      <h4 class="edu-title">' +
           escapeHtml(d.title) +
           '</h4>' +
-          '  <div class="edu-place">' +
-          escapeHtml(d.institution) +
+          '      <div class="edu-place">' +
+          escapeHtml(d.place) +
           '</div>' +
-          (d.detail ? '<p class="edu-detail">' + escapeHtml(d.detail) + '</p>' : '') +
-          '</li>'
-        );
-      })
-      .join('');
-
-    var compHtml = (edu.complementary || [])
-      .map(function (c) {
-        var d = c[currentLang] || c.es;
-        return (
-          '<li class="edu-item">' +
-          '  <span class="edu-period">' +
-          escapeHtml(d.period) +
+          '    </div>' +
+          '    <span class="edu-badge">' +
+          escapeHtml(d.tag) +
           '</span>' +
-          '  <h4 class="edu-title">' +
-          escapeHtml(d.title) +
-          '</h4>' +
-          '  <div class="edu-place">' +
-          escapeHtml(d.institution) +
-          '</div>' +
-          '</li>'
-        );
-      })
-      .join('');
-
-    var certsHtml = (edu.certifications || [])
-      .map(function (cert) {
-        var d = cert[currentLang] || cert.es;
-        return (
-          '<li class="edu-item">' +
-          '  <span class="edu-period">' +
-          escapeHtml(d.year) +
-          '</span>' +
-          '  <h4 class="edu-title">' +
-          escapeHtml(d.title) +
-          '</h4>' +
-          '  <div class="edu-place">' +
-          escapeHtml(d.issuer) +
-          '</div>' +
+          '  </div>' +
           '</li>'
         );
       })
@@ -777,19 +707,9 @@
 
     container.innerHTML =
       '<article class="card edu-card reveal"><h3 class="subsection-title">' +
-      escapeHtml(labels.studiesHeading) +
+      escapeHtml(labels.relevantHeading) +
       '</h3><ul class="edu-list">' +
-      studiesHtml +
-      '</ul></article>' +
-      '<article class="card edu-card reveal"><h3 class="subsection-title">' +
-      escapeHtml(labels.complementaryHeading) +
-      '</h3><ul class="edu-list">' +
-      compHtml +
-      '</ul></article>' +
-      '<article class="card edu-card reveal"><h3 class="subsection-title">' +
-      escapeHtml(labels.certsHeading) +
-      '</h3><ul class="edu-list">' +
-      certsHtml +
+      relevantHtml +
       '</ul></article>' +
       '<article class="card edu-card reveal"><h3 class="subsection-title">' +
       escapeHtml(labels.langsHeading) +
@@ -797,7 +717,7 @@
       langsHtml +
       '</ul></article>';
 
-    observeReveals(container);
+    observeReveals(container, skipRevealAnimation);
   }
 
   /* ==================== Habilidades (Pestañas) ==================== */
@@ -816,7 +736,6 @@
 
       panels.forEach(function (panel) {
         var active = panel.getAttribute('data-skill-panel') === tabName;
-        panel.classList.toggle('is-active', active);
         panel.hidden = !active;
       });
     }
@@ -900,10 +819,8 @@
       .join('');
 
     return (
-      '<article class="card project-card reveal" tabindex="0" role="button" data-project-id="' +
+      '<article class="card project-card reveal" data-project-id="' +
       escapeHtml(project.id) +
-      '" aria-label="' +
-      escapeHtml(data.title + ' — ' + dict.viewDetails) +
       '">' +
       '  <div class="project-thumb">' +
       '    <img src="' +
@@ -919,6 +836,9 @@
       '    <p class="project-desc">' +
       escapeHtml(data.shortDesc) +
       '</p>' +
+      '    <p class="project-highlight">' +
+      escapeHtml(data.result) +
+      '</p>' +
       '    <ul class="tag-list">' +
       tagsHtml +
       '</ul>' +
@@ -930,7 +850,7 @@
       '</button>' +
       '      <a class="btn btn-secondary btn-sm" href="' +
       escapeHtml(project.repoUrl) +
-      '" target="_blank" rel="noopener noreferrer" data-stop-card>' +
+      '" target="_blank" rel="noopener noreferrer">' +
       escapeHtml(dict.viewRepo) +
       '</a>' +
       '    </div>' +
@@ -942,28 +862,23 @@
   function bindCardInteractions(container) {
     if (!container) return;
 
-    container.querySelectorAll('[data-stop-card]').forEach(function (el) {
-      el.addEventListener('click', function (event) {
+    container.querySelectorAll('[data-open-modal]').forEach(function (btn) {
+      btn.addEventListener('click', function (event) {
         event.stopPropagation();
+        openProjectModal(btn.getAttribute('data-open-modal'), btn);
       });
     });
 
     container.querySelectorAll('.project-card[data-project-id]').forEach(function (card) {
-      card.addEventListener('click', function () {
-        openProjectModal(card.getAttribute('data-project-id'), card);
-      });
-
-      card.addEventListener('keydown', function (event) {
-        if (event.target !== card) return;
-        if (event.key === 'Enter' || event.key === ' ') {
-          event.preventDefault();
-          openProjectModal(card.getAttribute('data-project-id'), card);
-        }
+      card.addEventListener('click', function (event) {
+        if (event.target.closest('a, button')) return;
+        var openBtn = card.querySelector('[data-open-modal]');
+        openProjectModal(card.getAttribute('data-project-id'), openBtn || card);
       });
     });
   }
 
-  function renderFeaturedProjects() {
+  function renderFeaturedProjects(skipRevealAnimation) {
     var grid = document.getElementById('featured-projects-grid');
     var projects = window.PORTFOLIO_PROJECTS;
     if (!grid || !Array.isArray(projects)) return;
@@ -974,10 +889,10 @@
 
     grid.innerHTML = featured.map(buildProjectCardHTML).join('');
     bindCardInteractions(grid);
-    observeReveals(grid);
+    observeReveals(grid, skipRevealAnimation);
   }
 
-  function renderAllProjects() {
+  function renderAllProjects(skipRevealAnimation) {
     var grid = document.getElementById('all-projects-grid');
     var emptyState = document.getElementById('projects-empty-state');
     var projects = window.PORTFOLIO_PROJECTS;
@@ -1018,7 +933,7 @@
     if (emptyState) emptyState.hidden = true;
     grid.innerHTML = filtered.map(buildProjectCardHTML).join('');
     bindCardInteractions(grid);
-    observeReveals(grid);
+    observeReveals(grid, skipRevealAnimation);
   }
 
   function initProjectFilters() {
@@ -1028,10 +943,13 @@
     var pills = document.querySelectorAll('.filter-pill');
     var searchInput = document.getElementById('project-search');
     var resetBtn = document.getElementById('reset-filters-btn');
+    if (searchInput && searchInput.value) {
+      activeSearch = searchInput.value;
+    }
 
     function applyFilterTransition() {
       if (prefersReducedMotion) {
-        renderAllProjects();
+        renderAllProjects(true);
         return;
       }
 
@@ -1039,7 +957,9 @@
         card.classList.add('is-filtering-out');
       });
 
-      setTimeout(renderAllProjects, 130);
+      setTimeout(function () {
+        renderAllProjects(true);
+      }, 130);
     }
 
     pills.forEach(function (pill) {
@@ -1057,7 +977,7 @@
     if (searchInput) {
       searchInput.addEventListener('input', function () {
         activeSearch = searchInput.value || '';
-        renderAllProjects();
+        renderAllProjects(true);
       });
     }
 
@@ -1071,7 +991,7 @@
           p.classList.toggle('is-active', isAll);
           p.setAttribute('aria-pressed', String(isAll));
         });
-        renderAllProjects();
+        renderAllProjects(true);
       });
     }
   }
@@ -1285,7 +1205,6 @@
     initProjectFilters();
     initProjectModal();
     initLanguageSwitcher();
-    initAnimatedCounters();
     initNavSpy();
     observeReveals(document);
   });

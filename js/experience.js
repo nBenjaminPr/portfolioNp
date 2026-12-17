@@ -2,14 +2,13 @@
  * Datos de Experiencia Laboral
  * <!-- TODO: completar con mi CV -->
  *
- * Para agregar un puesto nuevo, copiá uno de los objetos del array,
- * completá los textos en español (es) e inglés (en) y guardá el archivo.
- * El HTML se genera automáticamente en index.html.
+ * Hay 5 espacios listos. Si necesitás menos, podés borrar los que sobren;
+ * si necesitás más, copiá cualquier bloque y cambiá el "id".
  */
 window.PORTFOLIO_EXPERIENCE = [
   {
     id: 'exp-1',
-    // TODO: completar con mi CV (puesto actual o más reciente)
+    // TODO: completar con mi CV (puesto 1 - más reciente)
     es: {
       role: '[TODO: Cargo / Puesto 1]',
       company: '[TODO: Empresa u organización]',
@@ -35,7 +34,7 @@ window.PORTFOLIO_EXPERIENCE = [
   },
   {
     id: 'exp-2',
-    // TODO: completar con mi CV (segundo puesto)
+    // TODO: completar con mi CV (puesto 2)
     es: {
       role: '[TODO: Cargo / Puesto 2]',
       company: '[TODO: Empresa u organización]',
@@ -59,7 +58,7 @@ window.PORTFOLIO_EXPERIENCE = [
   },
   {
     id: 'exp-3',
-    // TODO: completar con mi CV (tercer puesto o eliminar este bloque si no aplica)
+    // TODO: completar con mi CV (puesto 3)
     es: {
       role: '[TODO: Cargo / Puesto 3]',
       company: '[TODO: Empresa u organización]',
@@ -72,6 +71,54 @@ window.PORTFOLIO_EXPERIENCE = [
     },
     en: {
       role: '[TODO: Job Title / Role 3]',
+      company: '[TODO: Company or Organization]',
+      period: '[TODO: Month Year – Month Year]',
+      summary: '[TODO: One-line summary of your role.]',
+      achievements: [
+        '[TODO: Concrete responsibility or achievement 1 from your CV]',
+        '[TODO: Concrete responsibility or achievement 2 from your CV]'
+      ]
+    }
+  },
+  {
+    id: 'exp-4',
+    // TODO: completar con mi CV (puesto 4)
+    es: {
+      role: '[TODO: Cargo / Puesto 4]',
+      company: '[TODO: Empresa u organización]',
+      period: '[TODO: Mes Año – Mes Año]',
+      summary: '[TODO: Breve resumen de una línea sobre tu rol.]',
+      achievements: [
+        '[TODO: Tarea o logro concreto 1 extraído de tu CV]',
+        '[TODO: Tarea o logro concreto 2 extraído de tu CV]'
+      ]
+    },
+    en: {
+      role: '[TODO: Job Title / Role 4]',
+      company: '[TODO: Company or Organization]',
+      period: '[TODO: Month Year – Month Year]',
+      summary: '[TODO: One-line summary of your role.]',
+      achievements: [
+        '[TODO: Concrete responsibility or achievement 1 from your CV]',
+        '[TODO: Concrete responsibility or achievement 2 from your CV]'
+      ]
+    }
+  },
+  {
+    id: 'exp-5',
+    // TODO: completar con mi CV (puesto 5)
+    es: {
+      role: '[TODO: Cargo / Puesto 5]',
+      company: '[TODO: Empresa u organización]',
+      period: '[TODO: Mes Año – Mes Año]',
+      summary: '[TODO: Breve resumen de una línea sobre tu rol.]',
+      achievements: [
+        '[TODO: Tarea o logro concreto 1 extraído de tu CV]',
+        '[TODO: Tarea o logro concreto 2 extraído de tu CV]'
+      ]
+    },
+    en: {
+      role: '[TODO: Job Title / Role 5]',
       company: '[TODO: Company or Organization]',
       period: '[TODO: Month Year – Month Year]',
       summary: '[TODO: One-line summary of your role.]',
