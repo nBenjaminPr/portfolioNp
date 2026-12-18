@@ -46,7 +46,7 @@
       about: {
         title: 'Sobre mí',
         bioP1:
-          'Vengo del mundo de Recursos Humanos y payroll, donde aprendí de cerca la importancia de la confidencialidad, la escucha activa y el trato cotidiano con las personas. Con el tiempo, la curiosidad por entender mejor lo que pasaba en los equipos me llevó a aprender programación Full Stack y análisis de datos, sumando herramientas técnicas sin perder el foco humano.',
+          'Empecé en RR. HH. y liquidación de sueldos, y ahí aprendí algo que no sale en los manuales: detrás de cadarecibo hay una persona, y la confidencialidad y saber escuchar pesan tanto como saber de leyes y números. Con el tiempo quise hacer mejor ese trabajo, y por eso aprendí a programar. Hice la formación Full Stack y automaticé procesos reales, como los embargos judiciales sobre haberes. Después sumé SQL, Python y PowerBI para entender lo que pasa en los equipos con datos y no solo con intuición.',
         bioP2:
           'Me manejo con autonomía y disfruto resolver problemas concretos trabajando en equipo y comunicando hallazgos en lenguaje claro, sin vueltas. Busco sumarme de forma remota a un proyecto o equipo de People Analytics, análisis de datos o HR Tech donde pueda seguir aprendiendo y aportar criterio de RR. HH. junto con SQL, Python, Power BI y Excel.',
         approachHeading: 'Cómo trabajo',
@@ -74,10 +74,11 @@
         tabsAria: 'Categorías de herramientas',
         tabs: { data: 'Datos y BI', dev: 'Programación', hr: 'RR. HH.' },
         chips: {
-          excel: 'Excel (Tablas dinámicas y KPIs)',
-          retention: 'Retención y rotación de talento',
-          recruiting: 'Análisis de canales de reclutamiento',
-          comp: 'Equidad salarial y compa-ratio'
+          payroll: "Payroll",
+          recruitingGen: "Reclutamiento y selección",
+          kpis: "KPIs y tableros de RR. HH.",
+          automation: "Automatización de procesos",
+          remote: "Trabajo remoto y autogestión",
         },
       },
       projects: {
@@ -166,9 +167,9 @@
       about: {
         title: 'About me',
         bioP1:
-          'My background is in Human Resources and payroll, where working closely with people taught me how much confidentiality, active listening, and everyday empathy matter. Over time, wanting to understand team dynamics more clearly pushed me to learn Full Stack programming and data analysis—adding technical depth without losing the human side.',
+          'I started in HR and payroll, where I learned something no manual teaches: behind every payslip theres a person, and confidentiality and good listening matter as much as knowing the rules and the numbers. I wanted to do that work better, so I learned to code. I completed a Full Stack program and automated real processes, like court-ordered wage garnishments. Then I added SQL, Python and Power BI to understand what s happening inside teams through data, not just intuition.',
         bioP2:
-          "I work well independently, enjoy solving practical problems alongside a team, and like explaining findings in plain language. I'm looking for a remote role in People Analytics, data analysis, or HR Tech where I can keep learning and bring both HR judgment and hands-on skills in SQL, Python, Power BI, and Excel.",
+          "Today I run HR for a company on my own, so I'm used to organizing myself, making decisions and solving problems as they come. I'm looking to join a remote People Analytics, data analysis or HR Tech team where I can bring both perspectives: someone who understands people and someone who knows what to do with data.",
         approachHeading: 'How I work',
         a1Title: 'Start with the HR question',
         a1Desc: 'Before opening Python or Power BI, I make sure I understand what the team actually needs to solve.',

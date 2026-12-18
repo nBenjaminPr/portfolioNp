@@ -20,12 +20,12 @@ window.PORTFOLIO_PROJECTS = [
     // TODO: Reemplazar con capturas reales en assets/img/
     images: [
       {
-        src: 'assets/img/proyecto-people-analytics.svg',
+        src: 'assets/img/PreyectoIT1.png',
         altEs: 'Vista principal del dashboard de People Analytics en Streamlit',
         altEn: 'Main view of the People Analytics Streamlit dashboard'
       },
       {
-        src: 'assets/img/proyecto-people-analytics-2.svg',
+        src: 'assets/img/ProyectoIT2.png',
         altEs: 'Detalle de scoring de riesgo de rotación con SHAP',
         altEn: 'Turnover risk scoring detail with SHAP'
       }
