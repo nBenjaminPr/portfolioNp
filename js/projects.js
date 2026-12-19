@@ -20,12 +20,12 @@ window.PORTFOLIO_PROJECTS = [
     // TODO: Reemplazar con capturas reales en assets/img/
     images: [
       {
-        src: 'assets/img/PreyectoIT1.png',
+        src: 'assets/img/ProyectoIT2.png',
         altEs: 'Vista principal del dashboard de People Analytics en Streamlit',
         altEn: 'Main view of the People Analytics Streamlit dashboard'
       },
       {
-        src: 'assets/img/ProyectoIT2.png',
+        src: 'assets/img/PreyectoIT1.png',
         altEs: 'Detalle de scoring de riesgo de rotación con SHAP',
         altEn: 'Turnover risk scoring detail with SHAP'
       }
@@ -64,7 +64,7 @@ window.PORTFOLIO_PROJECTS = [
     // TODO: Reemplazar con capturas reales en assets/img/
     images: [
       {
-        src: 'assets/img/proyecto-business-analytics.svg',
+        src: 'assets/img/Analisis_ventas.png',
         altEs: 'Dashboard interactivo en Power BI del proyecto Superstore',
         altEn: 'Interactive Power BI dashboard for the Superstore project'
       },
@@ -108,7 +108,7 @@ window.PORTFOLIO_PROJECTS = [
     // TODO: Reemplazar con capturas reales en assets/img/
     images: [
       {
-        src: 'assets/img/proyecto-canal-reclutamiento.svg',
+        src: 'assets/img/Recluatamiento.png',
         altEs: 'Dashboard en Power BI sobre canales de reclutamiento',
         altEn: 'Power BI dashboard on recruitment channels'
       },
