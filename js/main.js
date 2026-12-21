@@ -34,7 +34,7 @@
         badge: 'People Analytics & HR Tech',
         role: 'Licenciado en RR. HH. · Datos & Programación',
         value:
-          'Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a unequipo donde pueda aportar mis conocimientos',
+          'Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a un equipo donde pueda aportar mis conocimientos',
         ctaProjects: 'Ver proyectos',
         ctaCv: 'Descargar CV',
         ctaContact: 'Hablemos',

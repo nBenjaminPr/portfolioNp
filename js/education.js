@@ -53,13 +53,13 @@ window.PORTFOLIO_EDUCATION = {
     },
     {
       // TODO: Ajustar tu nivel real de inglés y el porcentaje visual (0-100)
-      levelPercent: 50,
+      levelPercent: 40,
       es: { name: 'Inglés', level: 'B1' },
       en: { name: 'English', level: 'B1' }
     },
     {
       // TODO: Ajustar tu nivel real de inglés y el porcentaje visual (0-100)
-      levelPercent: 30,
+      levelPercent: 20,
       es: { name: 'Italiano', level: 'A2' },
       en: { name: 'Italian', level: 'A2' }
     },
