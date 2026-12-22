@@ -15,19 +15,17 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['Python', 'SQL', 'RR. HH.'],
     tags: ['Python', 'SQLite / SQLAlchemy', 'lifelines', 'scikit-learn', 'SHAP', 'Streamlit', 'Plotly', 'pytest'],
     repoUrl: 'https://github.com/nBenjaminPr/people-analytics-portfolio',
-    // TODO: Agregar URL real de la demo desplegada (ej. Streamlit Community Cloud) cuando esté online
     demoUrl: '',
-    // TODO: Reemplazar con capturas reales en assets/img/
     images: [
       {
         src: 'assets/img/ProyectoIT2.png',
-        altEs: 'Vista principal del dashboard de People Analytics en Streamlit',
-        altEn: 'Main view of the People Analytics Streamlit dashboard'
+        altEs: 'Dashboard de dotación de People Analytics: empleados activos por área, modalidad de trabajo, seniority y rango etario',
+        altEn: 'People Analytics headcount dashboard showing active employees by department, work mode, seniority, and age group'
       },
       {
-        src: 'assets/img/PreyectoIT1.png',
-        altEs: 'Detalle de scoring de riesgo de rotación con SHAP',
-        altEn: 'Turnover risk scoring detail with SHAP'
+        src: 'assets/img/ProyectoIT1.png',
+        altEs: 'Tablero ejecutivo de People Analytics con KPIs de dotación, rotación, retención Kaplan-Meier y evolución mensual',
+        altEn: 'People Analytics executive dashboard with KPIs for headcount, turnover, Kaplan-Meier retention, and monthly trends'
       }
     ],
     es: {
@@ -58,20 +56,14 @@ window.PORTFOLIO_PROJECTS = [
     featured: true,
     categories: ['Power BI', 'Excel'],
     tags: ['Power BI', 'Excel', 'Tablas dinámicas', 'KPIs'],
+    tagsEn: ['Power BI', 'Excel', 'Pivot tables', 'KPIs'],
     repoUrl: 'https://github.com/nBenjaminPr/Proyecto-Business-Analytics',
-    // TODO: Agregar URL real de la demo pública de Power BI cuando la publiques
     demoUrl: '',
-    // TODO: Reemplazar con capturas reales en assets/img/
     images: [
       {
         src: 'assets/img/Analisis_ventas.png',
-        altEs: 'Dashboard interactivo en Power BI del proyecto Superstore',
-        altEn: 'Interactive Power BI dashboard for the Superstore project'
-      },
-      {
-        src: 'assets/img/proyecto-business-analytics-2.svg',
-        altEs: 'Vista de análisis de ventas y rentabilidad por subcategoría',
-        altEn: 'Sales and profitability breakdown by subcategory'
+        altEs: 'Dashboard de Power BI de Superstore con KPIs de ventas, ganancias, ticket promedio, rentabilidad, desglose por subcategoría y mapa regional',
+        altEn: 'Superstore Power BI dashboard with sales, profit, average ticket, profitability KPIs, subcategory breakdown, and regional map'
       }
     ],
     es: {
@@ -103,19 +95,12 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['Python', 'SQL', 'Power BI', 'Excel', 'RR. HH.'],
     tags: ['Python', 'R', 'SQL', 'Power BI', 'Excel'],
     repoUrl: 'https://github.com/nBenjaminPr/Canal_reclutamiento',
-    // TODO: Agregar URL real de la demo cuando esté disponible
     demoUrl: '',
-    // TODO: Reemplazar con capturas reales en assets/img/
     images: [
       {
-        src: 'assets/img/Recluatamiento.png',
-        altEs: 'Dashboard en Power BI sobre canales de reclutamiento',
-        altEn: 'Power BI dashboard on recruitment channels'
-      },
-      {
-        src: 'assets/img/proyecto-canal-reclutamiento-2.svg',
-        altEs: 'Análisis de métricas en Python y SQL por canal de contratación',
-        altEn: 'Python and SQL metrics analysis by recruitment channel'
+        src: 'assets/img/Reclutamiento.png',
+        altEs: 'Dashboard de Power BI de canales de reclutamiento con filtros por país y canal, KPIs, tabla salarial, mapa mundial y gráficos de satisfacción y desempeño',
+        altEn: 'Recruitment channel Power BI dashboard with country and channel filters, KPIs, salary table, world map, and satisfaction and performance charts'
       }
     ],
     es: {

@@ -1,14 +1,11 @@
 /**
- * Datos de Experiencia Laboral
- * <!-- TODO: completar con mi CV -->
+ * Datos de Experiencia Laboral (ES / EN)
  *
- * Hay 5 espacios listos. Si necesitás menos, podés borrar los que sobren;
- * si necesitás más, copiá cualquier bloque y cambiá el "id".
+ * Para agregar un puesto nuevo, copiá cualquier bloque y cambiá el "id".
  */
 window.PORTFOLIO_EXPERIENCE = [
   {
     id: 'exp-1',
-    // TODO: completar con mi CV (puesto 1 - más reciente)
     es: {
       role: 'Encargado de Recursos Humanos',
       company: 'Daz Importadora',
@@ -21,20 +18,19 @@ window.PORTFOLIO_EXPERIENCE = [
       ]
     },
     en: {
-      role: '[TODO: Job Title / Role 1]',
-      company: '[TODO: Company or Organization]',
-      period: '[TODO: Month Year – Month Year / Present]',
-      summary: '[TODO: One-line summary of your role and team.]',
+      role: 'HR Lead',
+      company: 'Daz Importadora',
+      period: 'April 2026 – Present',
+      summary: 'I manage the full recruitment and onboarding cycle while organizing and automating HR processes.',
       achievements: [
-        '[TODO: Concrete responsibility or achievement 1 from your CV]',
-        '[TODO: Concrete responsibility or achievement 2 from your CV]',
-        '[TODO: Tools used in this role]'
+        'End-to-end recruitment and onboarding management, coordinating staffing needs with management teams.',
+        'Design of HR procedures, manuals, and induction materials for new hires.',
+        'Tools: Google Workspace, Google Apps Script, and Python to automate administrative tasks.'
       ]
     }
   },
   {
     id: 'exp-2',
-    // TODO: completar con mi CV (puesto 2)
     es: {
       role: 'Auxiliar de Recursos Humanos',
       company: 'Daz Importadora',
@@ -47,19 +43,19 @@ window.PORTFOLIO_EXPERIENCE = [
       ]
     },
     en: {
-      role: '[TODO: Job Title / Role 2]',
-      company: '[TODO: Company or Organization]',
-      period: '[TODO: Month Year – Month Year]',
-      summary: '[TODO: One-line summary of your role.]',
+      role: 'HR Assistant',
+      company: 'Daz Importadora',
+      period: 'August 2025 – April 2026',
+      summary: 'I supported the HR team with employee onboarding and offboarding as well as day-to-day inquiries from staff and managers.',
       achievements: [
-        '[TODO: Concrete responsibility or achievement 1 from your CV]',
-        '[TODO: Concrete responsibility or achievement 2 from your CV]'
+        'Onboarding and offboarding administration: documentation, employee registrations and terminations, and support for new hires.',
+        'Handling daily HR inquiries from employees and managers.',
+        'Sourcing, selection, and initial screening interviews to assess candidate profiles.'
       ]
     }
   },
   {
     id: 'exp-3',
-    // TODO: completar con mi CV (puesto 3)
     es: {
       role: 'Asistente de Reclutamiento y Selección (freelance, remoto)',
       company: 'Freelance',
@@ -72,19 +68,19 @@ window.PORTFOLIO_EXPERIENCE = [
       ]
     },
     en: {
-      role: '[TODO: Job Title / Role 3]',
-      company: '[TODO: Company or Organization]',
-      period: '[TODO: Month Year – Month Year]',
-      summary: '[TODO: One-line summary of your role.]',
+      role: 'Recruitment & Selection Assistant (Freelance, Remote)',
+      company: 'Freelance',
+      period: 'April 2025 – July 2025',
+      summary: 'I worked remotely supporting an HR manager at Daz Importadora and independently handling searches for other companies.',
       achievements: [
-        '[TODO: Concrete responsibility or achievement 1 from your CV]',
-        '[TODO: Concrete responsibility or achievement 2 from your CV]'
+        'Candidate sourcing, resume review, and shortlisting according to role requirements.',
+        'Initial outreach and phone screenings to evaluate fit, experience, and availability.',
+        'Channels: sharing job openings via WhatsApp and forwarding shortlisted profiles.'
       ]
     }
   },
   {
     id: 'exp-4',
-    // TODO: completar con mi CV (puesto 4)
     es: {
       role: 'Analista Payroll',
       company: 'Sanatorio 9 de Julio',
@@ -97,15 +93,15 @@ window.PORTFOLIO_EXPERIENCE = [
       ]
     },
     en: {
-      role: '[TODO: Job Title / Role 4]',
-      company: '[TODO: Company or Organization]',
-      period: '[TODO: Month Year – Month Year]',
-      summary: '[TODO: One-line summary of your role.]',
+      role: 'Payroll Analyst',
+      company: 'Sanatorio 9 de Julio',
+      period: 'August 2022 – April 2024',
+      summary: 'I handled payroll processing and personnel administration for over 700 employees.',
       achievements: [
-        '[TODO: Concrete responsibility or achievement 1 from your CV]',
-        '[TODO: Concrete responsibility or achievement 2 from your CV]'
+        'Payroll processing and tracking of payroll inputs: overtime, leave, vacations, and absenteeism.',
+        'Automated the management of court-ordered wage garnishments, significantly reducing processing time.',
+        'Support for employees and leaders, resolving inquiries clearly and promptly.'
       ]
     }
-  },
-
+  }
 ];

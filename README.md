@@ -1,72 +1,54 @@
 # Portfolio Personal — Nicolás Benjamín Pereira
 
-Portfolio web estático en HTML, CSS y JavaScript puros, dividido en dos páginas (`index.html` y `proyectos.html`), con estilo oscuro por defecto, acento azul, selector bilingüe ES/EN y soporte para GitHub Pages mediante rutas relativas.
+Portfolio web estático bilingüe (**ES / EN**) enfocado en **RR. HH., People Analytics, análisis de datos y automatización**, construido con HTML, CSS y JavaScript puros y listo para desplegar en **GitHub Pages**.
+
+## Características principales
+
+- **Bilingüe completo (ES / EN)** con detección automática del idioma del navegador y selector manual.
+- **Modo oscuro por defecto** con opción de cambio a modo claro (preferencia guardada en `localStorage`).
+- **Experiencia desplegable** en línea de tiempo y sección de **Formación e idiomas**.
+- **Habilidades organizadas por pestañas** (`Datos y BI`, `Programación`, `RR. HH.`).
+- **Catálogo de proyectos** en `proyectos.html` con filtros por tecnología/área, buscador en tiempo real y modal accesible con carrusel de capturas.
+- **Metadatos Open Graph / Twitter Card** configurados con imagen de vista previa (`1200×630 px`) para compartir en LinkedIn y otras redes.
+- **Accesibilidad**: *skip link*, navegación por teclado, foco visible y soporte para `prefers-reduced-motion`.
+
+## Proyectos incluidos
+
+1. **People Analytics — Retención de Talento IT Remoto** (`Python`, `SQLite / SQLAlchemy`, `lifelines`, `scikit-learn`, `SHAP`, `Streamlit`, `Plotly`, `pytest`).
+2. **Análisis de Ventas y Rentabilidad — Superstore** (`Power BI`, `Excel`, `KPIs`).
+3. **Análisis de Canales de Reclutamiento** (`Python`, `R`, `SQL`, `Power BI`, `Excel`).
 
 ## Estructura del proyecto
 
 ```text
-├── index.html
-├── proyectos.html
+├── index.html          # Página principal
+├── proyectos.html      # Catálogo completo con filtros y buscador
 ├── css/
-│   └── styles.css
+│   └── styles.css      # Estilos, variables de tema y diseño responsive
 ├── js/
-│   ├── experience.js   # Puestos de experiencia laboral (ES / EN)
-│   ├── education.js    # Estudios, cursos, certificaciones e idiomas (ES / EN)
-│   ├── projects.js     # Catálogo completo de proyectos y capturas (ES / EN)
-│   └── main.js         # Traducciones generales, tema, filtros, modal e interacciones
-├── assets/
-│   ├── img/            # Foto de perfil, favicon y capturas de proyectos
-│   └── cv/             # Colocar aquí CV-Nicolas-Pereira.pdf
-└── README.md
+│   ├── experience.js   # Experiencia laboral (ES / EN)
+│   ├── education.js    # Formación académica e idiomas (ES / EN)
+│   ├── projects.js     # Catálogo de proyectos y capturas (ES / EN)
+│   └── main.js         # Traducciones, tema, filtros, modal e interacciones
+└── assets/
+    ├── img/            # Foto de perfil, favicon, capturas y og-preview.png
+    └── cv/             # CV-Nicolas-Pereira.pdf
 ```
 
-## Cómo agregar experiencia, formación y proyectos
+## Publicación en GitHub Pages
 
-### 1. Experiencia (`js/experience.js`)
-- Abrí `js/experience.js` y editá el array `window.PORTFOLIO_EXPERIENCE` (tenés 5 puestos plantilla listos).
-- Cada objeto representa un puesto con bloques `es` y `en` (`role`, `company`, `period`, `summary`, `achievements`).
-- Si necesitás menos o más puestos, borrá o copiá bloques dentro del array; las tarjetas expandibles en `index.html` se generan automáticamente.
-
-### 2. Formación e idiomas (`js/education.js`)
-- Abrí `js/education.js` y completá las dos listas dentro de `window.PORTFOLIO_EDUCATION`:
-  - `relevant`: formación académica, técnica o certificación clave (solo lo más relevante para mostrar en el portfolio).
-  - `languages`: idiomas y porcentaje visual (`levelPercent` de `0` a `100`).
-
-### 3. Proyectos (`js/projects.js`)
-- Abrí `js/projects.js` y editá `window.PORTFOLIO_PROJECTS`.
-- Cada objeto incluye:
-  - `featured`: `true` si querés mostrarlo en los 3 destacados de `index.html`.
-  - `categories`: etiquetas para los filtros de `proyectos.html` (`"Power BI"`, `"SQL"`, `"Python"`, `"Excel"`, `"RR. HH."`).
-  - `tags`: tecnologías mostradas en la tarjeta y el modal.
-  - `images`: capturas para el carrusel del modal (guardalas en `assets/img/`).
-  - `repoUrl` y `demoUrl` (si todavía no hay demo, dejá `""`).
-  - `es` y `en`: `title`, `shortDesc`, `problem`, `whatIDid` y `result`.
-
-## Cómo editar otros textos, foto y CV
-
-- **Textos generales y traducciones:** editá `index.html`, `proyectos.html` y el objeto `TRANSLATIONS` en `js/main.js`.
-- **Foto de perfil:** guardala en `assets/img/foto.jpg` y actualizá el `src` en `index.html`.
-- **CV descargable:** guardalo en `assets/cv/CV-Nicolas-Pereira.pdf`.
-- **Contacto y Open Graph:** buscá los comentarios `<!-- TODO: ... -->` en `index.html` y `proyectos.html`.
-
-## Cómo cambiar el color de acento
-
-1. Abrí `css/styles.css`.
-2. Modificá `--accent`, `--accent-hover`, `--accent-soft` y `--accent-border` tanto en `:root` (modo claro) como en `[data-theme="dark"]` (modo oscuro por defecto).
-
-## Cómo publicarlo en GitHub Pages paso a paso
-
-1. Creá un repositorio en GitHub (por ejemplo `portfolio` o `nBenjaminPr.github.io`).
-2. Subí todos los archivos a la rama `main`:
+1. Inicializá el repositorio **dentro de esta carpeta** y subilo a la rama `main`:
    ```bash
+   git init
    git add .
-   git commit -m "Update portfolio structure and projects page"
+   git commit -m "Publish portfolio ready for recruiters"
    git branch -M main
+   git remote add origin https://github.com/nBenjaminPr/<nombre-del-repo>.git
    git push -u origin main
    ```
-3. Entrá a **Settings → Pages** en tu repositorio.
-4. En **Build and deployment**, seleccioná:
+2. En GitHub, entrá a **Settings → Pages**.
+3. En **Build and deployment**, elegí:
    - **Source:** `Deploy from a branch`
-   - **Branch:** `main` y carpeta `/ (root)`
-5. Guardá los cambios y esperá 1–2 minutos a que aparezca la URL pública.
-6. Actualizá las etiquetas `og:url` y `og:image` en `index.html` y `proyectos.html` con esa URL final.
+   - **Branch:** `main` / carpeta `/ (root)`
+4. Si el repositorio **no** se llama `nBenjaminPr.github.io`, actualizá las etiquetas `og:url`, `og:image` y `twitter:image` en `index.html` y `proyectos.html` con la ruta del repositorio (ej.: `https://nbenjaminpr.github.io/<nombre-del-repo>/`).
+5. Validá la vista previa del enlace en [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) antes de compartirlo.

@@ -28,34 +28,35 @@
         contact: 'Contacto',
         langAria: 'Selector de idioma',
         themeAria: 'Cambiar modo claro u oscuro',
+        themeTitle: 'Tema claro / oscuro',
         menuAria: 'Abrir menú de navegación'
       },
       hero: {
-        badge: 'People Analytics & HR Tech',
+        badge: 'Disponible para trabajo remoto · People Analytics & HR Tech',
         role: 'Licenciado en RR. HH. · Datos & Programación',
         value:
-          'Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a un equipo donde pueda aportar mis conocimientos',
+          'Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a un equipo donde pueda aportar mis conocimientos.',
         ctaProjects: 'Ver proyectos',
         ctaCv: 'Descargar CV',
         ctaContact: 'Hablemos',
         photoAlt: 'Foto de perfil de Nicolás Benjamín Pereira',
         factsAria: 'Resumen rápido',
-        factFocus: 'People Analytics & HR Tech',
+        factFocus: 'Foco: People Analytics & HR Tech',
         factStack: 'Stack: SQL · Python · Power BI · Excel'
       },
       about: {
         title: 'Sobre mí',
         bioP1:
-          'Empecé en RR. HH. y liquidación de sueldos, y ahí aprendí algo que no sale en los manuales: detrás de cadarecibo hay una persona, y la confidencialidad y saber escuchar pesan tanto como saber de leyes y números. Con el tiempo quise hacer mejor ese trabajo, y por eso aprendí a programar. Hice la formación Full Stack y automaticé procesos reales, como los embargos judiciales sobre haberes. Después sumé SQL, Python y PowerBI para entender lo que pasa en los equipos con datos y no solo con intuición.',
+          'Empecé en RR. HH. y liquidación de sueldos, y ahí aprendí algo que no sale en los manuales: detrás de cada recibo hay una persona, y la confidencialidad y saber escuchar pesan tanto como saber de leyes y números. Con el tiempo quise hacer mejor ese trabajo, y por eso aprendí a programar. Hice la formación Full Stack y automaticé procesos reales, como los embargos judiciales sobre haberes. Después sumé SQL, Python y Power BI para entender lo que pasa en los equipos con datos y no solo con intuición.',
         bioP2:
-          'Me manejo con autonomía y disfruto resolver problemas concretos trabajando en equipo y comunicando hallazgos en lenguaje claro, sin vueltas. Busco sumarme de forma remota a un proyecto o equipo de People Analytics, análisis de datos o HR Tech donde pueda seguir aprendiendo y aportar criterio de RR. HH. junto con SQL, Python, Power BI y Excel.',
+          'Hoy llevo yo solo el área de RR. HH. de una empresa, así que me toca organizarme, decidir y resolver sobre la marcha. Busco sumarme a un equipo remoto de People Analytics, análisis de datos o HR Tech, donde pueda aportar las dos miradas: la de quien conoce a las personas y la de quien sabe qué hacer con los datos.',
         approachHeading: 'Cómo trabajo',
         a1Title: 'Primero la pregunta de RR. HH.',
-        a1Desc: 'Me aseguro de entender qué necesita resolver el equipo.',
+        a1Desc: 'Antes de abrir Python o Power BI, me aseguro de entender qué necesita resolver el equipo.',
         a2Title: 'Criterio y confidencialidad',
         a2Desc: 'Vengo de RR. HH. y payroll: cuido los datos sensibles y cuento los resultados en lenguaje claro.',
         a3Title: 'De principio a fin',
-        a3Desc: 'Desde limpiar una planilla o consultar en tablas dinamicas hasta armar un tablero o aplicación usable.'
+        a3Desc: 'Desde limpiar una planilla, usar tablas dinámicas o consultar en SQL hasta armar un tablero o aplicación usable.'
       },
       experience: {
         title: 'Experiencia',
@@ -74,11 +75,13 @@
         tabsAria: 'Categorías de herramientas',
         tabs: { data: 'Datos y BI', dev: 'Programación', hr: 'RR. HH.' },
         chips: {
-          payroll: "Payroll",
-          recruitingGen: "Reclutamiento y selección",
-          kpis: "KPIs y tableros de RR. HH.",
-          automation: "Automatización de procesos",
-          remote: "Trabajo remoto y autogestión",
+          excel: 'Excel (Tablas dinámicas y KPIs)',
+          payroll: 'Payroll',
+          recruitingGen: 'Reclutamiento y selección',
+          retention: 'Retención y rotación de talento',
+          kpis: 'KPIs y tableros de RR. HH.',
+          automation: 'Automatización de procesos',
+          remote: 'Trabajo remoto y autogestión'
         },
       },
       projects: {
@@ -106,6 +109,7 @@
         closeAria: 'Cerrar detalle del proyecto',
         prevAria: 'Captura anterior',
         nextAria: 'Captura siguiente',
+        slideAria: 'Captura',
         problemHeading: 'Qué problema resuelve',
         whatIDidHeading: 'Qué hice yo',
         resultHeading: 'Resultado',
@@ -148,6 +152,7 @@
         contact: 'Contact',
         langAria: 'Language selector',
         themeAria: 'Toggle light or dark mode',
+        themeTitle: 'Light / dark theme',
         menuAria: 'Open navigation menu'
       },
       hero: {
@@ -160,23 +165,22 @@
         ctaContact: "Let's talk",
         photoAlt: 'Profile photo of Nicolás Benjamín Pereira',
         factsAria: 'Quick summary',
-        factMode: 'Availability: 100% Remote',
         factFocus: 'Focus: People Analytics & HR Tech',
         factStack: 'Stack: SQL · Python · Power BI · Excel'
       },
       about: {
         title: 'About me',
         bioP1:
-          'I started in HR and payroll, where I learned something no manual teaches: behind every payslip theres a person, and confidentiality and good listening matter as much as knowing the rules and the numbers. I wanted to do that work better, so I learned to code. I completed a Full Stack program and automated real processes, like court-ordered wage garnishments. Then I added SQL, Python and Power BI to understand what s happening inside teams through data, not just intuition.',
+          "I started in HR and payroll, where I learned something no manual teaches: behind every payslip there's a person, and confidentiality and good listening matter as much as knowing the rules and the numbers. I wanted to do that work better, so I learned to code. I completed a Full Stack program and automated real processes, like court-ordered wage garnishments. Then I added SQL, Python, and Power BI to understand what's happening inside teams through data, not just intuition.",
         bioP2:
-          "Today I run HR for a company on my own, so I'm used to organizing myself, making decisions and solving problems as they come. I'm looking to join a remote People Analytics, data analysis or HR Tech team where I can bring both perspectives: someone who understands people and someone who knows what to do with data.",
+          "Today I manage a company's HR function on my own, which keeps me organized, decisive, and focused on solving problems as they come. I'm looking to join a remote People Analytics, data analytics, or HR Tech team where I can bring both perspectives: someone who understands people and someone who knows what to do with data.",
         approachHeading: 'How I work',
         a1Title: 'Start with the HR question',
         a1Desc: 'Before opening Python or Power BI, I make sure I understand what the team actually needs to solve.',
         a2Title: 'Confidentiality & clarity',
         a2Desc: 'Coming from HR and payroll, I handle sensitive data carefully and share findings in plain language.',
         a3Title: 'End-to-end delivery',
-        a3Desc: 'From cleaning a spreadsheet or querying SQL to building a dashboard or usable web tool.'
+        a3Desc: 'From cleaning a spreadsheet, building pivot tables, or querying SQL to shipping a dashboard or usable web tool.'
       },
       experience: {
         title: 'Experience',
@@ -196,26 +200,12 @@
         tabs: { data: 'Data & BI', dev: 'Programming', hr: 'HR' },
         chips: {
           excel: 'Excel (Pivot tables & KPIs)',
+          payroll: 'Payroll',
+          recruitingGen: 'Recruiting & selection',
           retention: 'Talent retention & turnover',
-          recruiting: 'Recruiting channel analysis',
-          comp: 'Pay equity & compa-ratio'
-        },
-        softHeading: 'Personal skills',
-        soft: {
-          s1Title: 'Clear communication',
-          s1Desc: 'I explain what the numbers show in plain language so anyone on the team can act on them.',
-          s2Title: 'Working with people',
-          s2Desc: 'With an HR background, I listen before jumping to conclusions—behind every row is a real person.',
-          s3Title: 'Confidentiality',
-          s3Desc: 'Handling payroll and sensitive employee data taught me strict care for privacy.',
-          s4Title: 'Autonomy',
-          s4Desc: 'I manage my own schedule, document my code, and keep work moving—essential for remote teams.',
-          s5Title: 'Continuous learning',
-          s5Desc: 'I went from manual spreadsheets to Python and SQL because I always look to learn what I need next.',
-          s6Title: 'Problem solving',
-          s6Desc: 'Before writing code or building a dashboard, I make sure I understand the actual question.',
-          s7Title: 'Teamwork',
-          s7Desc: 'I enjoy collaborating across business stakeholders, HR partners, and engineering teams.'
+          kpis: 'HR KPIs & dashboards',
+          automation: 'Process automation',
+          remote: 'Remote work & self-management'
         }
       },
       projects: {
@@ -243,6 +233,7 @@
         closeAria: 'Close project details',
         prevAria: 'Previous screenshot',
         nextAria: 'Next screenshot',
+        slideAria: 'Screenshot',
         problemHeading: 'Problem it solves',
         whatIDidHeading: 'What I did',
         resultHeading: 'Result',
@@ -343,6 +334,11 @@
     document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
       var val = getNestedValue(dict, el.getAttribute('data-i18n-placeholder'));
       if (typeof val === 'string') el.setAttribute('placeholder', val);
+    });
+
+    document.querySelectorAll('[data-i18n-title]').forEach(function (el) {
+      var val = getNestedValue(dict, el.getAttribute('data-i18n-title'));
+      if (typeof val === 'string') el.setAttribute('title', val);
     });
 
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
@@ -669,7 +665,6 @@
     var langsHtml = (edu.languages || [])
       .map(function (langItem) {
         var d = langItem[currentLang] || langItem.es;
-        var pct = Math.max(0, Math.min(100, Number(langItem.levelPercent) || 0));
         return (
           '<li class="edu-item lang-item">' +
           '  <div class="lang-row">' +
@@ -680,9 +675,6 @@
           escapeHtml(d.level) +
           '</span>' +
           '  </div>' +
-          '  <div class="lang-meter" aria-hidden="true"><div class="lang-meter-fill" style="width:' +
-          pct +
-          '%"></div></div>' +
           '</li>'
         );
       })
@@ -794,7 +786,8 @@
     var dict = (TRANSLATIONS[currentLang] || TRANSLATIONS.es).projects;
     var cover = (project.images && project.images[0]) || { src: '', altEs: data.title, altEn: data.title };
     var coverAlt = currentLang === 'en' ? cover.altEn : cover.altEs;
-    var tagsHtml = (project.tags || [])
+    var displayTags = (currentLang === 'en' && Array.isArray(project.tagsEn)) ? project.tagsEn : (project.tags || []);
+    var tagsHtml = displayTags
       .slice(0, 5)
       .map(function (t) {
         return '<li class="tag">' + escapeHtml(t) + '</li>';
@@ -899,6 +892,7 @@
         data.whatIDid,
         data.result,
         (project.tags || []).join(' '),
+        (project.tagsEn || []).join(' '),
         (project.categories || []).join(' ')
       ]
         .join(' ')
@@ -999,6 +993,7 @@
     if (nextBtn) nextBtn.hidden = images.length <= 1;
 
     if (dotsEl) {
+      var slideLabel = ((TRANSLATIONS[currentLang] || TRANSLATIONS.es).modal.slideAria) || 'Slide';
       dotsEl.innerHTML =
         images.length > 1
           ? images
@@ -1008,7 +1003,9 @@
                 (idx === modalSlideIndex ? ' is-active' : '') +
                 '" data-slide-idx="' +
                 idx +
-                '" aria-label="Slide ' +
+                '" aria-label="' +
+                escapeHtml(slideLabel) +
+                ' ' +
                 (idx + 1) +
                 '"></button>'
               );
@@ -1044,7 +1041,8 @@
     document.getElementById('modal-result').textContent = data.result;
 
     var tagsEl = document.getElementById('modal-tags');
-    tagsEl.innerHTML = (project.tags || [])
+    var modalTags = (currentLang === 'en' && Array.isArray(project.tagsEn)) ? project.tagsEn : (project.tags || []);
+    tagsEl.innerHTML = modalTags
       .map(function (t) {
         return '<li class="tag">' + escapeHtml(t) + '</li>';
       })
