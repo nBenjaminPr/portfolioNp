@@ -1,0 +1,5 @@
+# TODO: reemplazar https://TU-DOMINIO por el dominio final publicado
+User-agent: *
+Allow: /
+
+Sitemap: https://TU-DOMINIO/sitemap.xml

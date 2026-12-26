@@ -1,0 +1,31 @@
+CONVENCIÓN DE IMÁGENES DEL PORTFOLIO
+======================================
+
+1. Estructura de carpetas (todo en minúsculas y sin espacios):
+   - assets/img/profile/foto.jpg                -> Foto de perfil para el Hero
+   - assets/img/og/og-image.jpg                 -> Vista previa para redes sociales (1200 x 630 px)
+   - assets/img/projects/people-analytics/      -> Capturas del proyecto People Analytics
+   - assets/img/projects/business-analytics/    -> Capturas del proyecto Superstore (Business Analytics)
+   - assets/img/projects/canal-reclutamiento/   -> Capturas del proyecto Canales de Reclutamiento
+
+2. Convención de nombres dentro de cada proyecto:
+   - 01.jpg, 02.jpg, 03.jpg...
+     La imagen 01.jpg se usa como portada de la tarjeta y primer slide del carrusel.
+   - resultados-01.jpg, resultados-02.jpg... (opcional)
+     Para capturas específicas de resultados o métricas.
+
+3. Tamaños y peso recomendados:
+   - Formato: JPG o WebP.
+   - Ancho máximo recomendado: 1600 px (para capturas de dashboards) y 800 px para foto de perfil.
+   - Peso objetivo: menos de 400 KB por imagen.
+   - Imagen OG (og-image.jpg): exactamente 1200 x 630 px.
+
+4. Cómo sumar una imagen a un proyecto:
+   a) Guardá el archivo optimizado en la carpeta del proyecto siguiendo la numeración (ej. 02.jpg o resultados-01.jpg).
+   b) Abrí js/projects.js y agregá un objeto en el array "images" del proyecto correspondiente:
+      {
+        src: 'assets/img/projects/mi-proyecto/02.jpg',
+        altEs: 'Descripción clara de la captura en español',
+        altEn: 'Clear description of the screenshot in English'
+      }
+   c) Si la ruta todavía no existe, la web mostrará automáticamente un recuadro con "Imagen pendiente" sin romper el diseño.

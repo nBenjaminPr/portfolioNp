@@ -4,39 +4,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0E0E10">
 
-  <title>Nicolás Benjamín Pereira | RR. HH., People Analytics &amp; Datos</title>
+  <title>Nicolás Benjamín Pereira | People Analytics, Datos &amp; RR. HH.</title>
   <meta name="description"
-    content="Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con datos. Portfolio de People Analytics, SQL, Python, Power BI y Excel para equipos remotos.">
+    content="Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con personas y con datos. People analytics, automatización y selección IT para equipos remotos.">
   <meta name="author" content="Nicolás Benjamín Pereira">
 
+  <!-- TODO: reemplazar https://TU-DOMINIO por el dominio final publicado -->
   <!-- Open Graph / Redes Sociales -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Nicolás Benjamín Pereira | RR. HH., People Analytics &amp; Datos">
+  <meta property="og:title" content="Nicolás Benjamín Pereira | People Analytics, Datos &amp; RR. HH.">
   <meta property="og:description"
-    content="Combino la mirada de RR. HH. con SQL, Python, Power BI y programación. Conocé mis proyectos de People Analytics y análisis de datos.">
-  <meta property="og:url" content="https://nbenjaminpr.github.io/">
-  <meta property="og:image" content="https://nbenjaminpr.github.io/assets/img/og-preview.png">
-  <meta property="og:image:type" content="image/png">
+    content="Licenciado en RR. HH. · Datos y programación. People analytics, automatización y selección IT para equipos remotos.">
+  <meta property="og:url" content="https://TU-DOMINIO/">
+  <meta property="og:image" content="https://TU-DOMINIO/assets/img/og/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Nicolás Benjamín Pereira — RR. HH., People Analytics y Datos">
+  <meta property="og:image:alt" content="Nicolás Benjamín Pereira — Licenciado en RR. HH., Datos y programación">
   <meta property="og:locale" content="es_AR">
   <meta property="og:locale:alternate" content="en_US">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nicolás Benjamín Pereira | RR. HH., People Analytics &amp; Datos">
-  <meta name="twitter:description" content="Combino la mirada de RR. HH. con SQL, Python, Power BI y programación.">
-  <meta name="twitter:image" content="https://nbenjaminpr.github.io/assets/img/og-preview.png">
+  <meta name="twitter:title" content="Nicolás Benjamín Pereira | People Analytics, Datos &amp; RR. HH.">
+  <meta name="twitter:description"
+    content="Licenciado en RR. HH. · Datos y programación. People analytics, automatización y selección IT.">
+  <meta name="twitter:image" content="https://TU-DOMINIO/assets/img/og/og-image.jpg">
 
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+    rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
+
+  <!-- JSON-LD: datos estructurados reales de persona -->
+  <!-- TODO: actualizar url y sameAs de LinkedIn con el dominio y URL reales -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nicolás Benjamín Pereira",
+      "jobTitle": "Licenciado en Recursos Humanos · Datos y programación",
+      "description": "People Analytics, automatización de procesos de RR. HH. y selección IT para equipos remotos.",
+      "email": "mailto:nicobenpe@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tucumán",
+        "addressCountry": "AR"
+      },
+      "knowsLanguage": ["es", "en", "it"],
+      "url": "https://TU-DOMINIO/",
+      "sameAs": [
+        "https://github.com/nBenjaminPr",
+        "https://www.linkedin.com/in/EDITAR-URL-REAL"
+      ]
+    }
+  </script>
 
   <!-- Mantiene el tema elegido entre páginas (modo oscuro por defecto) -->
   <script>
@@ -71,6 +100,7 @@
       <nav class="nav-links" id="primary-nav" aria-label="Navegación principal" data-i18n-aria-label="nav.ariaLabel">
         <a href="#inicio" data-i18n="nav.home">Inicio</a>
         <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#que-puedo-hacer" data-i18n="nav.services">Qué puedo hacer</a>
         <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
         <a href="#formacion" data-i18n="nav.education">Formación</a>
         <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
@@ -115,14 +145,13 @@
     <!-- ==================== 1. HERO ==================== -->
     <section class="section hero" id="inicio">
       <div class="container hero-grid">
-        <div>
-          <span class="availability-badge" data-i18n="hero.badge">Disponible para trabajo remoto · People Analytics &amp; HR Tech</span>
+        <div class="hero-content">
+          <span class="availability-badge" data-i18n="hero.badge">People Analytics · HR Tech · IT Recruiting</span>
           <h1 class="hero-title">Nicolás Benjamín Pereira</h1>
-          <p class="hero-subtitle" data-i18n="hero.role">Licenciado en RR. HH. · Datos &amp; Programación</p>
+          <p class="hero-subtitle" data-i18n="hero.role">Licenciado en RR. HH. · Datos y programación</p>
           <p class="hero-value" data-i18n="hero.value">
-            Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las
-            personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a un
-            equipo donde pueda aportar mis conocimientos.
+            Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con personas y con datos. Hoy combino
+            people analytics, automatización y selección IT, y busco sumarme a un equipo remoto.
           </p>
 
           <div class="hero-actions">
@@ -131,19 +160,19 @@
               data-i18n="hero.ctaCv">
               Descargar CV
             </a>
-            <a class="btn btn-ghost" href="#contacto" data-i18n="hero.ctaContact">Hablemos</a>
+            <a class="btn btn-secondary" href="#contacto" data-i18n="hero.ctaContact">Trabajemos juntos</a>
           </div>
 
           <ul class="hero-facts" aria-label="Resumen rápido" data-i18n-aria-label="hero.factsAria">
-            <li data-i18n="hero.factFocus">Foco: People Analytics &amp; HR Tech</li>
-            <li data-i18n="hero.factStack">Stack: SQL · Python · Power BI · Excel</li>
+            <li data-i18n="hero.factRemote">Disponible para equipos remotos</li>
+            <li data-i18n="hero.factStack">SQL · Python · Power BI · Excel · Apps Script</li>
           </ul>
         </div>
 
         <div class="hero-media">
           <div class="avatar-frame">
-            <img src="assets/img/Nicojp.png" alt="Foto de perfil de Nicolás Benjamín Pereira" width="280" height="280"
-              class="avatar-img" data-i18n-alt="hero.photoAlt">
+            <img src="assets/img/profile/foto.jpg" alt="Foto de perfil de Nicolás Benjamín Pereira" width="280"
+              height="280" class="avatar-img" data-i18n-alt="hero.photoAlt" data-fallback-img="true">
           </div>
         </div>
       </div>
@@ -159,17 +188,19 @@
         <div class="about-layout">
           <div class="about-bio card reveal">
             <p data-i18n="about.bioP1">
-              Empecé en RR. HH. y liquidación de sueldos, y ahí aprendí algo que no sale en los manuales: detrás de cada
-              recibo hay una persona, y la confidencialidad y saber escuchar pesan tanto como saber de leyes y números.
-
-              Con el tiempo quise hacer mejor ese trabajo, y por eso aprendí a programar. Hice la formación Full Stack y
-              automaticé procesos reales, como los embargos judiciales sobre haberes. Después sumé SQL, Python y Power
-              BI para entender lo que pasa en los equipos con datos y no solo con intuición.
+              Empecé en RR. HH. y liquidación de sueldos en Sanatorio 9 de Julio, administrando la nómina de más de 700
+              colaboradores. Ahí aprendí que detrás de cada recibo hay una persona, y que la confidencialidad y saber
+              escuchar pesan tanto como el criterio técnico.
             </p>
             <p data-i18n="about.bioP2">
-              Hoy llevo yo solo el área de RR. HH. de una empresa, así que me toca organizarme, decidir y resolver sobre
-              la marcha. Busco sumarme a un equipo remoto de People Analytics, análisis de datos o HR Tech, donde pueda
-              aportar las dos miradas: la de quien conoce a las personas y la de quien sabe qué hacer con los datos.
+              Para trabajar mejor con ese volumen de información me formé en Programación Full Stack y automaticé
+              procesos reales, como la gestión de embargos judiciales sobre haberes. Después sumé certificaciones en
+              SQL, Python, Power BI, People Analytics y selección de perfiles IT.
+            </p>
+            <p data-i18n="about.bioP3">
+              Hoy llevo adelante el área unipersonal de RR. HH. en Daz Importadora, donde gestiono el reclutamiento, el
+              onboarding y la automatización administrativa. Busco sumarme a un equipo remoto de People Analytics, datos
+              o HR Tech, y también acompaño a empresas con consultoría puntual.
             </p>
           </div>
 
@@ -188,8 +219,8 @@
               </li>
               <li>
                 <strong data-i18n="about.a3Title">De principio a fin</strong>
-                <span data-i18n="about.a3Desc">Desde limpiar una planilla o consultar en SQL hasta armar un tablero o
-                  aplicación usable.</span>
+                <span data-i18n="about.a3Desc">Desde limpiar una planilla, usar tablas dinámicas o consultar en SQL
+                  hasta armar un tablero o aplicación usable.</span>
               </li>
             </ul>
           </div>
@@ -197,13 +228,70 @@
       </div>
     </section>
 
-    <!-- ==================== 3. EXPERIENCIA ==================== -->
-    <section class="section" id="experiencia">
+    <!-- ==================== 3. QUÉ PUEDO HACER ==================== -->
+    <section class="section" id="que-puedo-hacer">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="services.title">Qué puedo hacer</h2>
+          <p class="section-lead" data-i18n="services.lead">
+            Cómo puedo aportar en un equipo remoto o en proyectos concretos de RR. HH. y datos.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <h3 class="service-title" data-i18n="services.s1Title">Datos y People Analytics</h3>
+            <p class="service-desc" data-i18n="services.s1Desc">
+              Tableros e informes de RR. HH. con Power BI, SQL, Python y Excel.
+            </p>
+            <p class="service-evidence" data-i18n="services.s1Evidence">
+              Evidencia: proyectos people-analytics-portfolio y Proyecto-Business-Analytics, y Especialización en People
+              Analytics (Academia HumanosReales).
+            </p>
+            <div class="service-actions">
+              <a class="btn btn-secondary btn-sm" href="#contacto" data-i18n="services.cta">Hablemos</a>
+            </div>
+          </article>
+
+          <article class="card service-card reveal">
+            <h3 class="service-title" data-i18n="services.s2Title">Reclutamiento y selección</h3>
+            <p class="service-desc" data-i18n="services.s2Desc">
+              Procesos de selección de principio a fin, con foco en perfiles IT.
+            </p>
+            <p class="service-evidence" data-i18n="services.s2Evidence">
+              Evidencia: certificaciones Selección IT, Selección IT Avanzado y Selección de personal generalista
+              (ConexionHR), Selección de Perfiles IT (EducacionIT) y proyecto Canal_reclutamiento.
+            </p>
+            <div class="service-actions">
+              <a class="btn btn-secondary btn-sm" href="#contacto" data-i18n="services.cta">Hablemos</a>
+            </div>
+          </article>
+
+          <!-- TODO: confirmar los casos reales de automatización (cumpleaños, dotación, horas extras) y agregar métricas si corresponde -->
+          <article class="card service-card reveal">
+            <h3 class="service-title" data-i18n="services.s3Title">Consultoría y automatización de RR. HH.</h3>
+            <p class="service-desc" data-i18n="services.s3Desc">
+              Orden y automatización de procesos del área con planillas, Excel y Google Apps Script.
+            </p>
+            <p class="service-evidence" data-i18n="services.s3Evidence">
+              Evidencia: casos reales de automatización en mi trabajo diario (recordatorios de cumpleaños, control de
+              dotación y cálculo de horas extras).
+            </p>
+            <div class="service-actions">
+              <a class="btn btn-secondary btn-sm" href="#contacto" data-i18n="services.cta">Hablemos</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. EXPERIENCIA ==================== -->
+    <section class="section section-alt" id="experiencia">
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title" data-i18n="experience.title">Experiencia</h2>
           <p class="section-lead" data-i18n="experience.lead">
-            Hacé clic en cada puesto para ver el detalle de tareas y herramientas.
+            Mi puesto actual arranca abierto; hacé clic en cualquier experiencia para ver o cerrar el detalle.
           </p>
         </div>
 
@@ -211,95 +299,100 @@
       </div>
     </section>
 
-    <!-- ==================== 4. FORMACIÓN ==================== -->
-    <section class="section section-alt" id="formacion">
+    <!-- ==================== 5. FORMACIÓN Y CERTIFICACIONES ==================== -->
+    <section class="section" id="formacion">
       <div class="container">
         <div class="section-header reveal">
-          <h2 class="section-title" data-i18n="education.title">Formación</h2>
+          <h2 class="section-title" data-i18n="education.title">Formación y certificaciones</h2>
           <p class="section-lead" data-i18n="education.lead">
-            Lo más relevante de mi base en RR. HH., programación e idiomas (el detalle completo está en mi CV).
+            Título universitario, idiomas y certificaciones en datos, programación y selección IT.
           </p>
         </div>
 
         <!-- Los datos se renderizan desde js/education.js -->
-        <div class="education-grid" id="education-container"></div>
+        <div id="education-container"></div>
       </div>
     </section>
 
-    <!-- ==================== 5. HABILIDADES ==================== -->
-    <section class="section" id="habilidades">
+    <!-- ==================== 6. HABILIDADES ==================== -->
+    <section class="section section-alt" id="habilidades">
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title" data-i18n="skills.title">Habilidades</h2>
           <p class="section-lead" data-i18n="skills.lead">
-            Lo técnico que uso todos los días y la forma en la que trabajo con otras personas.
+            Herramientas técnicas y capacidades de RR. HH. que aplico en mi trabajo diario.
           </p>
         </div>
 
-        <div class="skills-blocks">
-          <!-- Bloque A: Herramientas y técnicas con pestañas -->
-          <div class="card skills-panel reveal">
-            <div class="skills-panel-header">
-              <h3 class="subsection-title" data-i18n="skills.techHeading">Herramientas y técnicas</h3>
-              <div class="tab-group" role="tablist" aria-label="Categorías de herramientas"
-                data-i18n-aria-label="skills.tabsAria">
-                <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-skill-tab="data"
-                  data-i18n="skills.tabs.data">
-                  Datos y BI
-                </button>
-                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-skill-tab="dev"
-                  data-i18n="skills.tabs.dev">
-                  Programación
-                </button>
-                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-skill-tab="hr"
-                  data-i18n="skills.tabs.hr">
-                  RR. HH.
-                </button>
-              </div>
-            </div>
+        <!-- TODO: confirmar si mantenés R, Google Apps Script, scikit-learn / SHAP y pytest en Programación -->
+        <div class="skills-grid">
+          <article class="card skill-category-card reveal">
+            <h3 class="subsection-title" data-i18n="skills.tabs.data">Datos y BI</h3>
+            <ul class="chip-list">
+              <li class="chip">SQL / SQLite</li>
+              <li class="chip">Python (pandas, numpy)</li>
+              <li class="chip">Power BI</li>
+              <li class="chip" data-i18n="skills.chips.excel">Excel (Tablas dinámicas y KPIs)</li>
+              <li class="chip" data-i18n="skills.chips.lifelines">Análisis de supervivencia (lifelines)</li>
+              <li class="chip">Plotly &amp; Streamlit</li>
+              <li class="chip">Google Workspace</li>
+            </ul>
+          </article>
 
-            <div>
-              <div role="tabpanel" data-skill-panel="data">
-                <ul class="chip-list">
-                  <li class="chip">SQL / SQLite</li>
-                  <li class="chip">Python (pandas, numpy)</li>
-                  <li class="chip">Power BI</li>
-                  <li class="chip" data-i18n="skills.chips.excel">Excel (Tablas dinámicas y KPIs)</li>
-                  <li class="chip">lifelines</li>
-                  <li class="chip">Plotly &amp; Streamlit</li>
-                  <li class="chip">Google Workspace</li>
-                </ul>
-              </div>
+          <article class="card skill-category-card reveal">
+            <h3 class="subsection-title" data-i18n="skills.tabs.dev">Programación</h3>
+            <ul class="chip-list">
+              <li class="chip">HTML5 &amp; CSS3</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">Python</li>
+              <li class="chip">SQL / SQLAlchemy</li>
+              <li class="chip">Google Apps Script</li>
+              <li class="chip">R (tidyverse, ggplot2)</li>
+              <li class="chip">scikit-learn &amp; SHAP</li>
+              <li class="chip">pytest</li>
+              <li class="chip">Git &amp; GitHub</li>
+            </ul>
+          </article>
 
-              <div role="tabpanel" data-skill-panel="dev" hidden>
-                <ul class="chip-list">
-                  <li class="chip">HTML5 &amp; CSS3</li>
-                  <li class="chip">JavaScript</li>
-                  <li class="chip">Python</li>
-                  <li class="chip">SQL / SQLAlchemy</li>
-                  <li class="chip">Git &amp; GitHub</li>
-                </ul>
-              </div>
-
-              <div role="tabpanel" data-skill-panel="hr" hidden>
-                <ul class="chip-list">
-                  <li class="chip">People Analytics</li>
-                  <li class="chip">HR Tech</li>
-                  <li class="chip" data-i18n="skills.chips.payroll">Payroll</li>
-                  <li class="chip" data-i18n="skills.chips.recruitingGen">Reclutamiento y selección</li>
-                  <li class="chip" data-i18n="skills.chips.retention">Retención y rotación de talento</li>
-                  <li class="chip" data-i18n="skills.chips.kpis">KPIs y tableros de RR. HH.</li>
-                  <li class="chip" data-i18n="skills.chips.automation">Automatización de procesos</li>
-                  <li class="chip" data-i18n="skills.chips.remote">Trabajo remoto y autogestión</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+          <article class="card skill-category-card reveal">
+            <h3 class="subsection-title" data-i18n="skills.tabs.hr">RR. HH. y selección</h3>
+            <ul class="chip-list">
+              <li class="chip">People Analytics</li>
+              <li class="chip">HR Tech</li>
+              <li class="chip">IT Recruiting</li>
+              <li class="chip" data-i18n="skills.chips.payroll">Payroll</li>
+              <li class="chip" data-i18n="skills.chips.recruitingGen">Reclutamiento y selección</li>
+              <li class="chip" data-i18n="skills.chips.retention">Retención y rotación de talento</li>
+              <li class="chip" data-i18n="skills.chips.kpis">KPIs y tableros de RR. HH.</li>
+              <li class="chip" data-i18n="skills.chips.automation">Automatización de procesos</li>
+              <li class="chip" data-i18n="skills.chips.remote">Trabajo remoto y autogestión</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 6. PROYECTOS DESTACADOS ==================== -->
+    <!-- ==================== 7. IA Y AUTOMATIZACIÓN ==================== -->
+    <section class="section" id="ia-automatizacion">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="aiTools.title">IA y automatización</h2>
+          <p class="section-lead" data-i18n="aiTools.lead">
+            Herramientas que integro en mi flujo de trabajo diario para ganar velocidad sin perder criterio.
+          </p>
+        </div>
+
+        <!-- Renderizado desde js/ai-tools.js -->
+        <div class="ai-grid" id="ai-tools-grid"></div>
+
+        <p class="ai-disclaimer reveal" data-i18n="aiTools.disclaimer">
+          La IA me ayuda a avanzar más rápido; las decisiones y la revisión final son mías. Los ejemplos del portfolio
+          usan datos anonimizados.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 8. PROYECTOS DESTACADOS ==================== -->
     <section class="section section-alt" id="proyectos">
       <div class="container">
         <div class="section-header section-header-row reveal">
@@ -319,15 +412,15 @@
       </div>
     </section>
 
-    <!-- ==================== 7. CONTACTO ==================== -->
+    <!-- ==================== 9. CONTACTO ==================== -->
     <section class="section" id="contacto">
       <div class="container">
         <div class="contact-card card reveal">
           <div>
             <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
             <p class="section-lead" data-i18n="contact.lead">
-              ¿Te interesa mi perfil o querés charlar sobre una búsqueda remota? Escribime por el canal que te
-              quede más cómodo.
+              ¿Te interesa mi perfil para un equipo remoto o querés conversar sobre un proyecto de RR. HH. y datos?
+              Escribime por el canal que te quede más cómodo.
             </p>
             <div class="contact-actions">
               <a class="btn btn-primary" href="assets/cv/CV-Nicolas-Pereira.pdf" download="CV-Nicolas-Pereira.pdf"
@@ -358,8 +451,8 @@
             </li>
 
             <li>
-              <a class="contact-link"
-                href="https://www.linkedin.com/in/nicol%C3%A1s-benjam%C3%ADn-pereira-lic-en-rrhh/" target="_blank"
+              <!-- TODO: reemplazar por tu URL real y unificada de LinkedIn -->
+              <a class="contact-link" href="https://www.linkedin.com/in/EDITAR-URL-REAL" target="_blank"
                 rel="noopener noreferrer">
                 <svg class="contact-icon" viewBox="0 0 24 24" width="20" height="20" fill="none"
                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -423,8 +516,12 @@
         </svg>
       </button>
 
-      <div class="modal-carousel">
-        <img id="modal-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+      <div class="modal-carousel" id="modal-carousel">
+        <img id="modal-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          alt="" loading="lazy">
+        <div class="img-placeholder" id="modal-img-placeholder" hidden>
+          <span data-i18n="projects.imagePending">Imagen pendiente</span>
+        </div>
         <button type="button" class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Captura anterior"
           data-i18n-aria-label="modal.prevAria">‹</button>
         <button type="button" class="carousel-btn carousel-next" id="carousel-next" aria-label="Captura siguiente"
@@ -454,7 +551,7 @@
           <a class="btn btn-secondary" id="modal-repo" href="#" target="_blank" rel="noopener noreferrer"
             data-i18n="projects.viewRepo">Ver repositorio</a>
           <a class="btn btn-primary" id="modal-demo" href="#" target="_blank" rel="noopener noreferrer"
-            data-i18n="projects.viewDemo">Ver demo</a>
+            data-i18n="projects.viewDemo" hidden>Ver demo</a>
         </div>
       </div>
     </div>
@@ -471,6 +568,7 @@
 
   <script src="js/experience.js" defer></script>
   <script src="js/education.js" defer></script>
+  <script src="js/ai-tools.js" defer></script>
   <script src="js/projects.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>

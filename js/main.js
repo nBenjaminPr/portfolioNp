@@ -9,9 +9,9 @@
   var TRANSLATIONS = {
     es: {
       meta: {
-        homeTitle: 'Nicolás Benjamín Pereira | RR. HH., People Analytics & Datos',
+        homeTitle: 'Nicolás Benjamín Pereira | People Analytics, Datos & RR. HH.',
         homeDesc:
-          'Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con datos. Portfolio de People Analytics, SQL, Python, Power BI y Excel para equipos remotos.',
+          'Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con personas y con datos. People analytics, automatización y selección IT para equipos remotos.',
         projectsTitle: 'Proyectos | Nicolás Benjamín Pereira',
         projectsDesc:
           'Explorá mis proyectos de People Analytics, Power BI, SQL, Python y Excel, con el problema que resuelven, lo que construí y sus resultados.'
@@ -21,6 +21,7 @@
         ariaLabel: 'Navegación principal',
         home: 'Inicio',
         about: 'Sobre mí',
+        services: 'Qué puedo hacer',
         experience: 'Experiencia',
         education: 'Formación',
         skills: 'Habilidades',
@@ -32,24 +33,26 @@
         menuAria: 'Abrir menú de navegación'
       },
       hero: {
-        badge: 'Disponible para trabajo remoto · People Analytics & HR Tech',
-        role: 'Licenciado en RR. HH. · Datos & Programación',
+        badge: 'People Analytics · HR Tech · IT Recruiting',
+        role: 'Licenciado en RR. HH. · Datos y programación',
         value:
-          'Soy Licenciado en RR. HH. y aprendí a programar para poder hacer mejor mi trabajo. Me gusta entender a las personas y también lo que dicen los datos. Trabajo con SQL, Python, Power BI y Excel, y busco sumarme a un equipo donde pueda aportar mis conocimientos.',
+          'Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con personas y con datos. Hoy combino people analytics, automatización y selección IT, y busco sumarme a un equipo remoto.',
         ctaProjects: 'Ver proyectos',
         ctaCv: 'Descargar CV',
-        ctaContact: 'Hablemos',
+        ctaContact: 'Trabajemos juntos',
         photoAlt: 'Foto de perfil de Nicolás Benjamín Pereira',
         factsAria: 'Resumen rápido',
-        factFocus: 'Foco: People Analytics & HR Tech',
-        factStack: 'Stack: SQL · Python · Power BI · Excel'
+        factRemote: 'Disponible para equipos remotos',
+        factStack: 'SQL · Python · Power BI · Excel · Apps Script'
       },
       about: {
         title: 'Sobre mí',
         bioP1:
-          'Empecé en RR. HH. y liquidación de sueldos, y ahí aprendí algo que no sale en los manuales: detrás de cada recibo hay una persona, y la confidencialidad y saber escuchar pesan tanto como saber de leyes y números. Con el tiempo quise hacer mejor ese trabajo, y por eso aprendí a programar. Hice la formación Full Stack y automaticé procesos reales, como los embargos judiciales sobre haberes. Después sumé SQL, Python y Power BI para entender lo que pasa en los equipos con datos y no solo con intuición.',
+          'Empecé en RR. HH. y liquidación de sueldos en Sanatorio 9 de Julio, administrando la nómina de más de 700 colaboradores. Ahí aprendí que detrás de cada recibo hay una persona, y que la confidencialidad y saber escuchar pesan tanto como el criterio técnico.',
         bioP2:
-          'Hoy llevo yo solo el área de RR. HH. de una empresa, así que me toca organizarme, decidir y resolver sobre la marcha. Busco sumarme a un equipo remoto de People Analytics, análisis de datos o HR Tech, donde pueda aportar las dos miradas: la de quien conoce a las personas y la de quien sabe qué hacer con los datos.',
+          'Para trabajar mejor con ese volumen de información me formé en Programación Full Stack y automaticé procesos reales, como la gestión de embargos judiciales sobre haberes. Después sumé certificaciones en SQL, Python, Power BI, People Analytics y selección de perfiles IT.',
+        bioP3:
+          'Hoy llevo adelante el área unipersonal de RR. HH. en Daz Importadora, donde gestiono el reclutamiento, el onboarding y la automatización administrativa. Busco sumarme a un equipo remoto de People Analytics, datos o HR Tech, y también acompaño a empresas con consultoría puntual.',
         approachHeading: 'Cómo trabajo',
         a1Title: 'Primero la pregunta de RR. HH.',
         a1Desc: 'Antes de abrir Python o Power BI, me aseguro de entender qué necesita resolver el equipo.',
@@ -58,31 +61,58 @@
         a3Title: 'De principio a fin',
         a3Desc: 'Desde limpiar una planilla, usar tablas dinámicas o consultar en SQL hasta armar un tablero o aplicación usable.'
       },
+      services: {
+        title: 'Qué puedo hacer',
+        lead: 'Cómo puedo aportar en un equipo remoto o en proyectos concretos de RR. HH. y datos.',
+        s1Title: 'Datos y People Analytics',
+        s1Desc: 'Tableros e informes de RR. HH. con Power BI, SQL, Python y Excel.',
+        s1Evidence:
+          'Evidencia: proyectos people-analytics-portfolio y Proyecto-Business-Analytics, y Especialización en People Analytics (Academia HumanosReales).',
+        s2Title: 'Reclutamiento y selección',
+        s2Desc: 'Procesos de selección de principio a fin, con foco en perfiles IT.',
+        s2Evidence:
+          'Evidencia: certificaciones Selección IT, Selección IT Avanzado y Selección de personal generalista (ConexionHR), Selección de Perfiles IT (EducacionIT) y proyecto Canal_reclutamiento.',
+        s3Title: 'Consultoría y automatización de RR. HH.',
+        s3Desc: 'Orden y automatización de procesos del área con planillas, Excel y Google Apps Script.',
+        s3Evidence:
+          'Evidencia: casos reales de automatización en mi trabajo diario (recordatorios de cumpleaños, control de dotación y cálculo de horas extras).',
+        cta: 'Hablemos'
+      },
       experience: {
         title: 'Experiencia',
-        lead: 'Hacé clic en cada puesto para ver el detalle de tareas y herramientas.'
+        lead: 'Mi puesto actual arranca abierto; hacé clic en cualquier experiencia para ver o cerrar el detalle.'
       },
       education: {
-        title: 'Formación',
-        lead: 'Lo más relevante de mi base en RR. HH., programación e idiomas (el detalle completo está en mi CV).',
-        relevantHeading: 'Base académica y técnica',
-        langsHeading: 'Idiomas'
+        title: 'Formación y certificaciones',
+        lead: 'Título universitario, idiomas y certificaciones en datos, programación y selección IT.',
+        degreesHeading: 'Título universitario',
+        langsHeading: 'Idiomas',
+        certsHeading: 'Certificaciones destacadas',
+        moreCertsHeading: 'Formación complementaria',
+        moreBtn: 'Ver más formación',
+        lessBtn: 'Ver menos formación',
+        viewCert: 'Ver credencial'
       },
       skills: {
         title: 'Habilidades',
-        lead: 'Lo técnico que uso todos los días y la forma en la que trabajo con otras personas.',
-        techHeading: 'Herramientas y técnicas',
-        tabsAria: 'Categorías de herramientas',
-        tabs: { data: 'Datos y BI', dev: 'Programación', hr: 'RR. HH.' },
+        lead: 'Herramientas técnicas y capacidades de RR. HH. que aplico en mi trabajo diario.',
+        tabs: { data: 'Datos y BI', dev: 'Programación', hr: 'RR. HH. y selección' },
         chips: {
           excel: 'Excel (Tablas dinámicas y KPIs)',
+          lifelines: 'Análisis de supervivencia (lifelines)',
           payroll: 'Payroll',
           recruitingGen: 'Reclutamiento y selección',
           retention: 'Retención y rotación de talento',
           kpis: 'KPIs y tableros de RR. HH.',
           automation: 'Automatización de procesos',
           remote: 'Trabajo remoto y autogestión'
-        },
+        }
+      },
+      aiTools: {
+        title: 'IA y automatización',
+        lead: 'Herramientas que integro en mi flujo de trabajo diario para ganar velocidad sin perder criterio.',
+        disclaimer:
+          'La IA me ayuda a avanzar más rápido; las decisiones y la revisión final son mías. Los ejemplos del portfolio usan datos anonimizados.'
       },
       projects: {
         featuredTitle: 'Proyectos destacados',
@@ -91,7 +121,7 @@
         viewDetails: 'Ver detalle',
         viewRepo: 'Ver repositorio',
         viewDemo: 'Ver demo',
-        demoPendingToast: 'Todavía no publiqué la demo en vivo de este proyecto, pero podés ver todo el código en el repositorio.'
+        imagePending: 'Imagen pendiente'
       },
       projectsPage: {
         backHome: '← Volver al inicio',
@@ -117,7 +147,7 @@
       },
       contact: {
         title: 'Contacto',
-        lead: '¿Te interesa mi perfil o querés charlar sobre una búsqueda remota? Escribime por el canal que te quede más cómodo.',
+        lead: '¿Te interesa mi perfil para un equipo remoto o querés conversar sobre un proyecto de RR. HH. y datos? Escribime por el canal que te quede más cómodo.',
         downloadCv: 'Descargar CV (PDF)',
         copyEmailBtn: 'Copiar email',
         emailCopied: 'Email copiado al portapapeles.',
@@ -133,18 +163,19 @@
 
     en: {
       meta: {
-        homeTitle: 'Nicolás Benjamín Pereira | HR, People Analytics & Data',
+        homeTitle: 'Nicolás Benjamín Pereira | People Analytics, Data & HR',
         homeDesc:
-          "I'm an HR professional who learned to code to do my job better. Portfolio covering People Analytics, SQL, Python, Power BI, and Excel for remote teams.",
+          "I'm an HR graduate who learned to code to work better with people and data. People analytics, automation, and IT recruiting for remote teams.",
         projectsTitle: 'Projects | Nicolás Benjamín Pereira',
         projectsDesc:
-          'Browse my People Analytics, Power BI, SQL, Python, and Excel projects—what problem they solve, what I built, and the real results.'
+          'Browse my People Analytics, Power BI, SQL, Python, and Excel projects—what problem they solve, what I built, and the results.'
       },
       a11y: { skip: 'Skip to main content' },
       nav: {
         ariaLabel: 'Primary navigation',
         home: 'Home',
         about: 'About',
+        services: 'What I can do',
         experience: 'Experience',
         education: 'Education',
         skills: 'Skills',
@@ -156,24 +187,26 @@
         menuAria: 'Open navigation menu'
       },
       hero: {
-        badge: 'Open to remote roles · People Analytics & HR Tech',
+        badge: 'People Analytics · HR Tech · IT Recruiting',
         role: 'HR Graduate · Data & Programming',
         value:
-          "I'm an HR professional who learned to code to do my job better. I care about understanding people and what the data says about them. I work with SQL, Python, Power BI, and Excel, and I'm looking to join a remote team where both perspectives matter.",
+          "I'm an HR graduate who learned to code to work better with people and data. Today I combine people analytics, automation, and IT recruiting, and I'm looking to join a remote team.",
         ctaProjects: 'View projects',
         ctaCv: 'Download CV',
-        ctaContact: "Let's talk",
+        ctaContact: "Let's work together",
         photoAlt: 'Profile photo of Nicolás Benjamín Pereira',
         factsAria: 'Quick summary',
-        factFocus: 'Focus: People Analytics & HR Tech',
-        factStack: 'Stack: SQL · Python · Power BI · Excel'
+        factRemote: 'Available for remote teams',
+        factStack: 'SQL · Python · Power BI · Excel · Apps Script'
       },
       about: {
         title: 'About me',
         bioP1:
-          "I started in HR and payroll, where I learned something no manual teaches: behind every payslip there's a person, and confidentiality and good listening matter as much as knowing the rules and the numbers. I wanted to do that work better, so I learned to code. I completed a Full Stack program and automated real processes, like court-ordered wage garnishments. Then I added SQL, Python, and Power BI to understand what's happening inside teams through data, not just intuition.",
+          "I started in HR and payroll at Sanatorio 9 de Julio, managing payroll for over 700 employees. That taught me that behind every payslip there is a person, and that confidentiality and listening matter just as much as technical accuracy.",
         bioP2:
-          "Today I manage a company's HR function on my own, which keeps me organized, decisive, and focused on solving problems as they come. I'm looking to join a remote People Analytics, data analytics, or HR Tech team where I can bring both perspectives: someone who understands people and someone who knows what to do with data.",
+          "To handle that volume of information better, I completed a Full Stack programming program and automated real workflows, such as court-ordered wage garnishments. Later I added certifications in SQL, Python, Power BI, People Analytics, and IT recruiting.",
+        bioP3:
+          "Today I run a solo HR function at Daz Importadora, handling recruitment, onboarding, and administrative automation. I'm looking to join a remote People Analytics, data, or HR Tech team, and I also support companies with targeted consulting.",
         approachHeading: 'How I work',
         a1Title: 'Start with the HR question',
         a1Desc: 'Before opening Python or Power BI, I make sure I understand what the team actually needs to solve.',
@@ -182,24 +215,45 @@
         a3Title: 'End-to-end delivery',
         a3Desc: 'From cleaning a spreadsheet, building pivot tables, or querying SQL to shipping a dashboard or usable web tool.'
       },
+      services: {
+        title: 'What I can do',
+        lead: 'How I can contribute to a remote team or focused HR and data projects.',
+        s1Title: 'Data & People Analytics',
+        s1Desc: 'HR dashboards and reports built with Power BI, SQL, Python, and Excel.',
+        s1Evidence:
+          'Evidence: people-analytics-portfolio and Proyecto-Business-Analytics projects, plus the People Analytics Specialization (Academia HumanosReales).',
+        s2Title: 'Recruitment & Selection',
+        s2Desc: 'End-to-end hiring processes with a focus on IT profiles.',
+        s2Evidence:
+          'Evidence: IT Recruitment, Advanced IT Recruitment, and Generalist Selection certifications (ConexionHR), IT Profile Recruitment (EducacionIT), and the Canal_reclutamiento project.',
+        s3Title: 'HR Consulting & Automation',
+        s3Desc: 'Organizing and automating HR workflows with spreadsheets, Excel, and Google Apps Script.',
+        s3Evidence:
+          'Evidence: real automation cases from my daily work (birthday reminders, headcount tracking, and overtime calculation).',
+        cta: "Let's talk"
+      },
       experience: {
         title: 'Experience',
-        lead: 'Click any role to expand responsibilities and tools.'
+        lead: 'My current role starts expanded; click any position to expand or collapse details.'
       },
       education: {
-        title: 'Education',
-        lead: 'The core academic, tech, and language highlights behind my work (full list in my CV).',
-        relevantHeading: 'Academic & tech background',
-        langsHeading: 'Languages'
+        title: 'Education & Certifications',
+        lead: 'University degree, languages, and certifications in data, programming, and IT recruiting.',
+        degreesHeading: 'University degree',
+        langsHeading: 'Languages',
+        certsHeading: 'Highlighted certifications',
+        moreCertsHeading: 'Additional training',
+        moreBtn: 'Show more education',
+        lessBtn: 'Show less',
+        viewCert: 'View credential'
       },
       skills: {
         title: 'Skills',
-        lead: 'The technical tools I use day to day and how I work with people.',
-        techHeading: 'Tools & technical skills',
-        tabsAria: 'Tool categories',
-        tabs: { data: 'Data & BI', dev: 'Programming', hr: 'HR' },
+        lead: 'Technical tools and HR capabilities I apply in my day-to-day work.',
+        tabs: { data: 'Data & BI', dev: 'Programming', hr: 'HR & Recruiting' },
         chips: {
           excel: 'Excel (Pivot tables & KPIs)',
+          lifelines: 'Survival analysis (lifelines)',
           payroll: 'Payroll',
           recruitingGen: 'Recruiting & selection',
           retention: 'Talent retention & turnover',
@@ -208,6 +262,12 @@
           remote: 'Remote work & self-management'
         }
       },
+      aiTools: {
+        title: 'AI & Automation',
+        lead: 'Tools I integrate into my daily workflow to move faster without giving up judgment.',
+        disclaimer:
+          'AI helps me move faster; decisions and final review are always mine. Portfolio examples use anonymized data.'
+      },
       projects: {
         featuredTitle: 'Featured projects',
         featuredLead: 'Three hands-on projects you can inspect here or browse on the full projects page.',
@@ -215,7 +275,7 @@
         viewDetails: 'Details',
         viewRepo: 'View repository',
         viewDemo: 'Live demo',
-        demoPendingToast: "This project doesn't have a live demo link yet, but you can inspect the full code in the repository."
+        imagePending: 'Image pending'
       },
       projectsPage: {
         backHome: '← Back to home',
@@ -241,7 +301,7 @@
       },
       contact: {
         title: 'Contact',
-        lead: "Interested in my background or hiring for a remote team? Reach out whichever way works best for you.",
+        lead: "Interested in my background for a remote team or want to discuss an HR and data project? Reach out whichever way works best for you.",
         downloadCv: 'Download CV (PDF)',
         copyEmailBtn: 'Copy email',
         emailCopied: 'Email copied to clipboard.',
@@ -276,6 +336,7 @@
 
   var currentLang = detectInitialLanguage();
   var isProjectsPage = Boolean(document.getElementById('all-projects-grid'));
+  var showMoreEducation = false;
   var toastTimer = null;
 
   function showToast(message) {
@@ -351,6 +412,7 @@
 
     renderExperience(skipRevealAnimation);
     renderEducation(skipRevealAnimation);
+    renderAiTools(skipRevealAnimation);
     renderFeaturedProjects(skipRevealAnimation);
     renderAllProjects(skipRevealAnimation);
   }
@@ -372,11 +434,15 @@
 
   function initThemeToggle() {
     var toggle = document.getElementById('theme-toggle');
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
     if (!toggle) return;
 
     function syncThemeButton() {
       var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
       toggle.setAttribute('aria-pressed', String(isDark));
+      if (themeMeta) {
+        themeMeta.setAttribute('content', isDark ? '#0E0E10' : '#F3EEE6');
+      }
     }
 
     syncThemeButton();
@@ -467,7 +533,7 @@
     });
   }
 
-  /* ==================== Progreso de lectura, Volver arriba y Contadores ==================== */
+  /* ==================== Progreso de lectura, Volver arriba y Reveals ==================== */
 
   function initScrollFeatures() {
     var progressBar = document.getElementById('reading-progress-bar');
@@ -570,6 +636,8 @@
       .map(function (item, idx) {
         var data = item[currentLang] || item.es;
         var panelId = 'exp-panel-' + escapeHtml(item.id || idx);
+        // El primer puesto (el actual) arranca expandido; el resto colapsado
+        var isExpanded = idx === 0;
         var bullets = (data.achievements || [])
           .map(function (ach) {
             return '<li>' + escapeHtml(ach) + '</li>';
@@ -579,8 +647,12 @@
         return (
           '<li class="exp-item reveal">' +
           '  <span class="exp-dot" aria-hidden="true"></span>' +
-          '  <article class="exp-card card">' +
-          '    <button type="button" class="exp-trigger" aria-expanded="false" aria-controls="' +
+          '  <article class="exp-card card' +
+          (isExpanded ? ' is-expanded' : '') +
+          '">' +
+          '    <button type="button" class="exp-trigger" aria-expanded="' +
+          String(isExpanded) +
+          '" aria-controls="' +
           panelId +
           '">' +
           '      <div>' +
@@ -630,7 +702,36 @@
     observeReveals(list, skipRevealAnimation);
   }
 
-  /* ==================== Formación compacta (js/education.js) ==================== */
+  /* ==================== Formación y Certificaciones (js/education.js) ==================== */
+
+  function buildCertCardHTML(cert, viewCertLabel) {
+    var d = cert[currentLang] || cert.es;
+    var metaParts = [];
+    if (d.institucion) metaParts.push(d.institucion);
+    if (d.fecha) metaParts.push(d.fecha);
+
+    var linkHtml = cert.link
+      ? '<a class="btn btn-secondary btn-sm cert-link" href="' +
+        escapeHtml(cert.link) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(viewCertLabel) +
+        '</a>'
+      : '';
+
+    return (
+      '<li class="cert-item">' +
+      '  <div>' +
+      '    <h4 class="cert-name">' +
+      escapeHtml(d.nombre) +
+      '</h4>' +
+      '    <div class="cert-meta">' +
+      escapeHtml(metaParts.join(' · ')) +
+      '</div>' +
+      '  </div>' +
+      linkHtml +
+      '</li>'
+    );
+  }
 
   function renderEducation(skipRevealAnimation) {
     var container = document.getElementById('education-container');
@@ -639,7 +740,7 @@
 
     var labels = (TRANSLATIONS[currentLang] || TRANSLATIONS.es).education;
 
-    var relevantHtml = (edu.relevant || [])
+    var degreesHtml = (edu.degrees || [])
       .map(function (item) {
         var d = item[currentLang] || item.es;
         return (
@@ -666,7 +767,7 @@
       .map(function (langItem) {
         var d = langItem[currentLang] || langItem.es;
         return (
-          '<li class="edu-item lang-item">' +
+          '<li class="edu-item">' +
           '  <div class="lang-row">' +
           '    <span class="lang-name">' +
           escapeHtml(d.name) +
@@ -680,57 +781,115 @@
       })
       .join('');
 
+    var visibleCerts = (edu.certifications || []).filter(function (c) {
+      return c.visible !== false;
+    });
+    var featuredCerts = visibleCerts.filter(function (c) {
+      return c.destacada === true;
+    });
+    var extraCerts = visibleCerts.filter(function (c) {
+      return c.destacada !== true;
+    });
+
+    var featuredCertsHtml = featuredCerts
+      .map(function (c) {
+        return buildCertCardHTML(c, labels.viewCert);
+      })
+      .join('');
+
+    var extraCertsHtml = extraCerts
+      .map(function (c) {
+        return buildCertCardHTML(c, labels.viewCert);
+      })
+      .join('');
+
+    var extraBlockHtml = extraCerts.length
+      ? '<div id="extra-certs-panel"' +
+        (showMoreEducation ? '' : ' hidden') +
+        '>' +
+        '  <h4 class="subsection-title" style="margin-top: 26px;">' +
+        escapeHtml(labels.moreCertsHeading) +
+        '</h4>' +
+        '  <ul class="certs-grid">' +
+        extraCertsHtml +
+        '</ul>' +
+        '</div>' +
+        '<div class="edu-toggle-wrap">' +
+        '  <button type="button" class="btn btn-secondary btn-sm" id="toggle-more-edu" aria-expanded="' +
+        String(showMoreEducation) +
+        '" aria-controls="extra-certs-panel">' +
+        escapeHtml(showMoreEducation ? labels.lessBtn : labels.moreBtn) +
+        '</button>' +
+        '</div>'
+      : '';
+
     container.innerHTML =
-      '<article class="card edu-card reveal"><h3 class="subsection-title">' +
-      escapeHtml(labels.relevantHeading) +
-      '</h3><ul class="edu-list">' +
-      relevantHtml +
-      '</ul></article>' +
-      '<article class="card edu-card reveal"><h3 class="subsection-title">' +
+      '<div class="education-top-grid">' +
+      '  <article class="card edu-card reveal">' +
+      '    <h3 class="subsection-title">' +
+      escapeHtml(labels.degreesHeading) +
+      '</h3>' +
+      '    <ul class="edu-list">' +
+      degreesHtml +
+      '</ul>' +
+      '  </article>' +
+      '  <article class="card edu-card reveal">' +
+      '    <h3 class="subsection-title">' +
       escapeHtml(labels.langsHeading) +
-      '</h3><ul class="edu-list">' +
+      '</h3>' +
+      '    <ul class="edu-list">' +
       langsHtml +
-      '</ul></article>';
+      '</ul>' +
+      '  </article>' +
+      '</div>' +
+      '<article class="card edu-card reveal">' +
+      '  <h3 class="subsection-title">' +
+      escapeHtml(labels.certsHeading) +
+      '</h3>' +
+      '  <ul class="certs-grid">' +
+      featuredCertsHtml +
+      '</ul>' +
+      extraBlockHtml +
+      '</article>';
+
+    var toggleBtn = document.getElementById('toggle-more-edu');
+    var extraPanel = document.getElementById('extra-certs-panel');
+    if (toggleBtn && extraPanel) {
+      toggleBtn.addEventListener('click', function () {
+        showMoreEducation = !showMoreEducation;
+        extraPanel.hidden = !showMoreEducation;
+        toggleBtn.setAttribute('aria-expanded', String(showMoreEducation));
+        toggleBtn.textContent = showMoreEducation ? labels.lessBtn : labels.moreBtn;
+      });
+    }
 
     observeReveals(container, skipRevealAnimation);
   }
 
-  /* ==================== Habilidades (Pestañas) ==================== */
+  /* ==================== IA y Automatización (js/ai-tools.js) ==================== */
 
-  function initSkillTabs() {
-    var tabButtons = Array.prototype.slice.call(document.querySelectorAll('[data-skill-tab]'));
-    var panels = Array.prototype.slice.call(document.querySelectorAll('[data-skill-panel]'));
-    if (!tabButtons.length) return;
+  function renderAiTools(skipRevealAnimation) {
+    var grid = document.getElementById('ai-tools-grid');
+    var tools = window.PORTFOLIO_AI_TOOLS;
+    if (!grid || !Array.isArray(tools)) return;
 
-    function activateTab(tabName) {
-      tabButtons.forEach(function (btn) {
-        var active = btn.getAttribute('data-skill-tab') === tabName;
-        btn.classList.toggle('is-active', active);
-        btn.setAttribute('aria-selected', String(active));
-      });
+    grid.innerHTML = tools
+      .map(function (tool) {
+        var d = tool[currentLang] || tool.es;
+        return (
+          '<article class="card ai-card reveal">' +
+          '  <h3 class="ai-name">' +
+          escapeHtml(tool.name) +
+          '</h3>' +
+          '  <p class="ai-desc">' +
+          escapeHtml(d.desc) +
+          '</p>' +
+          '</article>'
+        );
+      })
+      .join('');
 
-      panels.forEach(function (panel) {
-        var active = panel.getAttribute('data-skill-panel') === tabName;
-        panel.hidden = !active;
-      });
-    }
-
-    tabButtons.forEach(function (btn, index) {
-      btn.addEventListener('click', function () {
-        activateTab(btn.getAttribute('data-skill-tab'));
-      });
-
-      btn.addEventListener('keydown', function (event) {
-        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
-        event.preventDefault();
-        var nextIndex =
-          event.key === 'ArrowRight'
-            ? (index + 1) % tabButtons.length
-            : (index - 1 + tabButtons.length) % tabButtons.length;
-        tabButtons[nextIndex].focus();
-        activateTab(tabButtons[nextIndex].getAttribute('data-skill-tab'));
-      });
-    });
+    observeReveals(grid, skipRevealAnimation);
   }
 
   /* ==================== Copiar email ==================== */
@@ -781,11 +940,45 @@
   var modalSlideIndex = 0;
   var lastFocusedBeforeModal = null;
 
+  function attachImageFallbacks(container) {
+    if (!container) return;
+    container.querySelectorAll('.project-thumb img').forEach(function (img) {
+      img.addEventListener('error', function () {
+        img.hidden = true;
+        var placeholder = img.parentElement && img.parentElement.querySelector('.img-placeholder');
+        if (placeholder) placeholder.hidden = false;
+      });
+    });
+  }
+
+  function initProfileFallback() {
+    var profileImg = document.querySelector('[data-fallback-img="true"]');
+    if (!profileImg) return;
+    profileImg.addEventListener('error', function () {
+      var frame = profileImg.parentElement;
+      profileImg.hidden = true;
+      if (frame && !frame.querySelector('.img-placeholder')) {
+        var ph = document.createElement('div');
+        ph.className = 'img-placeholder';
+        ph.textContent = 'NP';
+        frame.appendChild(ph);
+      }
+    });
+  }
+
   function buildProjectCardHTML(project) {
     var data = project[currentLang] || project.es;
     var dict = (TRANSLATIONS[currentLang] || TRANSLATIONS.es).projects;
-    var cover = (project.images && project.images[0]) || { src: '', altEs: data.title, altEn: data.title };
+    var cover = (project.images && project.images[0]) || {
+      src: '',
+      width: 1600,
+      height: 900,
+      altEs: data.title,
+      altEn: data.title
+    };
     var coverAlt = currentLang === 'en' ? cover.altEn : cover.altEs;
+    var w = cover.width || 1600;
+    var h = cover.height || 900;
     var displayTags = (currentLang === 'en' && Array.isArray(project.tagsEn)) ? project.tagsEn : (project.tags || []);
     var tagsHtml = displayTags
       .slice(0, 5)
@@ -803,7 +996,14 @@
       escapeHtml(cover.src) +
       '" alt="' +
       escapeHtml(coverAlt) +
-      '" width="800" height="450" loading="lazy">' +
+      '" width="' +
+      w +
+      '" height="' +
+      h +
+      '" loading="lazy">' +
+      '    <div class="img-placeholder" hidden><span>' +
+      escapeHtml(dict.imagePending) +
+      '</span></div>' +
       '  </div>' +
       '  <div class="project-body">' +
       '    <h3 class="project-title">' +
@@ -837,6 +1037,8 @@
 
   function bindCardInteractions(container) {
     if (!container) return;
+
+    attachImageFallbacks(container);
 
     container.querySelectorAll('[data-open-modal]').forEach(function (btn) {
       btn.addEventListener('click', function (event) {
@@ -976,17 +1178,30 @@
   function updateModalSlide() {
     if (!modalProject) return;
     var images = modalProject.images || [];
-    if (!images.length) return;
-
-    var slide = images[modalSlideIndex] || images[0];
     var imgEl = document.getElementById('modal-img');
+    var placeholderEl = document.getElementById('modal-img-placeholder');
     var dotsEl = document.getElementById('carousel-dots');
     var prevBtn = document.getElementById('carousel-prev');
     var nextBtn = document.getElementById('carousel-next');
 
+    if (!images.length) {
+      if (imgEl) imgEl.hidden = true;
+      if (placeholderEl) placeholderEl.hidden = false;
+      if (prevBtn) prevBtn.hidden = true;
+      if (nextBtn) nextBtn.hidden = true;
+      if (dotsEl) dotsEl.innerHTML = '';
+      return;
+    }
+
+    var slide = images[modalSlideIndex] || images[0];
+
     if (imgEl) {
+      imgEl.hidden = false;
+      if (placeholderEl) placeholderEl.hidden = true;
       imgEl.src = slide.src;
       imgEl.alt = currentLang === 'en' ? slide.altEn : slide.altEs;
+      if (slide.width) imgEl.width = slide.width;
+      if (slide.height) imgEl.height = slide.height;
     }
 
     if (prevBtn) prevBtn.hidden = images.length <= 1;
@@ -1051,17 +1266,14 @@
     var repoLink = document.getElementById('modal-repo');
     repoLink.href = project.repoUrl;
 
+    // Ocultar "Ver demo" cuando demoUrl esté vacío
     var demoLink = document.getElementById('modal-demo');
     if (project.demoUrl) {
       demoLink.href = project.demoUrl;
-      demoLink.classList.remove('is-disabled');
-      demoLink.removeAttribute('aria-disabled');
-      demoLink.removeAttribute('data-demo-pending');
+      demoLink.hidden = false;
     } else {
       demoLink.href = '#';
-      demoLink.classList.add('is-disabled');
-      demoLink.setAttribute('aria-disabled', 'true');
-      demoLink.setAttribute('data-demo-pending', 'true');
+      demoLink.hidden = true;
     }
 
     updateModalSlide();
@@ -1093,7 +1305,15 @@
     var closeBtn = document.getElementById('modal-close');
     var prevBtn = document.getElementById('carousel-prev');
     var nextBtn = document.getElementById('carousel-next');
-    var demoLink = document.getElementById('modal-demo');
+    var modalImg = document.getElementById('modal-img');
+    var modalPlaceholder = document.getElementById('modal-img-placeholder');
+
+    if (modalImg && modalPlaceholder) {
+      modalImg.addEventListener('error', function () {
+        modalImg.hidden = true;
+        modalPlaceholder.hidden = false;
+      });
+    }
 
     if (closeBtn) closeBtn.addEventListener('click', closeProjectModal);
 
@@ -1119,16 +1339,6 @@
       });
     }
 
-    if (demoLink) {
-      demoLink.addEventListener('click', function (event) {
-        if (demoLink.getAttribute('data-demo-pending') === 'true') {
-          event.preventDefault();
-          var dict = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
-          showToast(dict.projects.demoPendingToast);
-        }
-      });
-    }
-
     document.addEventListener('keydown', function (event) {
       if (modal.hidden) return;
 
@@ -1150,7 +1360,7 @@
 
       if (event.key === 'Tab') {
         var focusable = Array.prototype.slice.call(
-          modal.querySelectorAll('a[href], button:not([hidden]):not([disabled]), [tabindex]:not([tabindex="-1"])')
+          modal.querySelectorAll('a[href]:not([hidden]), button:not([hidden]):not([disabled]), [tabindex]:not([tabindex="-1"])')
         );
         if (!focusable.length) return;
 
@@ -1181,7 +1391,7 @@
     initMobileMenu();
     initPageTransitions();
     initScrollFeatures();
-    initSkillTabs();
+    initProfileFallback();
     initCopyEmail();
     initProjectFilters();
     initProjectModal();
