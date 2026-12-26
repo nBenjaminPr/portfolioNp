@@ -151,6 +151,16 @@
             en: 'Slack'
           },
           {
+            key: 'skills.groups.gestion.zoom',
+            es: 'Zoom',
+            en: 'Zoom'
+          },
+          {
+            key: 'skills.groups.gestion.meet',
+            es: 'Google Meet',
+            en: 'Google Meet'
+          },
+          {
             key: 'skills.groups.gestion.workspace',
             es: 'Google Workspace',
             en: 'Google Workspace'
@@ -160,7 +170,6 @@
             es: 'Scrum (fundamentos)',
             en: 'Scrum (fundamentals)'
           }
-          // TODO: sumar Meet, Zoom u otras herramientas de trabajo remoto solo si las usás
         ]
       },
       {
@@ -169,6 +178,11 @@
         title: {
           es: 'Programación y web',
           en: 'Programming & Web'
+        },
+        noteKey: 'skills.groups.programacion.note',
+        note: {
+          es: 'React, Node.js y MongoDB aplicados en proyectos de RollingCode School, 2022-2023.',
+          en: 'React, Node.js, and MongoDB applied in RollingCode School projects, 2022–2023.'
         },
         items: [
           {
@@ -183,8 +197,18 @@
           },
           {
             key: 'skills.groups.programacion.react',
-            es: 'React (páginas web en RollingCode School, 2022-2023)',
-            en: 'React (web pages at RollingCode School, 2022–2023)'
+            es: 'React',
+            en: 'React'
+          },
+          {
+            key: 'skills.groups.programacion.node',
+            es: 'Node.js',
+            en: 'Node.js'
+          },
+          {
+            key: 'skills.groups.programacion.mongodb',
+            es: 'MongoDB',
+            en: 'MongoDB'
           },
           {
             key: 'skills.groups.programacion.git',
@@ -219,10 +243,9 @@
             es: 'Google Apps Script',
             en: 'Google Apps Script'
           },
-          // TODO: nombrar el caso real de automatización con Apps Script (por ejemplo: cumpleaños, dotación u horas extras)
           desc: {
-            es: 'automatizar planillas de RR. HH.',
-            en: 'automating HR spreadsheets.'
+            es: 'automaticé el aviso diario de cumpleaños del día y del mes, y reportes con KPIs de la base de personal, como rotación y días de vacaciones que corresponden a cada empleado. Lo uso todos los días.',
+            en: "I automated a daily notification of the day's and month's birthdays, and reports with KPIs from the staff database, such as turnover and vacation days owed to each employee. I use it every day."
           }
         },
         {
@@ -334,10 +357,9 @@
           es: 'Organización y trabajo remoto',
           en: 'Organization & remote work'
         },
-        // TODO: sumar una evidencia real de trabajo remoto (por ejemplo, un equipo o proyecto donde lo usaste)
         evidence: {
-          es: 'gestión de tareas con Trello (certificado en gestión ágil) y comunicación por Slack.',
-          en: 'task management with Trello (agile management certificate) and communication via Slack.'
+          es: 'Trabajé de forma remota en equipo en dos proyectos web de RollingCode School: Slack para comunicarnos, Trello para organizar tareas y Zoom para coordinar. Como reclutador freelance, me organizaba con Trello y armé mi propia base de candidatos con un formulario de Google para encontrar perfiles más rápido.',
+          en: 'I worked remotely as part of a team on two web projects at RollingCode School: Slack for communication, Trello for task management and Zoom for coordination. As a freelance recruiter, I organized my work with Trello and built my own candidate database with a Google Form to find profiles faster.'
         }
       }
     ]
@@ -441,6 +463,14 @@
             })
             .join('');
 
+          var noteHtml = group.note
+            ? '<p class="skill-group-note" data-i18n="' +
+              escapeHtml(group.noteKey) +
+              '">' +
+              escapeHtml(group.note[lang]) +
+              '</p>'
+            : '';
+
           return (
             '<article class="card skill-group-card reveal">' +
             '  <h4 class="skill-group-title" data-i18n="' +
@@ -451,6 +481,7 @@
             '  <ul class="chip-list">' +
             chipsHtml +
             '  </ul>' +
+            noteHtml +
             '</article>'
           );
         })

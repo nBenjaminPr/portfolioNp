@@ -144,5 +144,85 @@ window.PORTFOLIO_PROJECTS = [
       result:
         'Pinpointed the most effective channels in terms of salary and satisfaction, found significant correlations between hiring channel and employee sentiment, and delivered a Power BI dashboard for HR decision-making.'
     }
+  },
+  {
+    id: 'encuestas-15i',
+    featured: false,
+    categories: ['Formación'],
+    tags: ['React', 'JavaScript', 'Node.js', 'MongoDB'],
+    // TODO: agregar link al repositorio y al deploy de Encuestas 15i
+    repoUrl: '',
+    demoUrl: '',
+    images: [
+      {
+        src: 'assets/img/projects/encuestas-15i/01.jpg',
+        width: 1600,
+        height: 900,
+        altEs: 'Captura de la aplicación web Encuestas 15i',
+        altEn: 'Screenshot of the Encuestas 15i web application'
+      }
+    ],
+    es: {
+      title: 'Encuestas 15i (ene–feb 2023, RollingCode School)',
+      shortDesc:
+        'Aplicación web interactiva para crear, responder y analizar encuestas online. Proyecto Full Stack colaborativo: construí el front-end con React y JavaScript, desarrollé la lógica de back-end con Node.js y trabajé con MongoDB como base de datos.',
+      problem:
+        'Crear, responder y analizar encuestas online en una aplicación web colaborativa.',
+      whatIDid:
+        'Construí el front-end con React y JavaScript, desarrollé la lógica de back-end con Node.js y trabajé con MongoDB como base de datos.',
+      result:
+        'Proyecto Full Stack colaborativo realizado en RollingCode School (ene–feb 2023).'
+    },
+    en: {
+      title: 'Encuestas 15i (Jan–Feb 2023, RollingCode School)',
+      shortDesc:
+        'Interactive web application to create, complete and analyze online surveys. Collaborative Full Stack project: I built the front-end with React and JavaScript, developed back-end functionality with Node.js and worked with MongoDB for data management.',
+      problem:
+        'Create, complete, and analyze online surveys in a collaborative web application.',
+      whatIDid:
+        'Built the front-end with React and JavaScript, developed back-end functionality with Node.js, and worked with MongoDB for data management.',
+      result:
+        'Collaborative Full Stack project built at RollingCode School (Jan–Feb 2023).'
+    }
+  },
+  {
+    id: 'rolling-games',
+    featured: false,
+    categories: ['Formación'],
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    // TODO: agregar link al repositorio y al deploy de Rolling Games
+    repoUrl: '',
+    demoUrl: '',
+    images: [
+      {
+        src: 'assets/img/projects/rolling-games/01.jpg',
+        width: 1600,
+        height: 900,
+        altEs: 'Captura del sitio web responsive Rolling Games',
+        altEn: 'Screenshot of the Rolling Games responsive website'
+      }
+    ],
+    es: {
+      title: 'Rolling Games (nov–dic 2022, RollingCode School)',
+      shortDesc:
+        'Sitio web responsive de videojuegos, pensado para descubrir productos e interactuar con el usuario. Desarrollé el front-end con HTML, CSS y JavaScript, con interfaces adaptables y elementos interactivos.',
+      problem:
+        'Ofrecer un sitio web responsive de videojuegos enfocado en descubrir productos e interactuar con el usuario.',
+      whatIDid:
+        'Desarrollé el front-end con HTML, CSS y JavaScript, con interfaces adaptables y elementos interactivos.',
+      result:
+        'Proyecto de formación Full Stack realizado en RollingCode School (nov–dic 2022).'
+    },
+    en: {
+      title: 'Rolling Games (Nov–Dec 2022, RollingCode School)',
+      shortDesc:
+        'Responsive video game website focused on product discovery and user interaction. I built the front-end with HTML, CSS and JavaScript, with responsive interfaces and interactive elements.',
+      problem:
+        'Provide a responsive video game website focused on product discovery and user interaction.',
+      whatIDid:
+        'Built the front-end with HTML, CSS, and JavaScript, with responsive interfaces and interactive elements.',
+      result:
+        'Full Stack training project built at RollingCode School (Nov–Dec 2022).'
+    }
   }
 ];

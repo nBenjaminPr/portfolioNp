@@ -943,6 +943,19 @@ input {
   line-height: 1.3;
 }
 
+.skill-group-note {
+  margin: 12px 0 0;
+  font-size: 0.875rem; /* 14px mínimo */
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.training-note {
+  margin: -10px 0 24px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
 .chip-list {
   display: flex;
   flex-wrap: wrap;

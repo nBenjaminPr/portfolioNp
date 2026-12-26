@@ -74,8 +74,9 @@
           'Evidencia: certificaciones Selección IT, Selección IT Avanzado y Selección de personal generalista (ConexionHR), Selección de Perfiles IT (EducacionIT) y proyecto Canal_reclutamiento.',
         s3Title: 'Consultoría y automatización de RR. HH.',
         s3Desc: 'Orden y automatización de procesos del área con planillas, Excel y Google Apps Script.',
+        // TODO: agregar métricas reales de ahorro de tiempo cuando las tengas
         s3Evidence:
-          'Evidencia: casos reales de automatización en mi trabajo diario (recordatorios de cumpleaños, control de dotación y cálculo de horas extras).',
+          'Evidencia: casos reales en mi trabajo diario — aviso automático de cumpleaños del día y del mes, reportes de KPIs de personal (rotación) y cálculo de vacaciones correspondientes.',
         cta: 'Hablemos'
       },
       experience: {
@@ -130,6 +131,9 @@
         filterAria: 'Filtrar proyectos por tecnología o área',
         filterAll: 'Todos',
         filterHr: 'RR. HH.',
+        filterTraining: 'Formación',
+        trainingNote:
+          'El filtro «Formación» reúne proyectos realizados durante mi formación Full Stack (RollingCode School, 2022–2023).',
         searchPlaceholder: 'Buscar por nombre, tecnología o tema...',
         searchAria: 'Buscar proyectos',
         emptyMessage: 'No encontré proyectos que coincidan con ese filtro o búsqueda.',
@@ -228,8 +232,9 @@
           'Evidence: IT Recruitment, Advanced IT Recruitment, and Generalist Selection certifications (ConexionHR), IT Profile Recruitment (EducacionIT), and the Canal_reclutamiento project.',
         s3Title: 'HR Consulting & Automation',
         s3Desc: 'Organizing and automating HR workflows with spreadsheets, Excel, and Google Apps Script.',
+        // TODO: add real time-saving metrics when available
         s3Evidence:
-          'Evidence: real automation cases from my daily work (birthday reminders, headcount tracking, and overtime calculation).',
+          'Evidence: real cases from my daily work — automated daily notifications for birthdays of the day and month, staff KPI reports (turnover), and calculation of vacation days owed.',
         cta: "Let's talk"
       },
       experience: {
@@ -284,6 +289,9 @@
         filterAria: 'Filter projects by tool or area',
         filterAll: 'All',
         filterHr: 'HR',
+        filterTraining: 'Training',
+        trainingNote:
+          'The "Training" filter groups projects built during my Full Stack program (RollingCode School, 2022–2023).',
         searchPlaceholder: 'Search by title, tool, or topic...',
         searchAria: 'Search projects',
         emptyMessage: 'No projects matched that filter or search.',
@@ -1024,11 +1032,13 @@
       '">' +
       escapeHtml(dict.viewDetails) +
       '</button>' +
-      '      <a class="btn btn-secondary btn-sm" href="' +
-      escapeHtml(project.repoUrl) +
-      '" target="_blank" rel="noopener noreferrer">' +
-      escapeHtml(dict.viewRepo) +
-      '</a>' +
+      (project.repoUrl
+        ? '      <a class="btn btn-secondary btn-sm" href="' +
+          escapeHtml(project.repoUrl) +
+          '" target="_blank" rel="noopener noreferrer">' +
+          escapeHtml(dict.viewRepo) +
+          '</a>'
+        : '') +
       '    </div>' +
       '  </div>' +
       '</article>'
@@ -1264,7 +1274,13 @@
       .join('');
 
     var repoLink = document.getElementById('modal-repo');
-    repoLink.href = project.repoUrl;
+    if (project.repoUrl) {
+      repoLink.href = project.repoUrl;
+      repoLink.hidden = false;
+    } else {
+      repoLink.href = '#';
+      repoLink.hidden = true;
+    }
 
     // Ocultar "Ver demo" cuando demoUrl esté vacío
     var demoLink = document.getElementById('modal-demo');
