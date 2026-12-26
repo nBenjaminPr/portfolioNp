@@ -315,59 +315,40 @@
     </section>
 
     <!-- ==================== 6. HABILIDADES ==================== -->
-    <section class="section section-alt" id="habilidades">
+    <section class="section section-alt" id="habilidades" aria-labelledby="skills-heading">
       <div class="container">
         <div class="section-header reveal">
-          <h2 class="section-title" data-i18n="skills.title">Habilidades</h2>
-          <p class="section-lead" data-i18n="skills.lead">
-            Herramientas técnicas y capacidades de RR. HH. que aplico en mi trabajo diario.
-          </p>
+          <p class="section-eyebrow" data-i18n="skills.eyebrow">Herramientas y criterio</p>
+          <h2 class="section-title" id="skills-heading" data-i18n="skills.title">Habilidades</h2>
         </div>
 
-        <!-- TODO: confirmar si mantenés R, Google Apps Script, scikit-learn / SHAP y pytest en Programación -->
-        <div class="skills-grid">
-          <article class="card skill-category-card reveal">
-            <h3 class="subsection-title" data-i18n="skills.tabs.data">Datos y BI</h3>
-            <ul class="chip-list">
-              <li class="chip">SQL / SQLite</li>
-              <li class="chip">Python (pandas, numpy)</li>
-              <li class="chip">Power BI</li>
-              <li class="chip" data-i18n="skills.chips.excel">Excel (Tablas dinámicas y KPIs)</li>
-              <li class="chip" data-i18n="skills.chips.lifelines">Análisis de supervivencia (lifelines)</li>
-              <li class="chip">Plotly &amp; Streamlit</li>
-              <li class="chip">Google Workspace</li>
-            </ul>
-          </article>
+        <!-- Dos columnas en escritorio (izquierda: Herramientas; derecha: IA aplicada + Habilidades blandas) -->
+        <div class="skills-layout">
+          <div class="skills-col skills-col-tools">
+            <h3 class="skills-col-title reveal" data-i18n="skills.columns.toolsTitle">Herramientas</h3>
+            <!-- Renderizado desde js/skills.js -->
+            <div class="skills-tools-list" id="skills-tools-list"></div>
+          </div>
 
-          <article class="card skill-category-card reveal">
-            <h3 class="subsection-title" data-i18n="skills.tabs.dev">Programación</h3>
-            <ul class="chip-list">
-              <li class="chip">HTML5 &amp; CSS3</li>
-              <li class="chip">JavaScript</li>
-              <li class="chip">Python</li>
-              <li class="chip">SQL / SQLAlchemy</li>
-              <li class="chip">Google Apps Script</li>
-              <li class="chip">R (tidyverse, ggplot2)</li>
-              <li class="chip">scikit-learn &amp; SHAP</li>
-              <li class="chip">pytest</li>
-              <li class="chip">Git &amp; GitHub</li>
-            </ul>
-          </article>
+          <div class="skills-col skills-col-criteria">
+            <section class="skills-subblock" aria-labelledby="skills-ai-heading">
+              <h3 class="skills-col-title reveal" id="skills-ai-heading" data-i18n="skills.columns.aiTitle">
+                IA aplicada
+              </h3>
+              <!-- Renderizado desde js/skills.js -->
+              <div class="card skill-panel-card reveal" id="skills-ai-card"></div>
+            </section>
 
-          <article class="card skill-category-card reveal">
-            <h3 class="subsection-title" data-i18n="skills.tabs.hr">RR. HH. y selección</h3>
-            <ul class="chip-list">
-              <li class="chip">People Analytics</li>
-              <li class="chip">HR Tech</li>
-              <li class="chip">IT Recruiting</li>
-              <li class="chip" data-i18n="skills.chips.payroll">Payroll</li>
-              <li class="chip" data-i18n="skills.chips.recruitingGen">Reclutamiento y selección</li>
-              <li class="chip" data-i18n="skills.chips.retention">Retención y rotación de talento</li>
-              <li class="chip" data-i18n="skills.chips.kpis">KPIs y tableros de RR. HH.</li>
-              <li class="chip" data-i18n="skills.chips.automation">Automatización de procesos</li>
-              <li class="chip" data-i18n="skills.chips.remote">Trabajo remoto y autogestión</li>
-            </ul>
-          </article>
+            <section class="skills-subblock" aria-labelledby="skills-soft-heading">
+              <h3 class="skills-col-title reveal" id="skills-soft-heading" data-i18n="skills.columns.softTitle">
+                Habilidades blandas con respaldo
+              </h3>
+              <!-- Renderizado desde js/skills.js -->
+              <div class="card skill-panel-card reveal">
+                <ol class="skill-soft-list" id="skills-soft-list"></ol>
+              </div>
+            </section>
+          </div>
         </div>
       </div>
     </section>
@@ -568,6 +549,7 @@
 
   <script src="js/experience.js" defer></script>
   <script src="js/education.js" defer></script>
+  <script src="js/skills.js" defer></script>
   <script src="js/ai-tools.js" defer></script>
   <script src="js/projects.js" defer></script>
   <script src="js/main.js" defer></script>
