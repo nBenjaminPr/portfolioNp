@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#141215">
+  <meta name="theme-color" content="#0B0D12">
 
   <title>Nicolás Benjamín Pereira | People Analytics, Datos &amp; RR. HH.</title>
   <meta name="description"
@@ -98,13 +98,10 @@
       </a>
 
       <nav class="nav-links" id="primary-nav" aria-label="Navegación principal" data-i18n-aria-label="nav.ariaLabel">
-        <a href="#inicio" data-i18n="nav.home">Inicio</a>
         <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
-        <a href="#que-puedo-hacer" data-i18n="nav.services">Qué puedo hacer</a>
-        <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
-        <a href="#formacion" data-i18n="nav.education">Formación</a>
-        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#experiencia-formacion" data-i18n="nav.expEdu">Experiencia y formación</a>
         <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
         <a href="#contacto" data-i18n="nav.contact">Contacto</a>
       </nav>
 
@@ -146,12 +143,15 @@
     <section class="section hero" id="inicio">
       <div class="container hero-grid">
         <div class="hero-content">
-          <span class="availability-badge" data-i18n="hero.badge">People Analytics · HR Tech · IT Recruiting</span>
+          <span class="availability-badge">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Disponible para equipos remotos</span>
+          </span>
           <h1 class="hero-title">Nicolás Benjamín Pereira</h1>
           <p class="hero-subtitle" data-i18n="hero.role">Licenciado en RR. HH. · Datos y programación</p>
           <p class="hero-value" data-i18n="hero.value">
-            Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con personas y con datos. Hoy combino
-            people analytics, automatización y selección IT, y busco sumarme a un equipo remoto.
+            Aprendí a programar para trabajar mejor con personas y con datos. Hoy combino people analytics,
+            automatización y selección IT, y busco sumarme a un equipo remoto.
           </p>
 
           <div class="hero-actions">
@@ -160,12 +160,23 @@
               data-i18n="hero.ctaCv">
               Descargar CV
             </a>
-            <a class="btn btn-secondary" href="#contacto" data-i18n="hero.ctaContact">Trabajemos juntos</a>
+            <a class="btn btn-secondary" href="#contacto" data-i18n="hero.ctaContact">Hablemos</a>
           </div>
 
-          <ul class="hero-facts" aria-label="Resumen rápido" data-i18n-aria-label="hero.factsAria">
-            <li data-i18n="hero.factRemote">Disponible para equipos remotos</li>
-            <li data-i18n="hero.factStack">SQL · Python · Power BI · Excel · Apps Script</li>
+          <!-- TODO: completar los 3 datos rápidos con números reales míos -->
+          <ul class="hero-stats" aria-label="Datos rápidos" data-i18n-aria-label="hero.factsAria">
+            <li class="hero-stat">
+              <span class="hero-stat-value">[EDITAR: solo números reales míos]</span>
+              <span class="hero-stat-label" data-i18n="hero.stat1Label">Años de experiencia</span>
+            </li>
+            <li class="hero-stat">
+              <span class="hero-stat-value">[EDITAR: solo números reales míos]</span>
+              <span class="hero-stat-label" data-i18n="hero.stat2Label">Personas en nómina</span>
+            </li>
+            <li class="hero-stat">
+              <span class="hero-stat-value">[EDITAR: solo números reales míos]</span>
+              <span class="hero-stat-label" data-i18n="hero.stat3Label">Proyectos publicados</span>
+            </li>
           </ul>
         </div>
 
@@ -178,8 +189,32 @@
       </div>
     </section>
 
+    <!-- ==================== FRANJA PROYECTO DESTACADO ==================== -->
+    <section class="section section-alt featured-strip" id="proyecto-destacado" aria-labelledby="featured-strip-heading">
+      <div class="container">
+        <article class="card featured-strip-card reveal">
+          <div class="featured-strip-media">
+            <img src="assets/img/projects/people-analytics/02.jpg"
+              alt="Tablero ejecutivo de People Analytics con KPIs de dotación, rotación y retención Kaplan-Meier"
+              width="1600" height="777" loading="lazy" data-i18n-alt="heroFeatured.imgAlt">
+          </div>
+          <div class="featured-strip-body">
+            <p class="featured-strip-eyebrow" data-i18n="heroFeatured.eyebrow">Proyecto destacado</p>
+            <h2 class="featured-strip-title" id="featured-strip-heading" data-i18n="heroFeatured.title">
+              People Analytics — Retención de Talento IT Remoto
+            </h2>
+            <p class="featured-strip-desc" data-i18n="heroFeatured.desc">
+              Tablero ejecutivo y modelo predictivo de rotación con análisis de supervivencia, SHAP y SQL sobre nómina IT remota.
+            </p>
+            <button type="button" class="btn btn-primary" data-open-modal="people-analytics-portfolio"
+              data-i18n="heroFeatured.cta">Ver proyecto</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- ==================== 2. SOBRE MÍ ==================== -->
-    <section class="section section-alt" id="sobre-mi">
+    <section class="section" id="sobre-mi">
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title" data-i18n="about.title">Sobre mí</h2>
@@ -229,7 +264,7 @@
     </section>
 
     <!-- ==================== 3. QUÉ PUEDO HACER ==================== -->
-    <section class="section" id="que-puedo-hacer">
+    <section class="section section-alt" id="que-puedo-hacer">
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title" data-i18n="services.title">Qué puedo hacer</h2>
@@ -285,32 +320,37 @@
       </div>
     </section>
 
-    <!-- ==================== 4. EXPERIENCIA ==================== -->
-    <section class="section section-alt" id="experiencia">
+    <!-- ==================== 4. EXPERIENCIA Y FORMACIÓN ==================== -->
+    <section class="section" id="experiencia-formacion">
       <div class="container">
         <div class="section-header reveal">
-          <h2 class="section-title" data-i18n="experience.title">Experiencia</h2>
-          <p class="section-lead" data-i18n="experience.lead">
-            Mi puesto actual arranca abierto; hacé clic en cualquier experiencia para ver o cerrar el detalle.
-          </p>
+          <h2 class="section-title" data-i18n="expEdu.title">Experiencia y formación</h2>
         </div>
 
-        <ol class="exp-timeline" id="experience-list" aria-live="polite"></ol>
-      </div>
-    </section>
+        <div class="exp-edu-blocks">
+          <div class="exp-edu-block" id="experiencia">
+            <div class="exp-edu-block-header reveal">
+              <h3 class="subsection-title" data-i18n="experience.title">Experiencia</h3>
+              <p class="section-lead" data-i18n="experience.lead">
+                Mi puesto actual arranca abierto; hacé clic en cualquier experiencia para ver o cerrar el detalle.
+              </p>
+            </div>
 
-    <!-- ==================== 5. FORMACIÓN Y CERTIFICACIONES ==================== -->
-    <section class="section" id="formacion">
-      <div class="container">
-        <div class="section-header reveal">
-          <h2 class="section-title" data-i18n="education.title">Formación y certificaciones</h2>
-          <p class="section-lead" data-i18n="education.lead">
-            Título universitario, idiomas y certificaciones en datos, programación y selección IT.
-          </p>
+            <ol class="exp-timeline" id="experience-list" aria-live="polite"></ol>
+          </div>
+
+          <div class="exp-edu-block" id="formacion">
+            <div class="exp-edu-block-header reveal">
+              <h3 class="subsection-title" data-i18n="education.title">Formación y certificaciones</h3>
+              <p class="section-lead" data-i18n="education.lead">
+                Título universitario, idiomas y certificaciones en datos, programación y selección IT.
+              </p>
+            </div>
+
+            <!-- Los datos se renderizan desde js/education.js -->
+            <div id="education-container"></div>
+          </div>
         </div>
-
-        <!-- Los datos se renderizan desde js/education.js -->
-        <div id="education-container"></div>
       </div>
     </section>
 
@@ -405,8 +445,13 @@
             </p>
             <div class="contact-actions">
               <a class="btn btn-primary" href="assets/cv/CV-Nicolas-Pereira.pdf" download="CV-Nicolas-Pereira.pdf"
-                data-i18n="contact.downloadCv">
-                Descargar CV (PDF)
+                data-i18n="contact.downloadCvEs">
+                CV en español
+              </a>
+              <!-- TODO: subir archivo de CV en inglés (assets/cv/CV-Nicolas-Pereira-EN.pdf) y actualizar href y download -->
+              <a class="btn btn-secondary" href="#contacto" aria-disabled="true" data-todo-cv-en="true"
+                data-i18n="contact.downloadCvEn">
+                CV in English
               </a>
               <button type="button" class="btn btn-secondary" id="copy-email-btn"
                 data-copy-email="nicobenpe@gmail.com" data-i18n="contact.copyEmailBtn">

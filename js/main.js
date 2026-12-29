@@ -21,6 +21,7 @@
         ariaLabel: 'Navegación principal',
         home: 'Inicio',
         about: 'Sobre mí',
+        expEdu: 'Experiencia y formación',
         services: 'Qué puedo hacer',
         experience: 'Experiencia',
         education: 'Formación',
@@ -33,17 +34,25 @@
         menuAria: 'Abrir menú de navegación'
       },
       hero: {
-        badge: 'People Analytics · HR Tech · IT Recruiting',
+        badge: 'Disponible para equipos remotos',
         role: 'Licenciado en RR. HH. · Datos y programación',
         value:
-          'Soy Licenciado en RR. HH. y aprendí a programar para trabajar mejor con personas y con datos. Hoy combino people analytics, automatización y selección IT, y busco sumarme a un equipo remoto.',
+          'Aprendí a programar para trabajar mejor con personas y con datos. Hoy combino people analytics, automatización y selección IT, y busco sumarme a un equipo remoto.',
         ctaProjects: 'Ver proyectos',
         ctaCv: 'Descargar CV',
-        ctaContact: 'Trabajemos juntos',
+        ctaContact: 'Hablemos',
         photoAlt: 'Foto de perfil de Nicolás Benjamín Pereira',
-        factsAria: 'Resumen rápido',
-        factRemote: 'Disponible para equipos remotos',
-        factStack: 'SQL · Python · Power BI · Excel · Apps Script'
+        factsAria: 'Datos rápidos',
+        stat1Label: 'Años de experiencia',
+        stat2Label: 'Personas en nómina',
+        stat3Label: 'Proyectos publicados'
+      },
+      heroFeatured: {
+        eyebrow: 'Proyecto destacado',
+        title: 'People Analytics — Retención de Talento IT Remoto',
+        desc: 'Tablero ejecutivo y modelo predictivo de rotación con análisis de supervivencia, SHAP y SQL sobre nómina IT remota.',
+        cta: 'Ver proyecto',
+        imgAlt: 'Tablero ejecutivo de People Analytics con KPIs de dotación, rotación y retención Kaplan-Meier'
       },
       about: {
         title: 'Sobre mí',
@@ -78,6 +87,9 @@
         s3Evidence:
           'Evidencia: casos reales en mi trabajo diario — aviso automático de cumpleaños del día y del mes, reportes de KPIs de personal (rotación) y cálculo de vacaciones correspondientes.',
         cta: 'Hablemos'
+      },
+      expEdu: {
+        title: 'Experiencia y formación'
       },
       experience: {
         title: 'Experiencia',
@@ -152,7 +164,9 @@
       contact: {
         title: 'Contacto',
         lead: '¿Te interesa mi perfil para un equipo remoto o querés conversar sobre un proyecto de RR. HH. y datos? Escribime por el canal que te quede más cómodo.',
-        downloadCv: 'Descargar CV (PDF)',
+        downloadCvEs: 'CV en español',
+        downloadCvEn: 'CV in English',
+        cvEnPending: 'CV en inglés pendiente de carga (TODO).',
         copyEmailBtn: 'Copiar email',
         emailCopied: 'Email copiado al portapapeles.',
         emailCopyFallback: 'No se pudo copiar automáticamente. Podés usar el enlace de email.',
@@ -179,6 +193,7 @@
         ariaLabel: 'Primary navigation',
         home: 'Home',
         about: 'About',
+        expEdu: 'Experience & Education',
         services: 'What I can do',
         experience: 'Experience',
         education: 'Education',
@@ -191,17 +206,25 @@
         menuAria: 'Open navigation menu'
       },
       hero: {
-        badge: 'People Analytics · HR Tech · IT Recruiting',
+        badge: 'Available for remote teams',
         role: 'HR Graduate · Data & Programming',
         value:
-          "I'm an HR graduate who learned to code to work better with people and data. Today I combine people analytics, automation, and IT recruiting, and I'm looking to join a remote team.",
+          "I learned to code to work better with people and data. Today I combine people analytics, automation, and IT recruiting, and I'm looking to join a remote team.",
         ctaProjects: 'View projects',
         ctaCv: 'Download CV',
-        ctaContact: "Let's work together",
+        ctaContact: "Let's talk",
         photoAlt: 'Profile photo of Nicolás Benjamín Pereira',
-        factsAria: 'Quick summary',
-        factRemote: 'Available for remote teams',
-        factStack: 'SQL · Python · Power BI · Excel · Apps Script'
+        factsAria: 'Quick stats',
+        stat1Label: 'Years of experience',
+        stat2Label: 'Employees on payroll',
+        stat3Label: 'Published projects'
+      },
+      heroFeatured: {
+        eyebrow: 'Featured project',
+        title: 'People Analytics — Remote Tech Talent Retention',
+        desc: 'Executive dashboard and turnover predictive model with survival analysis, SHAP, and SQL for remote tech teams.',
+        cta: 'View project',
+        imgAlt: 'People Analytics executive dashboard with KPIs for headcount, turnover, and Kaplan-Meier retention'
       },
       about: {
         title: 'About me',
@@ -236,6 +259,9 @@
         s3Evidence:
           'Evidence: real cases from my daily work — automated daily notifications for birthdays of the day and month, staff KPI reports (turnover), and calculation of vacation days owed.',
         cta: "Let's talk"
+      },
+      expEdu: {
+        title: 'Experience & Education'
       },
       experience: {
         title: 'Experience',
@@ -310,7 +336,9 @@
       contact: {
         title: 'Contact',
         lead: "Interested in my background for a remote team or want to discuss an HR and data project? Reach out whichever way works best for you.",
-        downloadCv: 'Download CV (PDF)',
+        downloadCvEs: 'CV en español',
+        downloadCvEn: 'CV in English',
+        cvEnPending: 'English CV upload pending (TODO).',
         copyEmailBtn: 'Copy email',
         emailCopied: 'Email copied to clipboard.',
         emailCopyFallback: 'Could not copy automatically. You can use the email link instead.',
@@ -449,7 +477,7 @@
       var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
       toggle.setAttribute('aria-pressed', String(isDark));
       if (themeMeta) {
-        themeMeta.setAttribute('content', isDark ? '#141215' : '#FFFFFF');
+        themeMeta.setAttribute('content', isDark ? '#0B0D12' : '#F6F3EE');
       }
     }
 
@@ -940,6 +968,16 @@
     });
   }
 
+  function initTodoCvLinks() {
+    document.querySelectorAll('[data-todo-cv-en="true"]').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        var dict = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
+        showToast(dict.contact.cvEnPending);
+      });
+    });
+  }
+
   /* ==================== Proyectos y Modal accesible ==================== */
 
   var activeFilter = 'all';
@@ -1318,6 +1356,13 @@
     var modal = document.getElementById('project-modal');
     if (!modal) return;
 
+    var featuredStripBtn = document.querySelector('#proyecto-destacado [data-open-modal]');
+    if (featuredStripBtn) {
+      featuredStripBtn.addEventListener('click', function () {
+        openProjectModal(featuredStripBtn.getAttribute('data-open-modal'), featuredStripBtn);
+      });
+    }
+
     var closeBtn = document.getElementById('modal-close');
     var prevBtn = document.getElementById('carousel-prev');
     var nextBtn = document.getElementById('carousel-next');
@@ -1409,6 +1454,7 @@
     initScrollFeatures();
     initProfileFallback();
     initCopyEmail();
+    initTodoCvLinks();
     initProjectFilters();
     initProjectModal();
     initLanguageSwitcher();
