@@ -5,23 +5,26 @@
 
 :root {
   /* Paleta modo claro */
-  --bg: #F3EEE6;
-  --surface: #FBF8F3;
-  --surface-alt: #EAE3D7;
-  --text: #14161C;
-  --muted: #5B5F6B;
-  --border: #DDD3C4;
-  --border-strong: #C9BDAB;
-  --accent: #2545D3;
-  --accent-hover: #1D38B2;
-  --accent-soft: rgba(37, 69, 211, 0.09);
-  --accent-border: rgba(37, 69, 211, 0.28);
+  --bg: #FFFFFF;
+  --surface: #F7F6F8;
+  --surface-alt: #EFEFF2;
+  --text: #141215;
+  --muted: #55515B;
+  --border: #E2E0E5;
+  --border-strong: #CBC7D1;
+  --accent: #9A6700;
+  --accent-hover: #7D5300;
+  --accent-soft: rgba(255, 196, 20, 0.16);
+  --accent-border: rgba(154, 103, 0, 0.34);
   --text-on-accent: #FFFFFF;
-  --header-bg: rgba(243, 238, 230, 0.88);
-  --tag-bg: #EFE9DF;
+  --btn-primary-bg: #FFC414;
+  --btn-primary-hover: #FFD24A;
+  --btn-primary-text: #141215;
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --tag-bg: #EFEFF2;
 
-  --shadow-sm: 0 2px 10px rgba(20, 22, 28, 0.05);
-  --shadow-md: 0 18px 40px rgba(20, 22, 28, 0.1);
+  --shadow-sm: 0 2px 10px rgba(20, 18, 21, 0.06);
+  --shadow-md: 0 18px 40px rgba(20, 18, 21, 0.12);
 
   /* Tipografía y formas */
   --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
@@ -35,24 +38,27 @@
 }
 
 [data-theme="dark"] {
-  /* Paleta modo oscuro (por defecto) */
-  --bg: #0E0E10;
-  --surface: #17171B;
-  --surface-alt: #131316;
-  --text: #F2EBDD;
-  --muted: #A9A495;
-  --border: #26262C;
-  --border-strong: #35353E;
-  --accent: #6E93FF;
-  --accent-hover: #8BA9FF;
-  --accent-soft: rgba(110, 147, 255, 0.13);
-  --accent-border: rgba(110, 147, 255, 0.34);
-  --text-on-accent: #0E0E10;
-  --header-bg: rgba(14, 14, 16, 0.86);
-  --tag-bg: #1F1F25;
+  /* Paleta modo oscuro (por defecto): negro #141215, blanco #FFFFFF, amarillo #FFC414 */
+  --bg: #141215;
+  --surface: #1C1A1E;
+  --surface-alt: #18161A;
+  --text: #FFFFFF;
+  --muted: #B8B3BE;
+  --border: #2B2730;
+  --border-strong: #3C3744;
+  --accent: #FFC414;
+  --accent-hover: #FFD24A;
+  --accent-soft: rgba(255, 196, 20, 0.12);
+  --accent-border: rgba(255, 196, 20, 0.36);
+  --text-on-accent: #141215;
+  --btn-primary-bg: #FFC414;
+  --btn-primary-hover: #FFD24A;
+  --btn-primary-text: #141215;
+  --header-bg: rgba(20, 18, 21, 0.88);
+  --tag-bg: #242128;
 
-  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
-  --shadow-md: 0 20px 44px rgba(0, 0, 0, 0.48);
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 20px 44px rgba(0, 0, 0, 0.52);
 }
 
 /* ==================== Reset & Base ==================== */
@@ -257,13 +263,13 @@ input {
 }
 
 .btn-primary {
-  background-color: var(--accent);
-  color: var(--text-on-accent);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-hover);
-  color: var(--text-on-accent);
+  background-color: var(--btn-primary-hover);
+  color: var(--btn-primary-text);
 }
 
 .btn-secondary {

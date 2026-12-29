@@ -6,17 +6,16 @@ Lista de datos reales y ajustes que quedaron marcados con `TODO` o `[EDITAR]` pa
    - Archivos: `index.html`, `proyectos.html`, `sitemap.xml`, `robots.txt`.
    - Acción: reemplazar `https://TU-DOMINIO` por tu URL final publicada (por ejemplo, `https://nbenjaminpr.github.io/portfolioNp`) en las etiquetas `og:url`, `og:image`, `twitter:image`, el JSON-LD de `Person`, `sitemap.xml` y `robots.txt`.
 
-2. **URL real de LinkedIn (`EDITAR-URL-REAL`)**
-   - Archivos: `index.html` (enlace de contacto y JSON-LD `sameAs`) y `assets/cv/CV-Nicolas-Pereira.pdf`.
-   - Acción: unificar la URL exacta de tu perfil de LinkedIn (en el CV actual figura `...-lic-en-rrh` sin guion entre nombre y segundo nombre, y en la web anterior figuraba `...-lic-en-rrhh`).
+2. **URL de LinkedIn en el CV PDF**
+   - Archivo: `assets/cv/CV-Nicolas-Pereira.pdf`.
+   - Acción: en la web ya quedó unificada como `https://www.linkedin.com/in/nicol%C3%A1s-benjam%C3%ADn-pereira/`; actualizar el texto del CV PDF para que coincida exactamente.
 
 3. **Valores corregidos del proyecto Superstore**
    - Archivo: `js/projects.js` (`proyecto-business-analytics`, campo `result` en `es` y `en`).
    - Acción: verificar en tu archivo de Power BI los valores reales de Ventas Totales, Ganancia Total, Ticket promedio y Rentabilidad (se quitaron las cifras anteriores porque la ganancia superaba a las ventas) y cargarlos en `result`.
 
-4. **Nuevas capturas de proyectos (especialmente Superstore KPIs)**
-   - Carpeta: `assets/img/projects/business-analytics/` (ver instrucciones en `assets/img/LEEME.txt`).
-   - Acción: reemplazar `01.jpg` por las nuevas capturas de KPIs de Superstore y sumar `02.jpg`, `resultados-01.jpg`, etc., si corresponde.
+4. **Capturas de proyectos pendientes**
+   - `assets/img/projects/business-analytics/`: reemplazar `01.jpg` por las nuevas capturas de KPIs de Superstore y sumar `02.jpg`, `resultados-01.jpg`, etc., si corresponde.
 
 5. **Demo en vivo de People Analytics (Streamlit Community Cloud)**
    - Archivo: `js/projects.js` (`people-analytics-portfolio`, campo `demoUrl`).
@@ -30,10 +29,9 @@ Lista de datos reales y ajustes que quedaron marcados con `TODO` o `[EDITAR]` pa
    - Archivo: `index.html` (`#habilidades`).
    - Acción: confirmar si mantenés `R (tidyverse, ggplot2)`, `Google Apps Script`, `scikit-learn & SHAP` y `pytest` (todos están respaldados por tus proyectos o experiencia actual).
 
-8. **Certificaciones: fechas, unificación y links de credenciales**
+8. **Certificaciones: unificación y links de credenciales**
    - Archivo: `js/education.js`.
    - Acción:
-     - Completar la fecha real de: *Selección IT Avanzado*, *Curso IA (GPT) para Recruiters* y *Selección de personal generalista* (ConexionHR).
      - Confirmar si *Business Intelligence Consulting* (Talento Tech · ene 2026) y *Business Intelligence* (Agencia de Habilidades para el Futuro · dic 2025) corresponden al mismo programa; si es así, unificarlos en un solo ítem.
      - Completar el campo `link` de cada certificación cuando tengas las URLs de las credenciales.
 

@@ -40,29 +40,14 @@ window.PORTFOLIO_EDUCATION = {
     // ==================== DESTACADAS Y VISIBLES ====================
     {
       es: {
-        nombre: 'Selección IT',
+        nombre: 'Selección de personal generalista',
         institucion: 'ConexionHR',
-        fecha: 'Abr 2026'
+        fecha: 'Jul 2026'
       },
       en: {
-        nombre: 'IT Recruitment',
+        nombre: 'Generalist Personnel Selection',
         institucion: 'ConexionHR',
-        fecha: 'Apr 2026'
-      },
-      destacada: true,
-      visible: true,
-      link: '' // TODO: agregar link de credencial
-    },
-    {
-      es: {
-        nombre: 'Selección IT Avanzado',
-        institucion: 'ConexionHR',
-        fecha: 'Fecha pendiente' // TODO: confirmar fecha
-      },
-      en: {
-        nombre: 'Advanced IT Recruitment',
-        institucion: 'ConexionHR',
-        fecha: 'Date pending' // TODO: confirmar fecha
+        fecha: 'Jul 2026'
       },
       destacada: true,
       visible: true,
@@ -72,12 +57,12 @@ window.PORTFOLIO_EDUCATION = {
       es: {
         nombre: 'Curso IA (GPT) para Recruiters',
         institucion: 'ConexionHR',
-        fecha: 'Fecha pendiente' // TODO: confirmar fecha
+        fecha: 'Jun 2026'
       },
       en: {
         nombre: 'AI (GPT) for Recruiters',
         institucion: 'ConexionHR',
-        fecha: 'Date pending' // TODO: confirmar fecha
+        fecha: 'Jun 2026'
       },
       destacada: true,
       visible: true,
@@ -85,14 +70,29 @@ window.PORTFOLIO_EDUCATION = {
     },
     {
       es: {
-        nombre: 'Selección de personal generalista',
+        nombre: 'Selección IT Avanzado',
         institucion: 'ConexionHR',
-        fecha: 'Fecha pendiente' // TODO: confirmar fecha
+        fecha: 'May 2026'
       },
       en: {
-        nombre: 'Generalist Personnel Selection',
+        nombre: 'Advanced IT Recruitment',
         institucion: 'ConexionHR',
-        fecha: 'Date pending' // TODO: confirmar fecha
+        fecha: 'May 2026'
+      },
+      destacada: true,
+      visible: true,
+      link: '' // TODO: agregar link de credencial
+    },
+    {
+      es: {
+        nombre: 'Selección IT',
+        institucion: 'ConexionHR',
+        fecha: 'Abr 2026'
+      },
+      en: {
+        nombre: 'IT Recruitment',
+        institucion: 'ConexionHR',
+        fecha: 'Apr 2026'
       },
       destacada: true,
       visible: true,

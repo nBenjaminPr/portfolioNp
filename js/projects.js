@@ -65,7 +65,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     id: 'proyecto-business-analytics',
-    featured: true,
+    featured: false,
     categories: ['Power BI', 'Excel'],
     tags: ['Power BI', 'Excel', 'Tablas dinámicas', 'KPIs'],
     tagsEn: ['Power BI', 'Excel', 'Pivot tables', 'KPIs'],
@@ -146,83 +146,44 @@ window.PORTFOLIO_PROJECTS = [
     }
   },
   {
-    id: 'encuestas-15i',
-    featured: false,
-    categories: ['Formación'],
-    tags: ['React', 'JavaScript', 'Node.js', 'MongoDB'],
-    // TODO: agregar link al repositorio y al deploy de Encuestas 15i
-    repoUrl: '',
+    id: 'analisis-ventas-powerbi',
+    featured: true,
+    categories: ['Power BI', 'SQL', 'Excel'],
+    tags: ['Power BI', 'DAX', 'Power Query', 'SQL', 'Excel', 'Mapas de Bing'],
+    tagsEn: ['Power BI', 'DAX', 'Power Query', 'SQL', 'Excel', 'Bing Maps'],
+    repoUrl: 'https://github.com/nBenjaminPr/Analisis_Ventas',
     demoUrl: '',
     images: [
       {
-        src: 'assets/img/projects/encuestas-15i/01.jpg',
+        // TODO: subir captura a assets/img/projects/analisis-ventas-powerbi/01.jpg
+        src: 'assets/img/projects/analisis-ventas-powerbi/01.jpg',
         width: 1600,
         height: 900,
-        altEs: 'Captura de la aplicación web Encuestas 15i',
-        altEn: 'Screenshot of the Encuestas 15i web application'
+        altEs: 'Dashboard interactivo de Power BI de análisis de ventas con facturación total, marcas, categorías y mapa por continente',
+        altEn: 'Interactive Power BI sales analysis dashboard showing total revenue, brands, categories, and continent map'
       }
     ],
     es: {
-      title: 'Encuestas 15i (ene–feb 2023, RollingCode School)',
+      title: 'Análisis de Ventas — Dashboard Power BI',
       shortDesc:
-        'Aplicación web interactiva para crear, responder y analizar encuestas online. Proyecto Full Stack colaborativo: construí el front-end con React y JavaScript, desarrollé la lógica de back-end con Node.js y trabajé con MongoDB como base de datos.',
+        'Dashboard interactivo en Power BI para analizar facturación, productos vendidos, categorías, marcas y distribución geográfica entre junio de 2020 y agosto de 2022.',
       problem:
-        'Crear, responder y analizar encuestas online en una aplicación web colaborativa.',
+        'Visualizar tendencias de ventas a lo largo del tiempo y detectar qué marcas, categorías y continentes concentran la facturación para apoyar decisiones comerciales.',
       whatIDid:
-        'Construí el front-end con React y JavaScript, desarrollé la lógica de back-end con Node.js y trabajé con MongoDB como base de datos.',
+        'Limpié y preparé los datos en Excel y Power Query, consulté la base con SQL, creé medidas en DAX y armé el informe en Power BI con Mapas de Bing, desgloses por marca y categoría y evolución mensual.',
       result:
-        'Proyecto Full Stack colaborativo realizado en RollingCode School (ene–feb 2023).'
+        'Facturación acumulada de $6,995,302. Producto más vendido: Lente Leica Vario-APO. Marcas destacadas: Microsoft ($2,15 millones) y Sonos ($1,79 millones). Picos estacionales en diciembre de 2020 y junio-julio de 2022, con mayor presencia en América del Norte, Europa y Asia.'
     },
     en: {
-      title: 'Encuestas 15i (Jan–Feb 2023, RollingCode School)',
+      title: 'Sales Analysis — Power BI Dashboard',
       shortDesc:
-        'Interactive web application to create, complete and analyze online surveys. Collaborative Full Stack project: I built the front-end with React and JavaScript, developed back-end functionality with Node.js and worked with MongoDB for data management.',
+        'Interactive Power BI dashboard to analyze revenue, units sold, categories, brands, and geographic distribution from June 2020 to August 2022.',
       problem:
-        'Create, complete, and analyze online surveys in a collaborative web application.',
+        'Track sales trends over time and identify which brands, categories, and continents drive revenue to support commercial decisions.',
       whatIDid:
-        'Built the front-end with React and JavaScript, developed back-end functionality with Node.js, and worked with MongoDB for data management.',
+        'Cleaned and shaped data in Excel and Power Query, wrote SQL queries, built DAX measures, and designed the Power BI report with Bing Maps, brand and category breakdowns, and monthly trends.',
       result:
-        'Collaborative Full Stack project built at RollingCode School (Jan–Feb 2023).'
-    }
-  },
-  {
-    id: 'rolling-games',
-    featured: false,
-    categories: ['Formación'],
-    tags: ['HTML', 'CSS', 'JavaScript'],
-    // TODO: agregar link al repositorio y al deploy de Rolling Games
-    repoUrl: '',
-    demoUrl: '',
-    images: [
-      {
-        src: 'assets/img/projects/rolling-games/01.jpg',
-        width: 1600,
-        height: 900,
-        altEs: 'Captura del sitio web responsive Rolling Games',
-        altEn: 'Screenshot of the Rolling Games responsive website'
-      }
-    ],
-    es: {
-      title: 'Rolling Games (nov–dic 2022, RollingCode School)',
-      shortDesc:
-        'Sitio web responsive de videojuegos, pensado para descubrir productos e interactuar con el usuario. Desarrollé el front-end con HTML, CSS y JavaScript, con interfaces adaptables y elementos interactivos.',
-      problem:
-        'Ofrecer un sitio web responsive de videojuegos enfocado en descubrir productos e interactuar con el usuario.',
-      whatIDid:
-        'Desarrollé el front-end con HTML, CSS y JavaScript, con interfaces adaptables y elementos interactivos.',
-      result:
-        'Proyecto de formación Full Stack realizado en RollingCode School (nov–dic 2022).'
-    },
-    en: {
-      title: 'Rolling Games (Nov–Dec 2022, RollingCode School)',
-      shortDesc:
-        'Responsive video game website focused on product discovery and user interaction. I built the front-end with HTML, CSS and JavaScript, with responsive interfaces and interactive elements.',
-      problem:
-        'Provide a responsive video game website focused on product discovery and user interaction.',
-      whatIDid:
-        'Built the front-end with HTML, CSS, and JavaScript, with responsive interfaces and interactive elements.',
-      result:
-        'Full Stack training project built at RollingCode School (Nov–Dec 2022).'
+        'Total accumulated revenue of $6,995,302. Top-selling product: Leica Vario-APO lens. Leading brands: Microsoft ($2.15M) and Sonos ($1.79M). Seasonal peaks in December 2020 and June–July 2022, with strongest presence in North America, Europe, and Asia.'
     }
   }
 ];

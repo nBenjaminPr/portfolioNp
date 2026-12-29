@@ -449,7 +449,7 @@
       var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
       toggle.setAttribute('aria-pressed', String(isDark));
       if (themeMeta) {
-        themeMeta.setAttribute('content', isDark ? '#0E0E10' : '#F3EEE6');
+        themeMeta.setAttribute('content', isDark ? '#141215' : '#FFFFFF');
       }
     }
 

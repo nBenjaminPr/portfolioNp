@@ -4,9 +4,10 @@ CONVENCIÓN DE IMÁGENES DEL PORTFOLIO
 1. Estructura de carpetas (todo en minúsculas y sin espacios):
    - assets/img/profile/foto.jpg                -> Foto de perfil para el Hero
    - assets/img/og/og-image.jpg                 -> Vista previa para redes sociales (1200 x 630 px)
-   - assets/img/projects/people-analytics/      -> Capturas del proyecto People Analytics
-   - assets/img/projects/business-analytics/    -> Capturas del proyecto Superstore (Business Analytics)
-   - assets/img/projects/canal-reclutamiento/   -> Capturas del proyecto Canales de Reclutamiento
+   - assets/img/projects/people-analytics/         -> Capturas del proyecto People Analytics
+   - assets/img/projects/business-analytics/       -> Capturas del proyecto Superstore (Business Analytics)
+   - assets/img/projects/canal-reclutamiento/      -> Capturas del proyecto Canales de Reclutamiento
+   - assets/img/projects/analisis-ventas-powerbi/  -> Capturas del proyecto Análisis de Ventas (Power BI)
 
 2. Convención de nombres dentro de cada proyecto:
    - 01.jpg, 02.jpg, 03.jpg...
