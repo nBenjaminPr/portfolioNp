@@ -34,7 +34,6 @@
         menuAria: 'Abrir menú de navegación'
       },
       hero: {
-        badge: 'Disponible para equipos remotos',
         role: 'Licenciado en RR. HH. · Datos y programación',
         value:
           'Aprendí a programar para trabajar mejor con personas y con datos. Hoy combino people analytics, automatización y selección IT, y busco sumarme a un equipo remoto.',
@@ -206,7 +205,6 @@
         menuAria: 'Open navigation menu'
       },
       hero: {
-        badge: 'Available for remote teams',
         role: 'HR Graduate · Data & Programming',
         value:
           "I learned to code to work better with people and data. Today I combine people analytics, automation, and IT recruiting, and I'm looking to join a remote team.",
