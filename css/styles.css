@@ -1175,51 +1175,7 @@ input {
   color: var(--muted);
 }
 
-/* ==================== 7. IA y Automatización ==================== */
-
-.ai-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 18px;
-}
-
-.ai-card {
-  padding: 22px 24px;
-  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
-}
-
-.ai-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent-border);
-  box-shadow: var(--shadow-md);
-}
-
-.ai-name {
-  margin: 0 0 8px;
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.ai-desc {
-  margin: 0;
-  font-size: 0.94rem;
-  color: var(--muted);
-}
-
-.ai-disclaimer {
-  margin: 26px 0 0;
-  padding: 16px 20px;
-  font-size: 0.92rem;
-  color: var(--muted);
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  border-radius: var(--radius-sm);
-}
-
-/* ==================== 8. Proyectos y Filtros ==================== */
+/* ==================== 7. Proyectos y Filtros ==================== */
 
 .projects-grid {
   display: grid;
@@ -1750,7 +1706,6 @@ input {
   .skill-panel-card,
   .service-card,
   .cert-item,
-  .ai-card,
   .project-card,
   .project-thumb img,
   .exp-panel,
@@ -1771,7 +1726,6 @@ input {
   .skill-panel-card:hover,
   .service-card:hover,
   .cert-item:hover,
-  .ai-card:hover,
   .project-card:hover {
     transform: none;
   }
@@ -1853,10 +1807,6 @@ input {
     gap: 32px;
   }
 
-  .ai-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .projects-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1880,10 +1830,6 @@ input {
 
 @media (min-width: 1024px) {
   .certs-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .ai-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 

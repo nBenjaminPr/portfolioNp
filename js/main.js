@@ -36,7 +36,7 @@
       hero: {
         role: 'Licenciado en RR. HH. · Datos y programación',
         value:
-          'Aprendí a programar para trabajar mejor con personas y con datos. Hoy combino people analytics, automatización y selección IT, y busco sumarme a un equipo remoto.',
+          'Aprendí a programar para trabajar mejor con personas y con datos. Hoy combino people analytics, automatización y selección IT.',
         ctaProjects: 'Ver proyectos',
         ctaCv: 'Descargar CV',
         ctaContact: 'Hablemos',
@@ -60,7 +60,7 @@
         bioP2:
           'Para trabajar mejor con ese volumen de información me formé en Programación Full Stack y automaticé procesos reales, como la gestión de embargos judiciales sobre haberes. Después sumé certificaciones en SQL, Python, Power BI, People Analytics y selección de perfiles IT.',
         bioP3:
-          'Hoy llevo adelante el área unipersonal de RR. HH. en Daz Importadora, donde gestiono el reclutamiento, el onboarding y la automatización administrativa. Busco sumarme a un equipo remoto de People Analytics, datos o HR Tech, y también acompaño a empresas con consultoría puntual.',
+          'Hoy llevo adelante el área unipersonal de RR. HH. en Daz Importadora, donde gestiono el reclutamiento, el onboarding y la automatización administrativa.',
         approachHeading: 'Cómo trabajo',
         a1Title: 'Primero la pregunta de RR. HH.',
         a1Desc: 'Antes de abrir Python o Power BI, me aseguro de entender qué necesita resolver el equipo.',
@@ -120,12 +120,6 @@
           remote: 'Trabajo remoto y autogestión'
         }
       },
-      aiTools: {
-        title: 'IA y automatización',
-        lead: 'Herramientas que integro en mi flujo de trabajo diario para ganar velocidad sin perder criterio.',
-        disclaimer:
-          'La IA me ayuda a avanzar más rápido; las decisiones y la revisión final son mías. Los ejemplos del portfolio usan datos anonimizados.'
-      },
       projects: {
         featuredTitle: 'Proyectos destacados',
         featuredLead: 'Tres trabajos concretos que podés revisar en detalle o explorar en la página completa.',
@@ -165,7 +159,6 @@
         lead: '¿Te interesa mi perfil para un equipo remoto o querés conversar sobre un proyecto de RR. HH. y datos? Escribime por el canal que te quede más cómodo.',
         downloadCvEs: 'CV en español',
         downloadCvEn: 'CV in English',
-        cvEnPending: 'CV en inglés pendiente de carga (TODO).',
         copyEmailBtn: 'Copiar email',
         emailCopied: 'Email copiado al portapapeles.',
         emailCopyFallback: 'No se pudo copiar automáticamente. Podés usar el enlace de email.',
@@ -291,12 +284,6 @@
           remote: 'Remote work & self-management'
         }
       },
-      aiTools: {
-        title: 'AI & Automation',
-        lead: 'Tools I integrate into my daily workflow to move faster without giving up judgment.',
-        disclaimer:
-          'AI helps me move faster; decisions and final review are always mine. Portfolio examples use anonymized data.'
-      },
       projects: {
         featuredTitle: 'Featured projects',
         featuredLead: 'Three hands-on projects you can inspect here or browse on the full projects page.',
@@ -336,7 +323,6 @@
         lead: "Interested in my background for a remote team or want to discuss an HR and data project? Reach out whichever way works best for you.",
         downloadCvEs: 'CV en español',
         downloadCvEn: 'CV in English',
-        cvEnPending: 'English CV upload pending (TODO).',
         copyEmailBtn: 'Copy email',
         emailCopied: 'Email copied to clipboard.',
         emailCopyFallback: 'Could not copy automatically. You can use the email link instead.',
@@ -446,7 +432,6 @@
 
     renderExperience(skipRevealAnimation);
     renderEducation(skipRevealAnimation);
-    renderAiTools(skipRevealAnimation);
     renderFeaturedProjects(skipRevealAnimation);
     renderAllProjects(skipRevealAnimation);
   }
@@ -746,10 +731,10 @@
 
     var linkHtml = cert.link
       ? '<a class="btn btn-secondary btn-sm cert-link" href="' +
-        escapeHtml(cert.link) +
-        '" target="_blank" rel="noopener noreferrer">' +
-        escapeHtml(viewCertLabel) +
-        '</a>'
+      escapeHtml(cert.link) +
+      '" target="_blank" rel="noopener noreferrer">' +
+      escapeHtml(viewCertLabel) +
+      '</a>'
       : '';
 
     return (
@@ -839,22 +824,22 @@
 
     var extraBlockHtml = extraCerts.length
       ? '<div id="extra-certs-panel"' +
-        (showMoreEducation ? '' : ' hidden') +
-        '>' +
-        '  <h4 class="subsection-title" style="margin-top: 26px;">' +
-        escapeHtml(labels.moreCertsHeading) +
-        '</h4>' +
-        '  <ul class="certs-grid">' +
-        extraCertsHtml +
-        '</ul>' +
-        '</div>' +
-        '<div class="edu-toggle-wrap">' +
-        '  <button type="button" class="btn btn-secondary btn-sm" id="toggle-more-edu" aria-expanded="' +
-        String(showMoreEducation) +
-        '" aria-controls="extra-certs-panel">' +
-        escapeHtml(showMoreEducation ? labels.lessBtn : labels.moreBtn) +
-        '</button>' +
-        '</div>'
+      (showMoreEducation ? '' : ' hidden') +
+      '>' +
+      '  <h4 class="subsection-title" style="margin-top: 26px;">' +
+      escapeHtml(labels.moreCertsHeading) +
+      '</h4>' +
+      '  <ul class="certs-grid">' +
+      extraCertsHtml +
+      '</ul>' +
+      '</div>' +
+      '<div class="edu-toggle-wrap">' +
+      '  <button type="button" class="btn btn-secondary btn-sm" id="toggle-more-edu" aria-expanded="' +
+      String(showMoreEducation) +
+      '" aria-controls="extra-certs-panel">' +
+      escapeHtml(showMoreEducation ? labels.lessBtn : labels.moreBtn) +
+      '</button>' +
+      '</div>'
       : '';
 
     container.innerHTML =
@@ -900,32 +885,6 @@
     observeReveals(container, skipRevealAnimation);
   }
 
-  /* ==================== IA y Automatización (js/ai-tools.js) ==================== */
-
-  function renderAiTools(skipRevealAnimation) {
-    var grid = document.getElementById('ai-tools-grid');
-    var tools = window.PORTFOLIO_AI_TOOLS;
-    if (!grid || !Array.isArray(tools)) return;
-
-    grid.innerHTML = tools
-      .map(function (tool) {
-        var d = tool[currentLang] || tool.es;
-        return (
-          '<article class="card ai-card reveal">' +
-          '  <h3 class="ai-name">' +
-          escapeHtml(tool.name) +
-          '</h3>' +
-          '  <p class="ai-desc">' +
-          escapeHtml(d.desc) +
-          '</p>' +
-          '</article>'
-        );
-      })
-      .join('');
-
-    observeReveals(grid, skipRevealAnimation);
-  }
-
   /* ==================== Copiar email ==================== */
 
   function initCopyEmail() {
@@ -963,16 +922,6 @@
       } catch (e) {
         showToast(dict.contact.emailCopyFallback);
       }
-    });
-  }
-
-  function initTodoCvLinks() {
-    document.querySelectorAll('[data-todo-cv-en="true"]').forEach(function (link) {
-      link.addEventListener('click', function (event) {
-        event.preventDefault();
-        var dict = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
-        showToast(dict.contact.cvEnPending);
-      });
     });
   }
 
@@ -1070,10 +1019,10 @@
       '</button>' +
       (project.repoUrl
         ? '      <a class="btn btn-secondary btn-sm" href="' +
-          escapeHtml(project.repoUrl) +
-          '" target="_blank" rel="noopener noreferrer">' +
-          escapeHtml(dict.viewRepo) +
-          '</a>'
+        escapeHtml(project.repoUrl) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(dict.viewRepo) +
+        '</a>'
         : '') +
       '    </div>' +
       '  </div>' +
@@ -1452,7 +1401,6 @@
     initScrollFeatures();
     initProfileFallback();
     initCopyEmail();
-    initTodoCvLinks();
     initProjectFilters();
     initProjectModal();
     initLanguageSwitcher();
